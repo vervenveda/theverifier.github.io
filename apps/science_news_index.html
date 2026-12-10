@@ -211,6 +211,7 @@
   body.light .toast{background: rgba(11,18,32,.90)}
 </style>
 <script src="../assets/verifier-safety.js"></script>
+<script src="../assets/verifier-science-topics.js"></script>
 <link rel="stylesheet" href="../assets/verifier-typography.css" data-verifier-typography="55-33-24">
 <style id="science-news-blueprint-hardening">
 :root{
@@ -290,10 +291,16 @@ body.science-desk.light{background:#dce4ed;--text:#292929;--muted:#424e60}
   <details class="research-library"><summary>Open Science Library · 8 resources</summary><p>Read research and reporting at the original source. Preprints are not necessarily peer reviewed; news summaries are not independent verification.</p><div class="library-grid"><article><h2>PLOS ONE</h2><p>Open-access journal</p><a href="https://journals.plos.org/plosone/" target="_blank" rel="noopener noreferrer">Explore source ↗</a></article><article><h2>PLOS Biology</h2><p>Open-access journal</p><a href="https://journals.plos.org/plosbiology/" target="_blank" rel="noopener noreferrer">Explore source ↗</a></article><article><h2>PubMed Central</h2><p>Free full-text archive</p><a href="https://pmc.ncbi.nlm.nih.gov/" target="_blank" rel="noopener noreferrer">Explore source ↗</a></article><article><h2>DOAJ</h2><p>Open-access journal index</p><a href="https://doaj.org/" target="_blank" rel="noopener noreferrer">Explore source ↗</a></article><article><h2>arXiv</h2><p>Preprints · not necessarily peer reviewed</p><a href="https://arxiv.org/" target="_blank" rel="noopener noreferrer">Explore source ↗</a></article><article><h2>NASA Science</h2><p>Mission and research news</p><a href="https://science.nasa.gov/science-news/" target="_blank" rel="noopener noreferrer">Explore source ↗</a></article><article><h2>ScienceDaily</h2><p>Research news</p><a href="https://www.sciencedaily.com/" target="_blank" rel="noopener noreferrer">Explore source ↗</a></article><article><h2>BBC Science & Environment</h2><p>Science journalism</p><a href="https://www.bbc.com/news/science_and_environment" target="_blank" rel="noopener noreferrer">Explore source ↗</a></article></div></details>
 <div class="tabs" id="tabs">
     <div class="tab active" data-topic="all">All</div>
-    <div class="tab" data-topic="ai">AI</div>
-    <div class="tab" data-topic="tech">Tech</div>
-    <div class="tab" data-topic="science">Science</div>
     <div class="tab" data-topic="space">Space</div>
+    <div class="tab" data-topic="physics">Physics</div>
+    <div class="tab" data-topic="biology">Biology</div>
+    <div class="tab" data-topic="chemistry">Chemistry</div>
+    <div class="tab" data-topic="medicine">Medicine</div>
+    <div class="tab" data-topic="earth">Earth</div>
+    <div class="tab" data-topic="ai">AI</div>
+    <div class="tab" data-topic="tech">Engineering</div>
+    <div class="tab" data-topic="science">General Science</div>
+    <div class="tab" data-topic="context">Context</div>
     <div class="tab" data-topic="trends">Trends</div>
     <div class="tab" id="tabFav">⭐ Favorites</div>
     <div class="tab" id="tabSettings">⚙️ Settings</div>
@@ -462,23 +469,6 @@ function fmtTime(ts){
 /* =========================
    TOPIC TAGGING
    ========================= */
-const TOPIC_KEYWORDS = {
-  ai: ["ai","artificial intelligence","machine learning","ml","deep learning","neural","llm","gpt","transformer","generative","openai","anthropic","gemini","model","agent","alignment"],
-  tech: ["software","hardware","device","smartphone","laptop","chip","semiconductor","gpu","cpu","apple","google","microsoft","amazon","meta","tesla","cybersecurity","hack","breach","android","ios"],
-  science: ["study","research","scientists","paper","journal","biology","chemistry","physics","medicine","health","genetics","vaccine","trial","climate","ocean","energy","fusion","quantum","experiment"],
-  space: ["nasa","space","rocket","mars","moon","astronomy","telescope","asteroid","launch","spacex","satellite","cosmic","galaxy","star","planet","iss"]
-};
-
-function inferTopic(text){
-  const t = normalizeText(text);
-  // strong space first
-  for(const k of TOPIC_KEYWORDS.space){ if(new RegExp("\\b"+k+"\\b","i").test(t)) return "space"; }
-  for(const k of TOPIC_KEYWORDS.ai){ if(new RegExp("\\b"+k+"\\b","i").test(t)) return "ai"; }
-  for(const k of TOPIC_KEYWORDS.tech){ if(new RegExp("\\b"+k+"\\b","i").test(t)) return "tech"; }
-  for(const k of TOPIC_KEYWORDS.science){ if(new RegExp("\\b"+k+"\\b","i").test(t)) return "science"; }
-  return "";
-}
-
 /* =========================
    TOKENIZE + TRENDS
    ========================= */
@@ -539,7 +529,7 @@ async function loadNews(){
       const pubDate = item.pubDate || "";
       const ms = Date.parse(pubDate);
       const descText = String(item.description || "").slice(0,520);
-      next.push({title:item.title,descText,descRaw:descText,link,pubDate,ts:Number.isFinite(ms)&&ms<=Date.now()?ms:0,outlet:String(item.source||""),sourceId:item.sourceId,image:item.image||"",topic:inferTopic(item.title+" "+descText)||"science"});
+      next.push({title:item.title,descText,descRaw:descText,link,pubDate,ts:Number.isFinite(ms)&&ms<=Date.now()?ms:0,outlet:String(item.source||""),sourceId:item.sourceId,image:item.image||"",topic:VerifierScienceTopics.classify(item.title,descText)});
     }
     if(request !== scienceRequest)return;
     if(!next.length)throw Error("No specialist stories");
@@ -620,7 +610,7 @@ function applyAllFilters(){
   const q = normalizeText(document.getElementById("q").value);
   // topic filter
   let filtered = (currentTopic === "all" || currentTopic === "trends")
-    ? allArticles.slice()
+    ? allArticles.filter(a=>a.topic!=="context")
     : allArticles.filter(a => a.topic === currentTopic);
 
   // keyword-only mode
@@ -680,10 +670,7 @@ function showArticle(direction=1){
     descEl.textContent = a.descText || "";
 
     const watch = matchesWatchlist(a);
-    const topicLabel =
-      a.topic === "ai" ? "AI" :
-      a.topic === "tech" ? "Tech" :
-      a.topic === "space" ? "Space" : "Science";
+    const topicLabel = VerifierScienceTopics.labels[a.topic] || "Science Context";
 
     metaEl.replaceChildren();for(const value of [a.outlet||"Source",topicLabel,a.pubDate?new Date(a.ts).toLocaleDateString():"",watch.match?watch.hits.slice(0,3).join(", "):""]){if(!value)continue;const chip=document.createElement("span");chip.className="chip";chip.textContent=value;metaEl.append(chip)}
     card.style.opacity = 1;
@@ -993,7 +980,7 @@ document.addEventListener("visibilitychange", ()=>{
    BOOT
    ========================= */
 const cachedArticles = loadJSON(LS.cache, []);
-allArticles = Array.isArray(cachedArticles) ? cachedArticles.filter(a=>a && typeof a.title==="string" && SCIENCE_SOURCE_IDS.has(a.sourceId)) : [];
+allArticles = Array.isArray(cachedArticles) ? cachedArticles.filter(a=>a && typeof a.title==="string" && SCIENCE_SOURCE_IDS.has(a.sourceId)).map(a=>({...a,topic:VerifierScienceTopics.classify(a.title,a.descText)})) : [];
 applyAllFilters();
 showArticle(+1);
 startAutoRefresh();
