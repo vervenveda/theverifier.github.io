@@ -5,100 +5,85 @@
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
   <title>The Verifier — Unified Vintage & Random News</title>
 
-  <style>
-    /* ===== THEME & LAYOUT ===== */
-    :root {
-      --paper: #FFFDF5;
-      --ink: #111;
-      --accent: #9E9B9B;
-      --muted: #6b5b4a;
-      --shadow: rgba(0,0,0,0.25);
-      --radius: 8px;
-      --font: Georgia, serif;
-      --pill-bg: rgba(0,0,0,0.05);
-    }
-    html, body { margin: 0; padding: 0; background: linear-gradient(#a69078,#cdbfa4); font-family: var(--font); color: var(--ink); height: 100%; }
-    .container { max-width: 960px; margin: 30px auto; background: var(--paper); padding: 24px; border-radius: var(--radius); box-shadow: 0 8px 24px var(--shadow); }
-    header { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
-    .logo { width: 60px; height: 60px; background: linear-gradient(#f7efe2, #efe6d4); border-radius: var(--radius); display: flex; align-items: center; justify-content: center; font-size: 32px; font-weight: bold; color: var(--ink); }
-    h1 { margin: 0; font-size: 28px; }
-    .tabs { display: flex; gap: 12px; margin-top: 16px; }
-    .tab { padding: 8px 12px; border-radius: 6px; cursor: pointer; background: var(--pill-bg); }
-    .tab.active { background: var(--accent); color: var(--paper); }
-    .panel { display: none; margin-top: 24px; }
-    .panel.active { display: block; }
-    .pill { display: inline-block; padding: 4px 8px; background: var(--pill-bg); border-radius: 12px; font-size: 12px; margin-right: 6px; margin-bottom: 6px; }
-    button { padding: 6px 10px; border: none; border-radius: 6px; cursor: pointer; background: var(--accent); color: var(--paper); font-family: var(--font); }
-    button:hover { opacity: 0.9; }
-    select { padding: 6px; }
-    input[type="text"] { padding: 6px; }
-
-    /* Vintage digest styling */
-    .digest-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 24px; }
-    .columns { display: grid; grid-template-columns: repeat(2, minmax(120px, 1fr)); gap: 14px; }
-    .digest-card { padding: 12px; border-bottom: 1px dashed rgba(0,0,0,0.06); }
-    .digest-title-a { font-weight: bold; color: var(--accent); text-decoration: none; }
-    .tiny { font-size: 13px; color: var(--muted); }
-    .digest-snippet { margin-top: 8px; color: var(--muted); font-size: 14px; }
-    .digest-chip { display: inline-block; padding: 2px 6px; border-radius: 11px; background: rgba(0,0,0,0.03); font-size: 12px; margin-right: 4px; }
-
-    /* Modals */
-    .modal { display: none; position: fixed; top:0; left:0; right:0; bottom:0; background: rgba(0,0,0,0.4); align-items: center; justify-content: center; padding: 20px; z-index: 999; }
-    .dialog { background: #fff; border-radius: var(--radius); max-width: 800px; width: 100%; max-height: 80vh; overflow: auto; padding: 16px; position: relative; }
-    .close-btn { position: absolute; right: 12px; top: 8px; background: transparent; border: none; font-size: 20px; cursor: pointer; color: #333; }
-
-    /* Random news panel styling */
-    #randomResult { margin-top: 16px; padding: 12px; background: #fff; border: 1px solid rgba(0,0,0,0.1); border-radius: var(--radius); }
-    .result-title { font-size: 18px; font-weight: bold; margin-bottom: 8px; }
-    .summary { margin-top: 6px; color: var(--muted); }
-
-    /* Outlets list */
-    .outlet-row { display: flex; align-items: center; gap: 8px; padding: 8px 0; border-bottom: 1px solid rgba(0,0,0,0.1); }
-    .outlet-name { flex: 1; font-weight: bold; }
-    .outlet-region { font-size: 12px; color: var(--muted); }
-
-    /* Archive / history list */
-    .history-row { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; }
-
-  </style>
+  <style id="vint-01abc-archive-desk">
+body.vintage-desk{margin:0;min-height:100vh;background:linear-gradient(180deg,#c6b69b,#e5dcc9);color:#292929;font:400 18px/1.65 Nunito,Arial,sans-serif}
+.vintage-desk>.vintage-hero{padding:38px 18px;text-align:center;background:#594838;color:#fffefa;border-block:1px solid #30271e}
+.vintage-hero .eyebrow{font:400 33px/1.2 Cinzel,Georgia,serif;margin:0 0 12px}
+.vintage-hero h1{font:400 clamp(38px,6vw,66px)/1.12 Cinzel,Georgia,serif;margin:0 0 14px;overflow-wrap:anywhere}
+.vintage-hero .deck{font-size:24px;max-width:850px;margin:auto}
+.vintage-desk>.vintage-workspace{box-sizing:border-box;width:calc(100% - 28px);max-width:1180px;margin:24px auto 36px;padding:clamp(14px,3vw,33px);background:#594838;color:#fffefa;border:1px solid #292929;border-radius:7px}
+.vintage-workspace .vintage-note{background:#eee4d1;color:#292929;padding:14px 18px;border:1px solid #292929;border-radius:7px;margin:0 0 18px;font-size:16px;text-align:center}
+.vintage-workspace .vintage-note a{color:#513b24;text-decoration:underline}
+.vintage-workspace .tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-bottom:20px}
+.vintage-workspace :is(button,.tab){box-sizing:border-box;min-height:44px;padding:9px 14px;border:1px solid #292929;border-radius:7px;background:#292929;color:#fffefa;cursor:pointer;font:400 16px/1.45 Nunito,Arial,sans-serif}
+.vintage-workspace .tab.active{background:#fffefa;color:#292929;outline:2px solid #cbb38b;outline-offset:2px}
+.vintage-workspace :is(button,a,select,input):focus-visible{outline:3px solid #c18b42;outline-offset:3px}
+.vintage-workspace .panel{display:none;margin-top:18px}
+.vintage-workspace .panel.active{display:block}
+.vintage-workspace .vintage-controls{background:#fffefa;color:#292929;border:1px solid #292929;border-radius:7px;padding:18px;margin-bottom:18px}
+.vintage-workspace .vintage-actions,.vintage-workspace .vintage-filters{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px}
+.vintage-workspace .vintage-filters{margin-top:14px}
+.vintage-workspace select{max-width:100%;background:#fffefa;color:#292929;border:1px solid #594838;border-radius:7px;padding:8px;font:400 16px Nunito,Arial,sans-serif}
+.vintage-workspace .vintage-status{text-align:center;margin:12px 0}
+.vintage-workspace .pill{display:inline-block;background:#eee4d1;color:#292929;border-radius:7px;padding:4px 10px;font-size:16px}
+.vintage-workspace .tiny,.vintage-workspace .digest-snippet,.vintage-workspace .outlet-region{font-size:16px;line-height:1.6}
+.vintage-workspace .digest-grid{display:block;margin-top:18px}
+.vintage-workspace .columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.vintage-workspace .digest-card{box-sizing:border-box;display:flex;flex-direction:column;gap:10px;min-width:0;background:#fffefa;color:#292929;border:1px solid #292929;border-radius:7px;padding:22px;overflow-wrap:anywhere}
+.vintage-workspace .digest-card:last-child:nth-child(odd){grid-column:1/-1;width:calc((100% - 16px)/2);justify-self:center}
+.vintage-workspace .digest-title-a,.vintage-workspace .result-title a{font:400 24px/1.35 Cinzel,Georgia,serif;color:#292929;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.vintage-workspace .digest-card .tiny,.vintage-workspace .digest-snippet,.vintage-workspace .summary{color:#514537}
+.vintage-workspace .digest-card .tiny:last-child{margin-top:auto}
+.vintage-workspace .digest-chip{display:inline-block;background:#eee4d1;color:#292929;padding:3px 8px;margin:3px 4px 0 0;border-radius:7px;font-size:16px}
+.vintage-workspace :is(#randomResult,#outletList,#historyList){background:#fffefa;color:#292929;border:1px solid #292929;border-radius:7px;padding:18px;margin-top:16px}
+.vintage-workspace :is(.outlet-row,.history-row){display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #d0c3ae}
+.vintage-workspace .outlet-name{flex:1;font-weight:400}.vintage-workspace .outlet-region{color:#514537}
+.vintage-workspace .history-row>div:first-child{flex:1}
+.vintage-workspace h2,.vintage-workspace h3{font:400 33px/1.3 Cinzel,Georgia,serif}
+.vintage-workspace .modal{display:none;position:fixed;inset:0;background:#221b16b8;align-items:center;justify-content:center;padding:14px;z-index:10000}
+.vintage-workspace .dialog{box-sizing:border-box;background:#fffefa;color:#292929;border:1px solid #292929;border-radius:7px;width:min(1080px,100%);max-height:85vh;overflow:auto;padding:clamp(18px,3vw,33px)}
+.vintage-workspace .close-btn{float:right}.vintage-workspace .dialog .tiny{color:#514537}
+.vintage-desk #vnvHeaderAutoPopulate{width:100%!important;max-width:none!important;box-sizing:border-box}
+.vintage-desk #vnvHeaderAutoPopulate .vnv-header-inner{width:100%!important;max-width:none!important;box-sizing:border-box}
+.vintage-desk #vnvHeaderAutoPopulate :is(.vnv-header-title,.vnv-header-copy,.vnv-header-home){color:#fffefa!important;-webkit-text-fill-color:#fffefa!important}
+.vintage-desk .vintage-footer{text-align:center;color:#292929;padding:18px;font-size:16px}
+@media(max-width:720px){.vintage-workspace .tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.vintage-workspace .columns{grid-template-columns:1fr}.vintage-workspace .digest-card:last-child:nth-child(odd){width:100%}.vintage-hero .deck{font-size:18px}}
+@media print{body.vintage-desk.vintage-print>*:not(#vintagePrint){display:none!important}body.vintage-desk.vintage-print{background:white;color:#292929}#vintagePrint{display:block!important;color:#292929;background:white}#vintagePrint>div{break-inside:avoid}}
+</style>
 <link rel="stylesheet" href="../assets/verifier-typography.css" data-verifier-typography="55-33-24">
 <script src="../assets/verifier-news-data.js"></script>
 </head>
-<body>
-<p style="padding:12px;text-align:center">Headlines come from the published Verifier edition. Older saved editions may contain legacy demo entries. <a href="daily_digest_index.html">Open Daily Top 30</a></p>
-  <div class="container">
-    <header>
-      <div class="logo">V</div>
-      <h1>The Verifier — Unified Vintage & Random News</h1>
-    </header>
-
+<body class="vintage-desk">
+<header class="vintage-hero"><p class="eyebrow">Verve N Veda</p><h1>Vintage News</h1><p class="deck">A classic reading desk for published news, curated digests and saved editions.</p></header>
+<main class="vintage-workspace">
+<p class="vintage-note">Headlines come from the published Verifier edition. Older saved editions may contain legacy demo entries. <a href="daily_digest_index.html">Open Daily Top 30</a></p>
     <div class="tabs">
-      <div class="tab active" data-tab="digest">Digest</div>
-      <div class="tab" data-tab="random">Random News</div>
-      <div class="tab" data-tab="outlets">Outlets</div>
-      <div class="tab" data-tab="archive">Archive</div>
+      <button type="button" class="tab active" data-tab="digest" aria-pressed="true">Digest</button>
+      <button type="button" class="tab" data-tab="random" aria-pressed="false">Random News</button>
+      <button type="button" class="tab" data-tab="outlets" aria-pressed="false">Outlets</button>
+      <button type="button" class="tab" data-tab="archive" aria-pressed="false">Archive</button>
     </div>
 
     <!-- PANEL: Digest -->
     <section id="panel-digest" class="panel active">
-      <div>
+      <div class="vintage-controls"><div class="vintage-actions">
         <button id="generateDigestBtn">Generate Digest</button>
-        <button id="summarizeBtn">Summarize Selected</button>
+        <button id="summarizeBtn">Summarize Visible Digest</button>
         <button id="exportBtn">Export / Print Digest</button>
       </div>
-      <div class="pill" id="digestCountPill">—</div>
-      <div class="tiny" id="digestStatus">No digest yet.</div>
+      <div class="vintage-status"><div class="pill" id="digestCountPill">—</div>
+      <div class="tiny" id="digestStatus" role="status">No digest yet.</div></div>
 
-      <div style="margin-top:16px">
+      <div class="vintage-filters">
         <label>Channel:
           <select id="channelFilter"><option value="">All</option></select>
         </label>
-        <label style="margin-left:12px">Language:
+        <label>Language:
           <select id="languageFilter"><option value="">All</option></select>
         </label>
       </div>
 
-      <div class="digest-grid" style="margin-top:24px">
+      </div><div class="digest-grid">
         <div class="columns" id="digestPanel"></div>
       </div>
     </section>
@@ -132,7 +117,7 @@
         <div id="summaryBody"></div>
       </div>
     </div>
-  </div>
+  </main><footer class="vintage-footer">The Verifier · Vintage News · Publisher summaries, not independent verification.</footer>
 
   <script>
 /*************** CORE STATE & OUTLETS ***************/
@@ -361,12 +346,12 @@ const OUTLETS = [
 
   /*************** INITIALIZATION FUNCTIONS ***************/
   function initTabs() {
-    $$('.tab').forEach(tab => {
+    $('.vintage-workspace .tab').forEach(tab => {
       tab.addEventListener('click', () => {
         const t = tab.getAttribute('data-tab');
-        $$('.tab').forEach(t2 => t2.classList.remove('active'));
-        tab.classList.add('active');
-        $$('.panel').forEach(p => p.classList.remove('active'));
+        $('.vintage-workspace .tab').forEach(t2 => {t2.classList.remove('active');t2.setAttribute('aria-pressed','false')});
+        tab.classList.add('active');tab.setAttribute('aria-pressed','true');
+        $('.vintage-workspace .panel').forEach(p => p.classList.remove('active'));
         $(`#panel-${t}`).classList.add('active');
       });
     });
@@ -431,14 +416,17 @@ const OUTLETS = [
     renderHistory();
   });
 
-  function renderDigest() {
-    digestPanel.innerHTML = '';
+  function visibleDigest(){
     const ch = channelFilter.value;
     const lang = languageFilter.value;
     let filtered = currentDigest.slice();
     if (ch) filtered = filtered.filter(a => a.channel === ch);
     if (lang) filtered = filtered.filter(a => a.language === lang);
 
+    return filtered;
+  }
+  function renderDigest(){
+    digestPanel.replaceChildren();const filtered=visibleDigest();
     digestCountPill.textContent = `Articles: ${filtered.length}`;
 
     if (filtered.length === 0) {
@@ -466,6 +454,7 @@ const OUTLETS = [
     });
   }
 
+  channelFilter.addEventListener('change',renderDigest);languageFilter.addEventListener('change',renderDigest);
   /*************** RANDOM NEWS PANEL ***************/
   $('#pickRandomBtn').addEventListener('click', () => {
     const dates = LocalCloud.listDigestDates();
@@ -478,6 +467,7 @@ const OUTLETS = [
       const arr = LocalCloud.getDigest(d);
       arr.forEach(a => all.push(a));
     });
+    if(!all.length){$('#randomResult').textContent='No saved articles available.';return;}
     const pick = all[Math.floor(Math.random() * all.length)];
     $('#randomResult').innerHTML = `
       <div class="result-title"><a href="${escapeHTML(pick.url)}" target="_blank" rel="noopener">${escapeHTML(pick.title)}</a></div>
@@ -520,8 +510,8 @@ const OUTLETS = [
 
   /*************** SUMMARY ***************/
   $('#summarizeBtn').addEventListener('click', () => {
-    const bullets = summarize(currentDigest, 6);
-    const contradictions = contradictionCheck(currentDigest);
+    const items=visibleDigest();const bullets = summarize(items, 6);
+    const contradictions = contradictionCheck(items);
     const body = $('#summaryBody');
     body.innerHTML = '';
     const bsec = document.createElement('div');
@@ -532,9 +522,9 @@ const OUTLETS = [
     body.appendChild(bsec);
 
     const csec = document.createElement('div');
-    csec.innerHTML = '<h3>Potential Contradictions</h3>';
+    csec.innerHTML = '<h3>Possible headline differences</h3><p>Automated wording comparison only; not proof of contradiction or factual verification.</p>';
     if (contradictions.length === 0) {
-      const p = document.createElement('p'); p.className = 'tiny'; p.textContent = 'None detected.';
+      const p = document.createElement('p'); p.className = 'tiny'; p.textContent = 'No wording differences flagged by this heuristic.';
       csec.appendChild(p);
     } else {
       contradictions.forEach(c => {
@@ -559,10 +549,10 @@ const OUTLETS = [
   /*************** EXPORT / PRINT ***************/
   $('#exportBtn').addEventListener('click', () => {
     const printable = document.createElement('div');
-    printable.style.padding = '20px';
+    printable.id='vintagePrint';printable.style.padding = '20px';
     printable.style.fontFamily = 'Georgia, serif';
     printable.innerHTML = `<h2>Digest — ${todayISO()}</h2>`;
-    currentDigest.forEach(a => {
+    visibleDigest().forEach(a => {
       const div = document.createElement('div'); div.style.marginBottom = '12px';
       div.innerHTML = `
         <strong>${escapeHTML(a.title)}</strong><br>
@@ -571,8 +561,7 @@ const OUTLETS = [
       printable.appendChild(div);
     });
     document.body.appendChild(printable);
-    window.print();
-    document.body.removeChild(printable);
+    document.body.classList.add('vintage-print');try{window.print()}finally{document.body.classList.remove('vintage-print');printable.remove()}
   });
 
   /*************** BOOTSTRAP ***************/
