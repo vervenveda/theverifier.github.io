@@ -180,11 +180,11 @@ jobs:
           assert 'verifier-editorial-columns.json' in home_controller, 'Homepage controller must own editorial directory loading'
           assert 'const OUTLETS=' not in home_controller, 'Dead OUTLETS catalog must not return'
           assert 'const COLUMNS=[' not in home_controller, 'Homepage controller must not embed editorial columns'
-          excluded = {'news-ticker', 'interactive-live-dashboard', 'ultimate-news', 'plera-search', 'portfolio'}
+          excluded = {'news-ticker', 'interactive-live-dashboard', 'ultimate-news', 'plera-search', 'portfolio', 'science-daily', 'violence-data'}
           assert excluded <= set(newsroom_ids)
-          assert len(set(newsroom_ids) - excluded) == 17
-          assert '!["news-ticker","interactive-live-dashboard","ultimate-news","plera-search","portfolio"].includes(entry.id)' in home_controller
-          assert re.search(r'<strong id="appStat">\s*17\s*</strong>', home)
+          assert len(set(newsroom_ids) - excluded) == 15
+          assert '!["news-ticker","interactive-live-dashboard","ultimate-news","plera-search","portfolio","science-daily","violence-data"].includes(entry.id)' in home_controller
+          assert re.search(r'<strong id="appStat">\s*15\s*</strong>', home)
           assert 'id="directory-feature"' not in home
           legacy = (root / 'apps' / 'Interactive_Live_ News_ Dashboard_index.html').read_text(encoding='utf-8')
           assert 'location.replace("interactive_news_index.html")' in legacy and 'href="interactive_news_index.html"' in legacy
@@ -229,6 +229,9 @@ jobs:
           assert len(public_html) >= 42, f'Expected complete Verifier public HTML inventory, found {len(public_html)}'
           for page in public_html:
               text = page.read_text(encoding='utf-8')
+              if page == root / 'apps' / 'science_daily_index.html':
+                  assert 'location.replace("science_news_index.html")' in text and 'href="science_news_index.html"' in text, 'Science Daily must redirect to Science News'
+                  continue
               if page == root / 'apps' / 'ultimate_news_index.html':
                   assert 'location.replace("../index.html#apps")' in text and 'href="../index.html#apps"' in text, 'Retired Directory must redirect to Newsroom Desks'
                   continue

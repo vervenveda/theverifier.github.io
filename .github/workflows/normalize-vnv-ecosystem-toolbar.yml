@@ -69,7 +69,7 @@ jobs:
           coverage = []
           legacy_strip_allowance = set()
           observed_legacy_strips = set()
-          redirect_routes = {'apps/ultimate_news_index.html': '../index.html#apps', 'apps/Interactive_Live_ News_ Dashboard_index.html': 'interactive_news_index.html'}
+          redirect_routes = {'apps/ultimate_news_index.html': '../index.html#apps', 'apps/science_daily_index.html': 'science_news_index.html', 'apps/Interactive_Live_ News_ Dashboard_index.html': 'interactive_news_index.html'}
           adapter = (root / 'assets/verifier-newsroom-shell.js').read_text(encoding='utf-8')
           for token in ['vnv-header-autopopulate.js', 'VNV_HEADER.mount(', 'vnv-333-ticker.js', 'vnv-ticker-autopopulate.js', 'vnv-language.js', 'vnv-class-tools-toolbar.js']:
               assert token in adapter, f'Newsroom adapter missing {token}'
