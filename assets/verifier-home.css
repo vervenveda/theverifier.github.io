@@ -1463,3 +1463,6 @@ body.verifier-home {
 @media(max-width:900px){.verifier-home #apps .app-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 @media(max-width:620px){.verifier-home #apps .app-grid{grid-template-columns:minmax(0,1fr)!important}}
 }
+
+/* VER-FA02C — one descriptive function badge per newsroom card. */
+.verifier-home #apps .app-card .card-badge{font:400 16px/1.35 Nunito,Arial,sans-serif;max-width:100%;width:auto;white-space:normal;text-align:center;background:#efe7d6;color:#534b3c;border:1px solid #d9cfb7;border-radius:7px;padding:5px 9px;margin:12px auto 10px!important;letter-spacing:.02em;text-transform:none}
