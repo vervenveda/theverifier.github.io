@@ -59,7 +59,7 @@ function show(){
 function answer(selected){
  if(locked||!round[index])return;locked=true;stop();const q=round[index],ok=Q.grade(q,selected);if(ok)score++;
  for(const b of $("quizOptions").children){b.disabled=true;if(b.textContent===q.answer)b.classList.add("correct");else if(b.textContent===selected)b.classList.add("wrong")}
- metrics();const e=$("quizEvidence");e.replaceChildren(node("h3",selected===null?"Time expired":ok?"Correct":"Review the answer"),node("p","Answer: "+q.answer),node("p",q.evidence.source+" · "+new Date(q.evidence.date).toLocaleDateString()),node("p",q.evidence.summary));const a=node("a","Read original source ↗");a.className="quiz-link";if(S.externalLink(a,q.evidence.link))e.append(a);e.hidden=false;$("quizNext").textContent=index+1===round.length?"See results":"Next question";$("quizNext").hidden=false;
+ metrics();const e=$("quizEvidence");e.replaceChildren(node("h3",selected===null?"Time expired":ok?"Correct":"Review the answer"),node("p","Answer: "+q.answer),node("p",q.explanation||""),node("p",q.evidence.source+" · "+new Date(q.evidence.date).toLocaleDateString()),node("p",q.evidence.summary));const a=node("a","Read original source ↗");a.className="quiz-link";if(S.externalLink(a,q.evidence.link))e.append(a);e.hidden=false;$("quizNext").textContent=index+1===round.length?"See results":"Next question";$("quizNext").hidden=false;
 }
 function finish(){
  if(completed)return;completed=true;locked=true;stop();$("quizPrompt").textContent="Quiz complete";$("quizExcerpt").textContent=score+" of "+round.length+" correct ("+Math.round(score/round.length*100)+"%).";$("quizOptions").replaceChildren();$("quizEvidence").hidden=true;$("quizNext").hidden=true;$("timerDisplay").textContent="Complete";
