@@ -172,7 +172,8 @@ jobs:
 
           home_extension = (root / 'assets' / 'verifier-home-extension.js').read_text(encoding='utf-8')
           assert 'APPS' not in home_extension, 'Homepage extension must not mutate canonical newsroom inventory'
-          assert 'data-verifier-daily-top30' in home_extension
+          assert home.count('data-verifier-daily-top30="true"') == 1, 'Daily Top 30 shortcut must have one static owner'
+          assert 'addDailyTop30Shortcut' not in home_extension, 'Do not insert a second shortcut at runtime'
           assert 'data-verifier-feed-health' in home_extension
 
           home_controller = (root / 'assets' / 'verifier-home.js').read_text(encoding='utf-8')
