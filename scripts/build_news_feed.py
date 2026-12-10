@@ -247,6 +247,20 @@ def dedupe(stories: list[dict]) -> list[dict]:
     return result
 
 
+
+SCIENCE_SOURCE_IDS = frozenset({"nasa", "nature-ai", "sciencedaily", "bbc-science"})
+
+def science_edition(stories, health, generated_at):
+    selected = [s for s in stories if s.get("sourceId") in SCIENCE_SOURCE_IDS]
+    return {
+        "schemaVersion": 1, "generatedAt": generated_at,
+        "method": "Dedicated specialist publisher edition",
+        "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
+        "sourceIds": sorted(SCIENCE_SOURCE_IDS),
+        "storyCount": len(selected), "stories": selected,
+        "sourceHealth": [h for h in health if h.get("id") in SCIENCE_SOURCE_IDS],
+    }
+
 def build() -> int:
     data = json.loads(REGISTRY.read_text(encoding="utf-8"))
     sources = [s for s in data.get("sources", []) if s.get("enabled") is not False]
@@ -262,6 +276,7 @@ def build() -> int:
 
     stories = dedupe(all_stories)
     stories.sort(key=lambda item: (int(item.get("pubMs") or 0), item.get("source", "")), reverse=True)
+    science_stories = stories[:]
     stories = stories[:MAX_TOTAL_STORIES]
 
     generated = datetime.now(timezone.utc)
@@ -283,6 +298,11 @@ def build() -> int:
     DAILY_DIR.mkdir(parents=True, exist_ok=True)
     rendered = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
     (OUT_DIR / "latest.json").write_text(rendered, encoding="utf-8")
+    science = science_edition(science_stories, health, payload["generatedAt"])
+    if science["storyCount"]:
+        (OUT_DIR / "science.json").write_text(json.dumps(science, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    else:
+        print("No specialist stories; preserving last known science edition")
     daily_path = DAILY_DIR / f"{generated.date().isoformat()}.json"
     daily_path.write_text(rendered, encoding="utf-8")
     print(f"Wrote {len(stories)} unique stories to {OUT_DIR / 'latest.json'}")

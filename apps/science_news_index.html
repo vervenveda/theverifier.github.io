@@ -275,6 +275,7 @@ body.science-desk.light{background:#dce4ed;--text:#292929;--muted:#424e60}
 @media(max-width:720px){.science-desk .library-grid{grid-template-columns:1fr}.science-desk .science-hero .deck,.science-desk .science-hero .sub{font-size:18px}}
 }
 </style>
+<style>@media screen{.science-desk .science-media{width:100%;max-width:none;box-sizing:border-box}.science-desk .science-media:not(:has(img)){aspect-ratio:auto;min-height:48px;padding:12px}.science-desk .science-media img{max-width:100%}}</style>
 </head>
 <body class="science-desk">
 <a class="skip-link" href="#scienceNewsMain">Skip to Science News</a>
@@ -393,11 +394,11 @@ const DEFAULT_SOURCES = [
 ];
 
 const LS = {
-  cache: "sciNews_cache_v1",
+  cache: "sciNews_cache_v2",
   favs: "sciNews_favs_v1",
   settings: "sciNews_settings_v1",
   seen: "sciNews_seen_v1",
-  lastFetch: "sciNews_lastFetch_v1"
+  lastFetch: "sciNews_lastFetch_v2"
 };
 
 const DEFAULT_SETTINGS = {
@@ -517,86 +518,43 @@ function buildTrends(list){
    This app displays published Verifier stories instead of routing
    user-specified RSS URLs through a third-party proxy.
    ========================= */
-let sharedEditionRequest = null;
-async function fetchRSS(source){
-  if(!sharedEditionRequest) {
-    sharedEditionRequest = fetch("../data/generated/latest.json", {cache:"no-store"}).then(response=>{
-      if(!response.ok) throw new Error("Published edition unavailable");
-      return response.json();
-    });
-  }
-  let data;
-  try { data = await sharedEditionRequest; }
-  catch(error) { sharedEditionRequest = null; throw error; }
-  if(!Array.isArray(data.stories)) throw new Error("Invalid published edition");
-  return data.stories.filter(item=>{
-    const label = String(item.source || "").toLowerCase();
-    const configured = String(source.outlet || "").split("(")[0].trim().toLowerCase();
-    const topic = inferTopic([item.title || "", item.description || "", ...(item.topics || [])].join(" "));
-    return Boolean(topic) && ((configured && label.includes(configured)) || topic === source.topicHint);
-  }).slice(0, settings.maxItemsPerFeed).map(item=>{
-    const title = String(item.title || "Untitled report");
-    const descText = String(item.description || "").slice(0,520);
-    const pubDate = item.pubDate || "";
-    return {
-      title, descRaw: descText, descText,
-      link: item.link || "", pubDate,
-      ts: Number(item.pubMs) || Date.parse(pubDate) || Date.now(),
-      outlet: item.source || source.outlet || "Published edition",
-      image: item.image || "",
-      topic: inferTopic(title + " " + descText + " " + (item.topics||[]).join(" "))
-    };
-  });
-}
-
+const SCIENCE_SOURCE_IDS = new Set(["nasa","nature-ai","sciencedaily","bbc-science"]);
+let scienceRequest = 0;
 async function loadNews(){
-  sharedEditionRequest = null;
-  const sources = (settings.sources && settings.sources.length) ? settings.sources : DEFAULT_SOURCES;
-
-  const temp = [];
-  for(const s of sources){
-    try{
-      const items = await fetchRSS(s);
-      temp.push(...items);
-    }catch(e){
-      console.warn("RSS error:", s.url, e);
+  const request = ++scienceRequest;
+  const last = document.getElementById("last");
+  last.textContent = "Loading specialist edition…";
+  try {
+    const response = await fetch("../data/generated/science.json", {cache:"no-store"});
+    if(!response.ok) throw Error("Science edition unavailable");
+    const data = await response.json();
+    if(data.schemaVersion !== 1 || !Array.isArray(data.stories)) throw Error("Invalid science edition");
+    const seen = new Set();
+    const next = [];
+    for(const item of data.stories){
+      if(!item || !SCIENCE_SOURCE_IDS.has(item.sourceId) || typeof item.title !== "string") continue;
+      const link = window.VerifierSafety?.safeURL(item.link || "");
+      if(!link || seen.has(link)) continue;
+      seen.add(link);
+      const pubDate = item.pubDate || "";
+      const ms = Date.parse(pubDate);
+      const descText = String(item.description || "").slice(0,520);
+      next.push({title:item.title,descText,descRaw:descText,link,pubDate,ts:Number.isFinite(ms)&&ms<=Date.now()?ms:0,outlet:String(item.source||""),sourceId:item.sourceId,image:item.image||"",topic:inferTopic(item.title+" "+descText)||"science"});
     }
+    if(request !== scienceRequest)return;
+    if(!next.length)throw Error("No specialist stories");
+    next.sort((a,b)=>b.ts-a.ts);
+    allArticles=next;
+    saveJSON(LS.cache,allArticles);
+    saveJSON(LS.lastFetch,Date.now());
+    index=0;applyAllFilters();showArticle();
+    last.textContent=next.length+" specialist stories · edition "+fmtTime(Date.parse(data.generatedAt));
+    try{handleWatchlistTriggers(allArticles)}catch(error){console.warn("Watchlist unavailable",error)}
+  }catch(error){
+    if(request!==scienceRequest)return;
+    last.textContent=allArticles.length?"Saved science edition · refresh unavailable":"Science edition unavailable · retry";
+    if(!allArticles.length)showFallback();
   }
-
-  if(!temp.length){
-    document.getElementById("last").textContent = allArticles.length ? "Saved edition · refresh unavailable" : "Edition unavailable · retry";
-    if(!allArticles.length) showFallback();
-    return;
-  }
-
-  // De-dupe
-  const seen = new Set();
-  const deduped = [];
-  for(const a of temp){
-    const key = hashKey(a);
-    if(seen.has(key)) continue;
-    seen.add(key);
-    deduped.push(a);
-  }
-
-  // Newest first
-  deduped.sort((a,b)=> (b.ts||0) - (a.ts||0));
-
-  // Save cache
-  allArticles = deduped;
-  saveJSON(LS.cache, allArticles);
-  saveJSON(LS.lastFetch, Date.now());
-
-  // Keyword trigger check
-  handleWatchlistTriggers(allArticles);
-
-  // Re-apply filters + render
-  applyAllFilters();
-  index = 0;
-  showArticle(+1);
-
-  document.getElementById("last").textContent = fmtTime(Date.now());
-  toast("Updated headlines ✨");
 }
 
 /* =========================
@@ -852,7 +810,7 @@ function toggleSettings(){
         <textarea id="sourcesTxt" placeholder="Outlet | https://example.com/rss">
 ${(settings.sources||DEFAULT_SOURCES).map(s => `${s.outlet} | ${s.url}`).join("\n")}
         </textarea>
-        <p class="note">Publisher names are used to match stories already present in the first-party Verifier edition. Reference URLs are stored for your settings only and are not fetched directly by this page.</p>
+        <p class="note">Saved publisher preferences are retained for future configuration. This edition uses four approved specialist publishers only; custom URLs are not fetched.</p>
       </div>
     </div>
 
@@ -1035,7 +993,7 @@ document.addEventListener("visibilitychange", ()=>{
    BOOT
    ========================= */
 const cachedArticles = loadJSON(LS.cache, []);
-allArticles = Array.isArray(cachedArticles) ? cachedArticles.filter(a=>a && typeof a.title==="string" && inferTopic(a.title+" "+(a.descText||"")+" "+(a.topic||""))) : [];
+allArticles = Array.isArray(cachedArticles) ? cachedArticles.filter(a=>a && typeof a.title==="string" && SCIENCE_SOURCE_IDS.has(a.sourceId)) : [];
 applyAllFilters();
 showArticle(+1);
 startAutoRefresh();
