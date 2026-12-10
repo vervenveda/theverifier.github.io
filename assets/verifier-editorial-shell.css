@@ -1,0 +1,17 @@
+/* VER-FA02A — scoped editorial chrome and reading presentation */
+@media screen{
+body.verifier-editorial-page:has(#app #commentList){padding:0 0 40px;background:#60606f;color:#fffefa}
+.verifier-editorial-page .editorial-return{max-width:960px;margin:18px auto 0;padding:0 16px;box-sizing:border-box}
+.verifier-editorial-page .editorial-return a{display:inline-flex;align-items:center;padding:7px 12px;border:1px solid #fffefa;border-radius:7px;background:#292929;color:#fffefa;text-decoration:none;font:400 16px/1.4 Nunito,Arial,sans-serif}
+.verifier-editorial-page #vnvHeaderAutoPopulate{background:#0c1d35!important;color:#fffefa!important}
+.verifier-editorial-page #vnvHeaderAutoPopulate .vnv-header-home{color:#fffefa!important}
+.verifier-editorial-page #vnvEnrichedMenuOverlay[data-open="true"]{z-index:2147483000!important}
+body.verifier-editorial-page:has(#app #commentList) #app,body.verifier-editorial-page:has(#app #commentList) .verifier-editorial-integrity{width:calc(100% - 28px)}
+body.verifier-editorial-page #modalBackdrop{z-index:2147483500;background:rgba(11,12,30,.72)}
+body.verifier-editorial-page:has(#app #commentList) #articleModal{width:min(1080px,calc(100vw - 28px));max-width:1080px;max-height:90vh;padding:clamp(18px,4vw,38px);overflow:auto;z-index:2147483501}
+body.verifier-editorial-page #articleModal .modal-header{padding-bottom:14px;border-bottom:1px solid #c8c8d1;align-items:flex-start}
+body.verifier-editorial-page:has(#app #commentList) #articleModal .modal-title{font:400 clamp(24px,3vw,36px)/1.25 Cinzel,Georgia,serif}
+body.verifier-editorial-page:has(#app #commentList) #articleModal .modal-body{max-width:80ch;margin:18px auto;max-height:60vh;line-height:1.85;padding-inline:4px 14px}
+body.verifier-editorial-page #articleModal .modal-close-btn{flex-shrink:0;min-width:40px;min-height:40px}
+}
+@media print{.verifier-editorial-page .editorial-return{display:none!important}}
