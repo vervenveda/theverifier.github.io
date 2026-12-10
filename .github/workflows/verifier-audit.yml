@@ -254,6 +254,11 @@ jobs:
       - name: Published edition client regression tests
         run: node --test scripts/test_news_client.cjs
 
+      - name: Science edition and classification regression tests
+        run: |
+          python -m unittest discover -s scripts -p 'test_science_edition.py' -v
+          node --test scripts/test_science_topics.cjs
+
       - name: Syntax-check Python feed builder
         run: python -m py_compile scripts/build_news_feed.py
 
