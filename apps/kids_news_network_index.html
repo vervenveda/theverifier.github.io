@@ -96,12 +96,7 @@ async function loadPrefs(){level=await C.getPreference("youngReadersLevel","youn
 $("level").addEventListener("change",async e=>{level=e.target.value;await C.setPreference("youngReadersLevel",level);renderSources();renderFact()});$("newFact").addEventListener("click",renderFact);$("fontDown").addEventListener("click",async()=>{font=Math.max(16,font-1);await C.setPreference("youngReadersFont",font);document.documentElement.style.setProperty("--fs",`${font}px`)});$("fontUp").addEventListener("click",async()=>{font=Math.min(23,font+1);await C.setPreference("youngReadersFont",font);document.documentElement.style.setProperty("--fs",`${font}px`)});(async()=>{await loadPrefs();renderSources();renderFact();loadAPOD()})();
 })();
 </script>
-<script src="https://vervenveda.com/assets/vnv-support.js" defer></script>
-<script src="https://vervenveda.com/assets/vnv-header-autopopulate.js"></script>
-<script>VNV_HEADER.mount({"title":"Young Readers Newsroom","subtitle":"The Verifier · Curated News Literacy","icon":"V","home":"../","replaceLegacy":true,"actions":[{"label":"The Verifier","href":"../"},{"label":"Reading Level","href":"#level"},{"label":"Science & Nature","href":"#scienceSources"},{"label":"World News","href":"#worldSources"}]});</script>
-<script src="https://vervenveda.com/assets/vnv-333-ticker.js"></script>
-<script src="https://vervenveda.com/assets/vnv-ticker-autopopulate.js" data-vnv-ticker-autopopulate></script>
-<script>VNV_TICKER.autoPopulate({label:"Young Readers Quick Links",max:10});</script>
+<script src="../assets/verifier-newsroom-shell.js?v=1" defer data-newsroom-title="Young Readers Newsroom"></script>
 <script src="https://vervenveda.com/assets/vnv-ecosystem-toolbar.js"></script>
 </body>
 </html>
