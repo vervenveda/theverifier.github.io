@@ -56,7 +56,7 @@
   function selectBriefingStories(stories){
     const now=Date.now()+5*60*1000;
     const sorted=(Array.isArray(stories)?stories:[])
-      .filter(story=>story?.title&&story?.link&&storyDate(story)>0&&storyDate(story)<=now)
+      .filter(story=>story?.title&&safePublisherLink(story?.link)&&storyDate(story)>0&&storyDate(story)<=now)
       .sort((a,b)=>storyDate(b)-storyDate(a));
     const selected=[],sources=new Set();
     for(const story of sorted){
@@ -64,16 +64,50 @@
       if(sources.has(source))continue;
       sources.add(source);
       selected.push(story);
-      if(selected.length===4)break;
+      if(selected.length===8)break;
     }
-    if(selected.length<4){
+    if(selected.length<8){
       for(const story of sorted){
         if(selected.includes(story))continue;
         selected.push(story);
-        if(selected.length===4)break;
+        if(selected.length===8)break;
       }
     }
     return selected;
+  }
+
+  // A feed reading is not a licensed full publisher article.
+  function safePublisherLink(value){
+    try{const url=new URL(value);return url.protocol==="https:"&&!url.username&&!url.password?url.href:null}catch{return null}
+  }
+  function readingDialog(){
+    let dialog=document.getElementById("verifierBriefingReader");
+    if(dialog)return dialog;
+    dialog=document.createElement("dialog");
+    dialog.id="verifierBriefingReader";
+    dialog.setAttribute("aria-labelledby","verifierReaderTitle");
+    dialog.innerHTML='<div class="briefing-reader-inner"><div class="briefing-reader-tools"><button type="button" data-reader-print>Print</button><button type="button" data-reader-close>Close ×</button></div><article class="briefing-reader-paper"><p data-reader-source></p><h2 id="verifierReaderTitle"></h2><p data-reader-date></p><p class="briefing-reader-notice">Publisher-provided feed excerpt · not the full publisher article or an independently verified finding.</p><div data-reader-text></div><p><a data-reader-original target="_blank" rel="noopener noreferrer">Read full report at original publisher ↗</a></p></article></div>';
+    let trigger=null;
+    dialog.addEventListener("close",()=>{trigger?.focus();trigger=null});
+    dialog.querySelector("[data-reader-close]").addEventListener("click",()=>dialog.close());
+    dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close()});
+    dialog.querySelector("[data-reader-print]").addEventListener("click",()=>{if(dialog.open)window.print()});
+    dialog.openStory=(story,button)=>{
+      const href=safePublisherLink(story.link);
+      if(!href)return;
+      trigger=button;
+      dialog.querySelector("[data-reader-source]").textContent=story.source||"Publisher source";
+      dialog.querySelector("#verifierReaderTitle").textContent=story.title;
+      const ms=storyDate(story);
+      dialog.querySelector("[data-reader-date]").textContent=[story.region,ms?new Date(ms).toLocaleString():""].filter(Boolean).join(" · ");
+      dialog.querySelector("[data-reader-text]").textContent=story.description||"No publisher excerpt is available. Consult the original source for the report.";
+      dialog.querySelector("[data-reader-original]").href=href;
+      if(!dialog.open)dialog.showModal();
+      dialog.querySelector(".briefing-reader-inner").scrollTop=0;
+      dialog.querySelector("[data-reader-close]").focus();
+    };
+    document.body.append(dialog);
+    return dialog;
   }
 
   function renderBriefing(){
@@ -102,7 +136,8 @@
           title.textContent=story.title;
 
           const desc=document.createElement("p");
-          desc.textContent=story.description||"Open the original publisher for the full report.";
+          const excerpt=String(story.description||"Publisher excerpt unavailable.");
+          desc.textContent=excerpt.length>150?excerpt.slice(0,147).replace(/\s+\S*$/,"")+"…":excerpt;
 
           const meta=document.createElement("div");
           meta.className="briefing-meta";
@@ -112,11 +147,13 @@
           if(ms)parts.push(new Date(ms).toLocaleString([], {month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}));
           meta.textContent=parts.join(" · ");
 
-          const link=document.createElement("a");
-          link.href=story.link;
-          link.target="_blank";
-          link.rel="noopener noreferrer";
-          link.textContent="Open original source →";
+          const link=document.createElement("button");
+          link.type="button";
+          link.className="briefing-read-button";
+          link.textContent="Read story";
+          link.setAttribute("aria-haspopup","dialog");
+          link.setAttribute("aria-label","Read story: "+story.title);
+          link.addEventListener("click",()=>readingDialog().openStory(story,link));
 
           article.append(source,title,desc,meta,link);
           grid.append(article);
