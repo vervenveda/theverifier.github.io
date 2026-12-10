@@ -44,13 +44,7 @@ function render(){const list=visible();const grid=$("grid");grid.replaceChildren
 $("search").addEventListener("input",render);$("region").addEventListener("change",render);$("language").addEventListener("change",render);$("selectFeeds").addEventListener("click",async()=>{sources.filter(s=>s.feed&&s.enabled!==false).forEach(s=>selected.add(s.id));await saveSelection();render()});load();
 })();
 </script>
-<script src="https://vervenveda.com/assets/vnv-support.js" defer></script>
-
-<script src="https://vervenveda.com/assets/vnv-header-autopopulate.js"></script>
-<script>VNV_HEADER.mount({"title":"Global Source Directory","subtitle":"The Verifier · Sources & Provenance","icon":"V","home":"../","replaceLegacy":true,"actions":[{"label":"The Verifier","href":"../"},{"label":"Daily Top 30","href":"daily_digest_index.html"},{"label":"Sources","href":"#sourceDirectoryMain"}]});</script>
-<script src="https://vervenveda.com/assets/vnv-333-ticker.js"></script>
-<script src="https://vervenveda.com/assets/vnv-ticker-autopopulate.js" data-vnv-ticker-autopopulate></script>
-<script>VNV_TICKER.autoPopulate({label:"Global Source Directory Quick Links",max:12});</script>
+<script src="../assets/verifier-newsroom-shell.js?v=1" defer data-newsroom-title="Global Source Directory"></script>
 <script src="https://vervenveda.com/assets/vnv-ecosystem-toolbar.js"></script>
 </body>
 </html>
