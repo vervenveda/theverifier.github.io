@@ -261,6 +261,16 @@ def science_edition(stories, health, generated_at):
         "sourceHealth": [h for h in health if h.get("id") in SCIENCE_SOURCE_IDS],
     }
 
+EDUCATION_SOURCE_IDS = frozenset({"edweek", "bbc-education", "inside-higher-ed", "guardian-education", "ala"})
+
+def education_edition(stories, health, generated_at):
+    selected = [s for s in stories if s.get("sourceId") in EDUCATION_SOURCE_IDS]
+    return {"schemaVersion": 1, "generatedAt": generated_at,
+            "method": "Dedicated education publisher edition",
+            "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
+            "sourceIds": sorted(EDUCATION_SOURCE_IDS), "storyCount": len(selected),
+            "stories": selected, "sourceHealth": [h for h in health if h.get("id") in EDUCATION_SOURCE_IDS]}
+
 def build() -> int:
     data = json.loads(REGISTRY.read_text(encoding="utf-8"))
     sources = [s for s in data.get("sources", []) if s.get("enabled") is not False]
@@ -303,6 +313,11 @@ def build() -> int:
         (OUT_DIR / "science.json").write_text(json.dumps(science, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     else:
         print("No specialist stories; preserving last known science edition")
+    education = education_edition(science_stories, health, payload["generatedAt"])
+    if education["storyCount"]:
+        (OUT_DIR / "education.json").write_text(json.dumps(education, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    else:
+        print("No education stories; preserving last known education edition")
     daily_path = DAILY_DIR / f"{generated.date().isoformat()}.json"
     daily_path.write_text(rendered, encoding="utf-8")
     print(f"Wrote {len(stories)} unique stories to {OUT_DIR / 'latest.json'}")

@@ -1,0 +1,1894 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-10T15:34:35.642034Z",
+  "method": "Dedicated education publisher edition",
+  "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
+  "sourceIds": [
+    "edweek",
+    "bbc-education",
+    "inside-higher-ed",
+    "guardian-education",
+    "ala"
+  ],
+  "storyCount": 83,
+  "stories": [
+    {
+      "id": "edweek:https://www.edweek.org/events/k-12-essentials-forum/pre-k-and-beyond-how-schools-can-best-support-early-learning",
+      "title": "Pre-K and Beyond: How Schools Can Best Support Early Learning",
+      "description": "Join this free virtual event to learn about expanding prekindergarten offerings and the new opportunities and challenges that presents.",
+      "link": "https://www.edweek.org/events/k-12-essentials-forum/pre-k-and-beyond-how-schools-can-best-support-early-learning",
+      "image": "",
+      "pubDate": "2027-01-21T19:00:00Z",
+      "pubMs": 1800558000000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/events/webinar/cbo-leadership-aligning-resources-staffing-and-district-priorities",
+      "title": "CBO Leadership: Aligning Resources, Staffing, and District Priorities",
+      "description": "Discover how district leaders can use the budget calendar to align resources, staffing, and strategic priorities.",
+      "link": "https://www.edweek.org/events/webinar/cbo-leadership-aligning-resources-staffing-and-district-priorities",
+      "image": "",
+      "pubDate": "2026-12-17T19:00:00Z",
+      "pubMs": 1797534000000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/events/webinar/digital-learning-for-engagement-impact-and-future-readiness",
+      "title": "Digital Learning for Engagement, Impact, and Future Readiness",
+      "description": "When every tool claims quality, how do you know what works? Join us for practical ways to evaluate digital curriculum and prove impact.",
+      "link": "https://www.edweek.org/events/webinar/digital-learning-for-engagement-impact-and-future-readiness",
+      "image": "",
+      "pubDate": "2026-12-16T19:00:00Z",
+      "pubMs": 1797447600000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/events/live-online-discussion/a-seat-at-the-table-how-education-leaders-can-solve-big-problems-fearlessly",
+      "title": "A Seat at the Table: How Education Leaders Can Solve Big Problems Fearlessly",
+      "description": "Join the discussion to learn how school and district leaders can best manage the endless pressures and decisionmaking they face daily.",
+      "link": "https://www.edweek.org/events/live-online-discussion/a-seat-at-the-table-how-education-leaders-can-solve-big-problems-fearlessly",
+      "image": "",
+      "pubDate": "2026-12-15T19:00:00Z",
+      "pubMs": 1797361200000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/events/k-12-essentials-forum/preparing-teachers-for-an-ai-heavy-world",
+      "title": "Preparing Teachers for an AI-Heavy World",
+      "description": "Join this free virtual event tackling critical questions about how to prepare teachers to use AI responsibly and effectively.",
+      "link": "https://www.edweek.org/events/k-12-essentials-forum/preparing-teachers-for-an-ai-heavy-world",
+      "image": "",
+      "pubDate": "2026-12-10T19:00:00Z",
+      "pubMs": 1796929200000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/teaching-learning/opinion-can-this-ai-tutor-turbocharge-math-learning/2026/12",
+      "title": "Can This AI Tutor Turbocharge Math Learning? (Opinion)",
+      "description": "Teachers aren't needed for this math tutor, even when students stumble, says its creator.",
+      "link": "https://www.edweek.org/teaching-learning/opinion-can-this-ai-tutor-turbocharge-math-learning/2026/12",
+      "image": "",
+      "pubDate": "2026-12-10T11:00:00Z",
+      "pubMs": 1796900400000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/leadership/8-free-cheat-sheets-to-help-educators-navigate-their-toughest-challenges/2026/12",
+      "title": "8 Free Cheat Sheets to Help Educators Navigate Their Toughest Challenges",
+      "description": "Download these handy resources with expert tips and best practices.",
+      "link": "https://www.edweek.org/leadership/8-free-cheat-sheets-to-help-educators-navigate-their-toughest-challenges/2026/12",
+      "image": "",
+      "pubDate": "2026-12-10T11:00:00Z",
+      "pubMs": 1796900400000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+      "description": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
+      "link": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/beb9/live/1dba8c50-f472-11f1-a84a-317f12e8f123.jpg",
+      "pubDate": "2026-12-10T08:18:07Z",
+      "pubMs": 1796890687000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/quick-takes/2026/12/10/key-podcast-ai-and-early-career-jobs",
+      "title": "The Key Podcast: AI and Early-Career Jobs",
+      "description": "The Key Podcast: AI and Early-Career Jobs sara.custer@in… Thu, 12/10/2026 - 03:00 AM Byline(s) IHE Staff The Key Podcast: AI and Early-Career Jobs sara.custer@in… Thu, 12/10/2026 - 03:00 AM Byline(s) IHE Staff",
+      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/10/key-podcast-ai-and-early-career-jobs",
+      "image": "",
+      "pubDate": "2026-12-10T08:00:00Z",
+      "pubMs": 1796889600000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/student-success/health-wellness/2026/12/10/push-put-988-college-student-ids",
+      "title": "The Push to Put 988 on College Student IDs",
+      "description": "The Push to Put 988 on College Student IDs Joshua.Bay Thu, 12/10/2026 - 03:00 AM A national student-led initiative aims to make the crisis lifeline more visible while complementing existing campus mental health services. Byline(s) Joshua Bay The Push to Put 988 on College Student IDs Joshua.Bay Thu, 12/10/2026 - 03:00 AM A national student-led initiative aims to make the crisis lifeline more visible while complementing existing campus mental health services. Byline(s) Joshua Bay",
+      "link": "https://www.insidehighered.com/news/student-success/health-wellness/2026/12/10/push-put-988-college-student-ids",
+      "image": "",
+      "pubDate": "2026-12-10T08:00:00Z",
+      "pubMs": 1796889600000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/quick-takes/2026/12/10/texas-ag-paxton-makes-last-push-end-daca-nationwide",
+      "title": "Texas AG Paxton Seeks to End DACA Nationwide",
+      "description": "Texas AG Paxton Seeks to End DACA Nationwide Olivia.sanchez Thu, 12/10/2026 - 03:00 AM Byline(s) Olivia Sanchez Texas AG Paxton Seeks to End DACA Nationwide Olivia.sanchez Thu, 12/10/2026 - 03:00 AM Byline(s) Olivia Sanchez",
+      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/10/texas-ag-paxton-makes-last-push-end-daca-nationwide",
+      "image": "",
+      "pubDate": "2026-12-10T08:00:00Z",
+      "pubMs": 1796889600000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/opinion/columns/editors-note/2026/12/10/ai-job-disruption-could-be-higher-eds-moment-shine",
+      "title": "AI Job Disruption Could Be Higher Ed’s Moment to Shine",
+      "description": "AI Job Disruption Could Be Higher Ed’s Moment to Shine sara.custer@in… Thu, 12/10/2026 - 03:00 AM Institutions have spent more than a decade responding to labor market needs. Now they’ll need to do it faster—and at scale. Byline(s) Sara Custer AI Job Disruption Could Be Higher Ed’s Moment to Shine sara.custer@in… Thu, 12/10/2026 - 03:00 AM Institutions have spent more than a decade responding to labor market needs. Now they’ll need to do it faster—and at scale. Byline(s) Sara Custer",
+      "link": "https://www.insidehighered.com/opinion/columns/editors-note/2026/12/10/ai-job-disruption-could-be-higher-eds-moment-shine",
+      "image": "",
+      "pubDate": "2026-12-10T08:00:00Z",
+      "pubMs": 1796889600000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/government/science-research-policy/2026/12/10/how-proposed-farm-bill-could-support-public-land",
+      "title": "How the Proposed Farm Bill Could Support Public Land-Grants",
+      "description": "How the Proposed Farm Bill Could Support Public Land-Grants jessica.blake@… Thu, 12/10/2026 - 03:00 AM Congress is working to pass the sweeping legislation, which includes agriculture research funding and federal food assistance, before the end of the year. Byline(s) Jessica Blake How the Proposed Farm Bill Could Support Public Land-Grants jessica.blake@… Thu, 12/10/2026 - 03:00 AM Congress is working to pass the sweeping legislation, which includes agriculture research funding and federal food assistance, before the end of the year. Byline(s) Jessica Blake",
+      "link": "https://www.insidehighered.com/news/government/science-research-policy/2026/12/10/how-proposed-farm-bill-could-support-public-land",
+      "image": "",
+      "pubDate": "2026-12-10T08:00:00Z",
+      "pubMs": 1796889600000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/quick-takes/2026/12/10/north-carolina-community-colleges-underspent-faculty-pay",
+      "title": "N.C. Community Colleges Underspent on Faculty Pay By $10M in 4 Years",
+      "description": "N.C. Community Colleges Underspent on Faculty Pay By $10M in 4 Years Olivia.sanchez Thu, 12/10/2026 - 03:00 AM Byline(s) Olivia Sanchez N.C. Community Colleges Underspent on Faculty Pay By $10M in 4 Years Olivia.sanchez Thu, 12/10/2026 - 03:00 AM Byline(s) Olivia Sanchez",
+      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/10/north-carolina-community-colleges-underspent-faculty-pay",
+      "image": "",
+      "pubDate": "2026-12-10T08:00:00Z",
+      "pubMs": 1796889600000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/diversity/race-ethnicity/2026/12/10/new-book-urges-leaders-see-diversity-among-noncitizens",
+      "title": "New Book Urges College Leaders to Broaden Their Idea of Who Noncitizens Are",
+      "description": "New Book Urges College Leaders to Broaden Their Idea of Who Noncitizens Are Olivia.sanchez Thu, 12/10/2026 - 03:00 AM An author of Beyond Dreamers: Transitions to Adulthood in an Uncertain Age said that even positive stereotypes about noncitizen students can be detrimental. Byline(s) Olivia Sanchez New Book Urges College Leaders to Broaden Their Idea of Who Noncitizens Are Olivia.sanchez Thu, 12/10/2026 - 03:00 AM An author of Beyond Dreamers: Transitions to Adulthood in an Uncertain Age said that even positive stereotypes about noncitizen students can be detrimental. Byline(s) Olivia Sanchez",
+      "link": "https://www.insidehighered.com/news/diversity/race-ethnicity/2026/12/10/new-book-urges-leaders-see-diversity-among-noncitizens",
+      "image": "",
+      "pubDate": "2026-12-10T08:00:00Z",
+      "pubMs": 1796889600000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/diversity/sex-gender/2026/12/10/texas-christian-ends-women-and-gender-studies-major",
+      "title": "Texas Christian University Ends Women and Gender Studies Major",
+      "description": "Texas Christian University Ends Women and Gender Studies Major Sara Weissman Thu, 12/10/2026 - 03:00 AM Officials attribute the major’s dissolution to paltry enrollment, down to two students. But faculty say the program lacked support and didn’t deserve its abrupt demise. Byline(s) Sara Weissman Texas Christian University Ends Women and Gender Studies Major Sara Weissman Thu, 12/10/2026 - 03:00 AM Officials attribute the major’s dissolution to paltry enrollment, down to two students. But faculty say the program lacked support and didn’t deserve its abrupt demise. Byline(s) Sara Weissman",
+      "link": "https://www.insidehighered.com/news/diversity/sex-gender/2026/12/10/texas-christian-ends-women-and-gender-studies-major",
+      "image": "",
+      "pubDate": "2026-12-10T08:00:00Z",
+      "pubMs": 1796889600000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/opinion/columns/beyond-transfer/2026/12/10/building-academic-programs-around-student-mobility",
+      "title": "Transfer by Design",
+      "description": "Transfer by Design quintina.barne… Thu, 12/10/2026 - 03:00 AM Building academic programs around student mobility. Byline(s) Hideo Tsuchida Transfer by Design quintina.barne… Thu, 12/10/2026 - 03:00 AM Building academic programs around student mobility. Byline(s) Hideo Tsuchida",
+      "link": "https://www.insidehighered.com/opinion/columns/beyond-transfer/2026/12/10/building-academic-programs-around-student-mobility",
+      "image": "",
+      "pubDate": "2026-12-10T08:00:00Z",
+      "pubMs": 1796889600000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/opinion/views/2026/12/10/bigger-role-graduate-school-opinion",
+      "title": "A Bigger Role for the Graduate School",
+      "description": "A Bigger Role for the Graduate School Elizabeth Redden Thu, 12/10/2026 - 03:00 AM Historically, graduate schools have mostly served as referees. It’s time they take on the additional job of coach. Byline(s) Stephen M. Roth A Bigger Role for the Graduate School Elizabeth Redden Thu, 12/10/2026 - 03:00 AM Historically, graduate schools have mostly served as referees. It’s time they take on the additional job of coach. Byline(s) Stephen M. Roth",
+      "link": "https://www.insidehighered.com/opinion/views/2026/12/10/bigger-role-graduate-school-opinion",
+      "image": "",
+      "pubDate": "2026-12-10T08:00:00Z",
+      "pubMs": 1796889600000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/us-news/2026/dec/09/trump-administration-american-bar-association-law-school-accreditor",
+      "title": "Trump administration removes American Bar Association as official accreditor of law schools",
+      "description": "Schools can still receive accreditation ⁠from ABA, but may need alternative ​accreditors to receive federal student aid The US Department of Education on Wednesday ended the ⁠American Bar Association’s 74-year run as the federally recognized accreditor of US law schools after finding that its accreditation division ⁠was not sufficiently independent. Nicholas Kent, the under secretary ⁠of education, said in a letter to the ABA that the organization’s status as the government’s designated law school accreditor was “terminated, ⁠effective immediately”. The decision comes after nearly two years of escalating conflict between the ABA and the Trump administration. Continue reading...",
+      "link": "https://www.theguardian.com/us-news/2026/dec/09/trump-administration-american-bar-association-law-school-accreditor",
+      "image": "https://i.guim.co.uk/img/media/ad467c01c3ed547490240809f2d1961cd6865521/197_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=026e74b364babe8237ca3dde405b2e3c",
+      "pubDate": "2026-12-10T00:53:20Z",
+      "pubMs": 1796864000000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/leadership/opinion-why-i-wish-my-high-school-would-drop-parent-teacher-conferences/2026/12",
+      "title": "Why I Wish My High School Would Drop Parent-Teacher Conferences (Opinion)",
+      "description": "They are exhausting and send the wrong message about learning to students and parents.",
+      "link": "https://www.edweek.org/leadership/opinion-why-i-wish-my-high-school-would-drop-parent-teacher-conferences/2026/12",
+      "image": "",
+      "pubDate": "2026-12-09T20:51:59Z",
+      "pubMs": 1796849519000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/policy-politics/trump-admin-ramps-up-efforts-on-parental-rights-and-student-gender-policies/2026/12",
+      "title": "Trump Admin. Ramps Up Efforts on Parental Rights and Student Gender Policies",
+      "description": "The Justice Department suggests the adoption of rules making it easier for parents to assert their rights.",
+      "link": "https://www.edweek.org/policy-politics/trump-admin-ramps-up-efforts-on-parental-rights-and-student-gender-policies/2026/12",
+      "image": "",
+      "pubDate": "2026-12-09T17:40:21Z",
+      "pubMs": 1796838021000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss",
+      "title": "More universities at risk of going bust, report says",
+      "description": "The National Audit Office says 44,000 students are at institutions that could fold within a year",
+      "link": "https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e63/live/e4eecfd0-f3cc-11f1-b69c-7967aa6eaa8e.jpg",
+      "pubDate": "2026-12-09T12:34:44Z",
+      "pubMs": 1796819684000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/leadership/the-best-books-for-teachers-and-school-leaders-from-math-to-screen-time/2026/12",
+      "title": "The Best Books for Teachers and School Leaders, From Math to Screen Time",
+      "description": "This year's book recommendations span topics such as leadership, tech saturation, and teaching strategies.",
+      "link": "https://www.edweek.org/leadership/the-best-books-for-teachers-and-school-leaders-from-math-to-screen-time/2026/12",
+      "image": "",
+      "pubDate": "2026-12-09T12:00:00Z",
+      "pubMs": 1796817600000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
+      "title": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
+      "description": "Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo, drew concerns for years. Harvard said she has left the university This story was supported by the Pulitzer Center . Harvard University has for years been warned by experts that one of its managers has used social media and other outlets to champion a sanctioned rebel movement that is backed by Rwanda and accused of war crimes in the eastern Democratic Republic of the Congo , a Guardian investigation found. Continue reading...",
+      "link": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
+      "image": "https://i.guim.co.uk/img/media/8d573bc79161d0e805faf329e30f9af74216b7b5/0_0_3000_2400/master/3000.png?width=140&quality=85&auto=format&fit=max&s=fe45a5a65612449fa036fc124963cf95",
+      "pubDate": "2026-12-09T11:00:38Z",
+      "pubMs": 1796814038000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/technology/education-weeks-2026-word-of-the-year-is/2026/12",
+      "title": "Education Week's 2026 Word of the Year Is ...",
+      "description": "The choice reflects questions schools face about responsible use of technology and the dramatic shifts it has sparked.",
+      "link": "https://www.edweek.org/technology/education-weeks-2026-word-of-the-year-is/2026/12",
+      "image": "",
+      "pubDate": "2026-12-09T10:00:00Z",
+      "pubMs": 1796810400000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/leadership/how-school-districts-are-rethinking-athletics-amid-shrinking-enrollment/2026/12",
+      "title": "How School Districts Are Rethinking Athletics Amid Shrinking Enrollment",
+      "description": "Others are investing in expanding sports in efforts to recruit families to their schools",
+      "link": "https://www.edweek.org/leadership/how-school-districts-are-rethinking-athletics-amid-shrinking-enrollment/2026/12",
+      "image": "",
+      "pubDate": "2026-12-09T09:00:00Z",
+      "pubMs": 1796806800000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/c623j28p8zlko?at_medium=RSS&at_campaign=rss",
+      "title": "AI revision adverts aimed at students banned after making misleading claims",
+      "description": "The watchdog says it has banned social media posts promoting AI revision tools that were found to be misleading.",
+      "link": "https://www.bbc.co.uk/news/articles/c623j28p8zlko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13ea/live/f3c9bc30-f300-11f1-b77b-4144a083dc41.jpg",
+      "pubDate": "2026-12-09T01:11:36Z",
+      "pubMs": 1796778696000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/09/thousands-of-students-at-universities-at-risk-of-closure-says-watchdog",
+      "title": "Up to 44,000 students are at universities facing closure, spending watchdog warns",
+      "description": "National Audit Office says ‘acute financial concerns’ have left 15 institutions in danger of collapse within a year Universities have been urged to be more transparent about their finances after spending watchdogs warned that 44,000 students in England are enrolled at 15 institutions at risk of closure within a year. The National Audit Office said the number of higher education providers at risk of failure had more than doubled in two years and students could be left with loan debts and no final qualification. Continue reading...",
+      "link": "https://www.theguardian.com/education/2026/dec/09/thousands-of-students-at-universities-at-risk-of-closure-says-watchdog",
+      "image": "https://i.guim.co.uk/img/media/b368133137e8bd0e3dfb16d565d4dfa470b2efb7/645_801_3558_2847/master/3558.jpg?width=140&quality=85&auto=format&fit=max&s=a12e1fa3684f3fa25fbc59456a71439d",
+      "pubDate": "2026-12-09T00:01:52Z",
+      "pubMs": 1796774512000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
+      "title": "MPs approve £3bn plan to begin restoration of Houses of Parliament – UK politics live",
+      "description": "Commons votes by majority of 212 to back seven years of preparatory work on crumbling Palace of Westminster Adults who have sex with children under the age of 16 will face prosecution for rape even if they have consent, under new laws to be introduced in England and Wales. Caroline Davies has the story. At her press conference, Kemi Badenoch also claimed that Andy Burnham had “something to hide” because he had not yet released full details of all the meetings he had with Manchester City when he was mayor of Greater Manchester. What is very suspicious about what’s happened with Manchester City is that the prime minister gave an interview where he said he only had one meeting. And now we know that there are multiple meetings that took place – I believe, up to 14. My view is that there’s only one reason why he would not have said that he had up to 14 meetings, and that is because there is something to hide. Continue reading...",
+      "link": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
+      "image": "https://i.guim.co.uk/img/media/d42eff086a6baee8f38afbe29477e10fe05703d9/697_0_6970_5576/master/6970.jpg?width=140&quality=85&auto=format&fit=max&s=fbd35936c344c7ad12a1bc4bb4c2b872",
+      "pubDate": "2026-12-08T19:56:15Z",
+      "pubMs": 1796759775000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/videos/cmz742ven1j0o?at_medium=RSS&at_campaign=rss",
+      "title": "Has Australia's social media ban actually worked?",
+      "description": "BBC Verify looks into the effect of Australia's social media ban for under-16s, and if it is actually working.",
+      "link": "https://www.bbc.co.uk/news/videos/cmz742ven1j0o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47ae/live/c1bcade0-f32a-11f1-a094-5fdc692f3e33.jpg",
+      "pubDate": "2026-12-08T18:57:27Z",
+      "pubMs": 1796756247000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/videos/cmewvpke948yo?at_medium=RSS&at_campaign=rss",
+      "title": "Belfast students give their thoughts on the under-16 social media ban",
+      "description": "YouTube, TikTok, Snapchat, Instagram are among the platforms to be banned for under-16s",
+      "link": "https://www.bbc.co.uk/news/videos/cmewvpke948yo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3c1/live/cef92840-f329-11f1-be71-e7f20e05de79.jpg",
+      "pubDate": "2026-12-08T17:22:45Z",
+      "pubMs": 1796750565000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
+      "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
+      "description": "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.",
+      "link": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c42/live/2f310430-f32f-11f1-bdf3-0bcad70d3196.jpg",
+      "pubDate": "2026-12-08T17:14:28Z",
+      "pubMs": 1796750068000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/08/london-private-school-fined-taking-fees-children-putin-ally",
+      "title": "London private school fined £140,000 for taking fees for children of jailed Putin ally",
+      "description": "Royal Russell school in Croydon accepted tuition costs from relative of Dmitrii Ovsiannikov, who was guilty of breach of UK sanctions A private school in south London has been fined £140,000 for breaching UK sanctions after accepting tuition fees for educating the children of a jailed ally of Vladimir Putin. The Office of Financial Sanctions Implementation (OFSI) announced on Tuesday that it had fined the Royal Russell school in Croydon, whose former pupils include the actor Martin Clunes and the Conservative MP Mims Davies , for breaching the UK’s Russia sanctions after receiving 10 payments totalling £192,039.87 between 17 June 2020 and 24 April 2024. Continue reading...",
+      "link": "https://www.theguardian.com/education/2026/dec/08/london-private-school-fined-taking-fees-children-putin-ally",
+      "image": "https://i.guim.co.uk/img/media/489affae96c307f445409172e9902b35ef89b1bd/2569_7_1550_1240/master/1550.jpg?width=140&quality=85&auto=format&fit=max&s=6bca32f6020b95ee66910eb78d1bde9e",
+      "pubDate": "2026-12-08T17:06:17Z",
+      "pubMs": 1796749577000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/c3n0lpe572geo?at_medium=RSS&at_campaign=rss",
+      "title": "Ofsted school inspections shaken up after union criticism",
+      "description": "Education unions said they had no confidence in the system introduced in 2025.",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0lpe572geo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ce94/live/76a1b7b0-f302-11f1-b77b-4144a083dc41.jpg",
+      "pubDate": "2026-12-08T13:20:37Z",
+      "pubMs": 1796736037000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/leadership/ai-in-schools-in-2026-6-lessons-for-principals-on-when-to-hit-the-brakes/2026/12",
+      "title": "AI in Schools in 2026: 6 Lessons for Principals on When to Hit the Brakes",
+      "description": "Read these perspectives on how best to approach artificial intelligence in schools.",
+      "link": "https://www.edweek.org/leadership/ai-in-schools-in-2026-6-lessons-for-principals-on-when-to-hit-the-brakes/2026/12",
+      "image": "",
+      "pubDate": "2026-12-08T13:00:00Z",
+      "pubMs": 1796734800000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/advertise/the-wired-marketer-the-words-k-12-leaders-wish-youd-stop-using-12-8-26/2026/12",
+      "title": "The WirED Marketer: The words K-12 leaders wish you'd stop using. - 12/8/26",
+      "description": "Plus, what to do if you don’t have student outcome data.",
+      "link": "https://www.edweek.org/advertise/the-wired-marketer-the-words-k-12-leaders-wish-youd-stop-using-12-8-26/2026/12",
+      "image": "",
+      "pubDate": "2026-12-08T12:00:00Z",
+      "pubMs": 1796731200000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/technology/opinion-do-cellphone-bans-have-an-impact-on-student-achievement-what-a-new-study-says/2026/12",
+      "title": "Do Cellphone Bans Have an Impact on Student Achievement? What a New Study Says (Opinion)",
+      "description": "The goal of the research was an effort to understand the tie between the devices and learning loss.",
+      "link": "https://www.edweek.org/technology/opinion-do-cellphone-bans-have-an-impact-on-student-achievement-what-a-new-study-says/2026/12",
+      "image": "",
+      "pubDate": "2026-12-08T11:00:00Z",
+      "pubMs": 1796727600000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/crn80pj57xelo?at_medium=RSS&at_campaign=rss",
+      "title": "More than half of secondary pupils have additional support needs",
+      "description": "A record number of Scottish pupils are registered as having an additional support need.",
+      "link": "https://www.bbc.co.uk/news/articles/crn80pj57xelo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23bf/live/49397c20-f2e6-11f1-9540-23dedee026a3.jpg",
+      "pubDate": "2026-12-08T10:15:24Z",
+      "pubMs": 1796724924000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/commentisfree/2026/dec/08/tax-rich-fund-schools-invest-clean-energy-guardian-readers-andy-burnham-10-year-plan",
+      "title": "Tax the rich, fund schools and invest in clean energy – what Guardian readers want from Andy Burnham’s 10-year plan",
+      "description": "Ditching first past the post, rejoining the EU and confronting the threat of AI are just some of your suggestions for the PM Andy Burnham is expected to unveil his much-anticipated 10-year plan this month. The prime minister has promised it will “lay a path for this country to go forward”. We asked people in the UK to tell us what they want to see in the plan and the issues they would like Burnham to address. About 400 people responded to an online callout, with the topics discussed ranging from the climate crisis to wealth inequality, AI, housing and the relationship with Europe. Continue reading...",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/08/tax-rich-fund-schools-invest-clean-energy-guardian-readers-andy-burnham-10-year-plan",
+      "image": "https://i.guim.co.uk/img/media/b72743bfb79ef488419a70280021aadc81d5d986/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=bebd2934b1e20082a512489fdf2cb305",
+      "pubDate": "2026-12-08T08:00:54Z",
+      "pubMs": 1796716854000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/teaching-learning/an-interactive-guide-to-spot-adhd-symptoms-in-girls-vs-boys/2026/12",
+      "title": "An Interactive Guide to Spot ADHD Symptoms in Girls vs. Boys",
+      "description": "Boys’ symptoms are typically disruptive compared with girls’ internalized manifestations.",
+      "link": "https://www.edweek.org/teaching-learning/an-interactive-guide-to-spot-adhd-symptoms-in-girls-vs-boys/2026/12",
+      "image": "",
+      "pubDate": "2026-12-08T08:00:00Z",
+      "pubMs": 1796716800000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/policy-politics/opinion-the-best-and-worst-of-2026s-education-news/2026/12",
+      "title": "The Best and Worst of 2026’s Education News (Opinion)",
+      "description": "American education hit some troubling lows in 2026, but there are glimmers of hope on the horizon.",
+      "link": "https://www.edweek.org/policy-politics/opinion-the-best-and-worst-of-2026s-education-news/2026/12",
+      "image": "",
+      "pubDate": "2026-12-08T06:00:00Z",
+      "pubMs": 1796709600000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/teaching-learning/social-studies-demands-lots-of-reading-can-teachers-help-teens-who-struggle/2026/12",
+      "title": "Social Studies Demands Lots of Reading. Can Teachers Help Teens Who Struggle?",
+      "description": "At an annual social studies conference, two educators explain how to integrate literacy support.",
+      "link": "https://www.edweek.org/teaching-learning/social-studies-demands-lots-of-reading-can-teachers-help-teens-who-struggle/2026/12",
+      "image": "",
+      "pubDate": "2026-12-07T23:41:11Z",
+      "pubMs": 1796686871000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/07/ofsted-school-inspections-during-sats-week-before-christmas-lucy-powell-headteachers",
+      "title": "Ofsted to pause school inspections during Sats and in week before Christmas",
+      "description": "Exclusive: Lucy Powell, the education secretary, is expected to set out reforms on Tuesday that will ease pressure on England’s headteachers and rebuild trust School inspections will be banned during Sats tests and in the week before Christmas as part of reforms aimed at easing pressure on England’s headteachers and rebuilding their trust in the system, the Guardian understands. The change is one of a package of measures expected to be outlined on Tuesday by the education secretary, Lucy Powell, after complaints from headteachers that Ofsted’s latest school inspection system is stressful and damaging to their mental health. Continue reading...",
+      "link": "https://www.theguardian.com/education/2026/dec/07/ofsted-school-inspections-during-sats-week-before-christmas-lucy-powell-headteachers",
+      "image": "https://i.guim.co.uk/img/media/6f1696d0b861afb90fbed5c2af03b241ce37698a/1277_0_6668_5335/master/6668.jpg?width=140&quality=85&auto=format&fit=max&s=570b262f3d33c7e28574de78d563a173",
+      "pubDate": "2026-12-07T22:30:42Z",
+      "pubMs": 1796682642000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+      "title": "Social media to be banned for under-16s from May",
+      "description": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7ad/live/a86bf040-f28e-11f1-99b6-a35a62fa4264.jpg",
+      "pubDate": "2026-12-07T22:30:03Z",
+      "pubMs": 1796682603000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/commentisfree/2026/dec/07/the-guardian-view-on-health-inequality-britain-cannot-grow-its-way-out-of-sickness",
+      "title": "The Guardian view on health inequality: Britain cannot grow its way out of sickness",
+      "description": "The country has become richer while its collective resources have dwindled. Reversing that trend could improve both public health and economic prosperity Conventional wisdom holds that economic growth comes first and better health follows. Sir Michael Marmot’s third report into the human cost of inequality suggests the opposite is true. His first review in 2010 argued that social injustice makes people ill. His second report a decade later showed how government policy, notably austerity, had exacerbated that unfairness. The third , launched on Monday, argues that the resulting ill health is an obstacle to economic recovery. England is becoming more unequal and sicker. In the decade to 2024, life expectancy rose in richer areas, but fell in deprived ones. In the poorer half of neighbourhoods, average healthy life expectancy is below pension age. In short: work all your life, take your pension and get sick. Tackling this, Sir Michael says, is a moral imperative. It is social and economic inequalities that produce health inequalities. Since 1980, the review shows Britain’s private wealth has more than quadrupled in real terms, while its net public wealth has turned negative. The count",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/07/the-guardian-view-on-health-inequality-britain-cannot-grow-its-way-out-of-sickness",
+      "image": "https://i.guim.co.uk/img/media/a12879c2fceba1909107259a972cddc517663e94/133_0_3372_2697/master/3372.jpg?width=140&quality=85&auto=format&fit=max&s=f7a613c8daf926df0aa39d4bf96c2928",
+      "pubDate": "2026-12-07T18:30:33Z",
+      "pubMs": 1796668233000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/07/uk-parents-teachers-are-you-affected-bypotential-closure-of-state-school",
+      "title": "UK parents and teachers: are you affected by a potential closure of a state school in your area?",
+      "description": "We would like hear from parents, teachers and others who may be affected by a potential state school closure where they live Some state schools across rural and urban areas in the UK are currently threatened with closure. In London, a decline in pupil numbers, driven by falling birth rates, expensive housing and families moving out of the capital, are the reasons behind several primary and secondary schools closing over the last few years. Continue reading...",
+      "link": "https://www.theguardian.com/education/2026/dec/07/uk-parents-teachers-are-you-affected-bypotential-closure-of-state-school",
+      "image": "https://i.guim.co.uk/img/media/3d2900a5e9fe0fe3ff645b738b551dee5500c7c0/269_0_4672_3737/master/4672.jpg?width=140&quality=85&auto=format&fit=max&s=3dd01224b687a4a0e9122c0fd52ed6d3",
+      "pubDate": "2026-12-07T16:34:37Z",
+      "pubMs": 1796661277000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/commentisfree/2026/dec/07/labour-education-plan-england-children-teacher-schools-exam",
+      "title": "What will Labour’s education plan mean for England’s left-behind children? This headteacher told me | Polly Toynbee",
+      "description": "The era of schools as miserable exam factories has failed many. I found out how a broader idea of learning will serve our young people “How to disagree agreeably” is part of oracy teaching in the draft national curriculum for England, but Kemi Badenoch would fail given her preposterous response to Labour’s reforms. “This policy will destroy educational outcomes for a generation. I choose my words very carefully: this is not just malign, this is evil,” claimed the Tory leader at PMQs last week . She risks running out of vocab: what words are left in her lexicon for genocidal dictators? (Ironically, in her stout defence of grammar tests for year 6 pupils, she couldn’t actually define a fronted adverbial .) Beyond Westminster’s ideological fixations, the plans are widely celebrated for releasing children from the straitjacket of narrow academic subjects. Humanities, made optional with the scrapping of the Ebacc, are joined by a wide array of vocational GCSEs including engineering and robotics, business and finance, construction, creative industries and media, design, healthcare, ceramics and more. “Equality of esteem” between vocational and academic GCSEs is the aim: this time, can it",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/07/labour-education-plan-england-children-teacher-schools-exam",
+      "image": "https://i.guim.co.uk/img/media/b1ae9102feeb784639f3a0977213741d26efe81c/359_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=9dc8d7d02883f154c037d2094fe5ca7f",
+      "pubDate": "2026-12-07T16:33:48Z",
+      "pubMs": 1796661228000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cqp86498jj48o?at_medium=RSS&at_campaign=rss",
+      "title": "New Welsh-language tests could help diagnose dyslexia earlier, says expert",
+      "description": "Dr Marjorie Thomas hopes the new tests will help pupils get the support they need at the right time.",
+      "link": "https://www.bbc.co.uk/news/articles/cqp86498jj48o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0001/live/8c621660-f250-11f1-99a1-253766e7ad8b.png",
+      "pubDate": "2026-12-07T15:57:22Z",
+      "pubMs": 1796659042000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/business/2026/dec/06/universities-are-part-of-the-bedrock-of-uk-plc-but-they-are-being-left-to-sink-or-swim",
+      "title": "Universities are part of the bedrock of UK plc but theyare being left to sink or swim | Heather Stewart",
+      "description": "Speed and scale of migration crackdown heaps more pressure on an important sector already starved of adequate funding and now cutting jobs When the Chinese owners of British Steel in Scunthorpe threatened to walk away last year, shutting down its historic blast furnaces, Labour dragged MPs to Westminster on a Saturday to legislate, so that ministers could take control . A year later, after negotiations foundered, British Steel was nationalised and the government whacked up tariffs on steel imports, in the hope of giving domestic production a chance. “Strong nations in a world like this need to make steel,” Keir Starmer said at the time. Continue reading...",
+      "link": "https://www.theguardian.com/business/2026/dec/06/universities-are-part-of-the-bedrock-of-uk-plc-but-they-are-being-left-to-sink-or-swim",
+      "image": "https://i.guim.co.uk/img/media/bb21cd1b1299563869e56f85a39d62ef63524f73/284_0_5143_4115/master/5143.jpg?width=140&quality=85&auto=format&fit=max&s=d05804e5efe117acf3a373cc8c753310",
+      "pubDate": "2026-12-06T11:10:30Z",
+      "pubMs": 1796555430000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cqx2ex1g7345o?at_medium=RSS&at_campaign=rss",
+      "title": "Should you kiss a baby? How conflicting advice is leaving new parents anxious",
+      "description": "An incident with a stranger led Alicia McDonald to look into the risks that very young children face when it comes to contact with others.",
+      "link": "https://www.bbc.co.uk/news/articles/cqx2ex1g7345o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af49/live/71294bb0-ed7e-11f1-b51d-fbf7c298adc7.jpg",
+      "pubDate": "2026-12-05T08:42:31Z",
+      "pubMs": 1796460151000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/c39w97nz42kwo?at_medium=RSS&at_campaign=rss",
+      "title": "Desk lunches and leaky pipes: The squeeze on ageing school buildings",
+      "description": "Education authorities in NI are facing a schools maintenance backlog of approximately £800m.",
+      "link": "https://www.bbc.co.uk/news/articles/c39w97nz42kwo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a99/live/217fae60-f003-11f1-8e99-17a57ee02872.jpg",
+      "pubDate": "2026-12-05T00:00:15Z",
+      "pubMs": 1796428815000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cmy86y3leljgo?at_medium=RSS&at_campaign=rss",
+      "title": "Government backs proposed law extending compulsory sex education to 18",
+      "description": "The bill would legally require all further education providers in England to teach RSE to under-18s.",
+      "link": "https://www.bbc.co.uk/news/articles/cmy86y3leljgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fb7/live/e472c8e0-e8d2-11f1-bc7e-81f081e11daa.jpg",
+      "pubDate": "2026-12-04T17:30:31Z",
+      "pubMs": 1796405431000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/c6vg2jem2x7vo?at_medium=RSS&at_campaign=rss",
+      "title": "Children still being left behind because of where they live, Ofsted warns",
+      "description": "The watchdog has published its first annual report since changing its inspections system last year.",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2jem2x7vo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c6d/live/ad61fae0-ef14-11f1-ac3d-8f9cc99cd63e.jpg",
+      "pubDate": "2026-12-03T13:37:50Z",
+      "pubMs": 1796305070000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/c6n4edw1v77do?at_medium=RSS&at_campaign=rss",
+      "title": "Parents of baby who died in nursery say CCTV pilot is 'leap forward'",
+      "description": "The pilot will test CCTV in up to 90 nurseries in England from September 2027.",
+      "link": "https://www.bbc.co.uk/news/articles/c6n4edw1v77do?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ced/live/d98f81f0-edcf-11f1-a750-ab88967d5025.jpg",
+      "pubDate": "2026-12-03T11:48:07Z",
+      "pubMs": 1796298487000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/ckq6e0qpd28qo?at_medium=RSS&at_campaign=rss",
+      "title": "Badenoch brands school plans 'evil' in angry clash with PM",
+      "description": "The prime minister hit back at PMQs, accusing the Tories of turning schools into \"exam factories\".",
+      "link": "https://www.bbc.co.uk/news/articles/ckq6e0qpd28qo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23eb/live/747cbc90-ee67-11f1-99a1-253766e7ad8b.png",
+      "pubDate": "2026-12-02T17:21:15Z",
+      "pubMs": 1796232075000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cqx2e5n5e709o?at_medium=RSS&at_campaign=rss",
+      "title": "Navigating the first Christmas without a loved one - from those who have done it",
+      "description": "Three women tell us how they cope over the festive period having lost parents and children.",
+      "link": "https://www.bbc.co.uk/news/articles/cqx2e5n5e709o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfbe/live/e800de30-ed9f-11f1-b42b-bf3e2a1d8570.jpg",
+      "pubDate": "2026-12-02T00:48:12Z",
+      "pubMs": 1796172492000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/01/how-primary-schools-could-teach-children-to-spot-online-conspiracy-theories",
+      "title": "How primary schools could teach pupils to spot online conspiracy theories",
+      "description": "Topical talks sessions on digital and media literacy are recommended as part of curriculum reform in England Can a conspiracy theory convince people to reject numbers? Duchess, a year 6 pupil at Harris academy in Chobham, east London, fears that any conspiracy can be convincing if it comes from an influential enough source. “On social media, conspiracy theories can spread quickly. Let’s just say that a famous TikTok influencer starts spreading a conspiracy that we can live without maths – soon enough people will start believing false information,” Duchess told the class. Continue reading...",
+      "link": "https://www.theguardian.com/education/2026/dec/01/how-primary-schools-could-teach-children-to-spot-online-conspiracy-theories",
+      "image": "https://i.guim.co.uk/img/media/02fbe668ac68824025325807fc54e37ef2b72d9a/682_0_6829_5464/master/6829.jpg?width=140&quality=85&auto=format&fit=max&s=5d7511b303742fa06e6cdcda0a75bfa4",
+      "pubDate": "2026-12-01T19:28:45Z",
+      "pubMs": 1796153325000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/01/primary-school-spelling-grammar-quiz",
+      "title": "Think you know primary school spelling and grammar? Try our quiz and find out",
+      "description": "To mark the government’s decision to scrap KS2 tests for 10- and 11-year-olds, we’ve put our own together for you News that the government is scrapping compulsory spelling and grammar tests for primary school leavers in England has prompted plenty of huffing and puffing about the good old days – “I didn’t get where I am today without knowing how to conjugate verbs and frontload adverbials, or whatever it was.” Anyway, here is a chance to test yourself with the kinds of question 10- and 11-year-olds have faced in recent years, with our primary school-level spelling and grammar test.* *Yes, yes yes, I do expect to get plenty of emails suggesting that my spelling and grammar are usually only worthy of being graded at primary-school level. If you are 100% certain you have spotted a mistake in the quiz, email martin.belam@theguardian.com . The questions are all based on real examples pupils have faced over the last few years. Continue reading...",
+      "link": "https://www.theguardian.com/education/2026/dec/01/primary-school-spelling-grammar-quiz",
+      "image": "https://i.guim.co.uk/img/media/dfde271102688861056e344e4ba6cb6e097d17b4/604_0_4242_3393/master/4242.jpg?width=140&quality=85&auto=format&fit=max&s=c780d5fa5b7d30dcb5b826d718e1d533",
+      "pubDate": "2026-12-01T14:43:50Z",
+      "pubMs": 1796136230000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+      "title": "New curriculum will prepare 'children for the future', minister tells MPs",
+      "description": "The education secretary says the curriculum overhaul is the \"biggest transformation in a generation\".",
+      "link": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09c1/live/f9ad9c50-ece0-11f1-bea7-dbdff43ac2cf.jpg",
+      "pubDate": "2026-11-30T18:08:55Z",
+      "pubMs": 1796062135000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cqz0kxx24zrro?at_medium=RSS&at_campaign=rss",
+      "title": "New GCSEs and reduced exam time - key takeaways from England's curriculum changes",
+      "description": "The government is overhauling what is taught in England's schools and how it is assessed.",
+      "link": "https://www.bbc.co.uk/news/articles/cqz0kxx24zrro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b39/live/56d3c410-ece9-11f1-99a1-253766e7ad8b.jpg",
+      "pubDate": "2026-11-30T18:02:15Z",
+      "pubMs": 1796061735000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/education/2026/nov/30/debt-laden-derby-university-students-fear-for-future",
+      "title": "‘There’s a lot of nihilism’: debt-laden students fear for their futures",
+      "description": "Students struggling to pay rent now are also anxious about job prospects – with phenomenon of ‘serial degrees’ on rise It is November and student support services at the University of Derby’s modern Kedleston Road campus are busy. Applications for hardship funds have shot up 44% in the space of a year. Travel passes are available for the growing number of “commuter students” who cannot afford to get to lectures, let alone live away from home. Continue reading...",
+      "link": "https://www.theguardian.com/education/2026/nov/30/debt-laden-derby-university-students-fear-for-future",
+      "image": "https://i.guim.co.uk/img/media/b11a7ea0eafb67628fe1313fa6d4a7e85576c832/216_0_7037_5629/master/7037.jpg?width=140&quality=85&auto=format&fit=max&s=37e1dabbddc01ff173e5aa314ba09a2a",
+      "pubDate": "2026-11-30T10:28:44Z",
+      "pubMs": 1796034524000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/education/2026/nov/22/trump-immigration-crackdown-international-students",
+      "title": "Trump’s immigration crackdown drives international students away from US universities",
+      "description": "The decline is costing colleges millions in tuition revenue and depriving American students of the cultural benefits of international classmates Until 2025, students from Brazil, Nigeria, Thailand, Turkey, Turkmenistan and Zambia eagerly accepted a full scholarship to attend Indiana University in Bloomington, a town in the midwestern United States where fans are passionate about the Hoosiers – the school’s basketball and football teams. The town also hosts the Little 500, a famous bicycle race that can attract more than 25,000 people. And most importantly for prospective students, the school has well-regarded academic programs. Continue reading...",
+      "link": "https://www.theguardian.com/education/2026/nov/22/trump-immigration-crackdown-international-students",
+      "image": "https://i.guim.co.uk/img/media/4ea87d598966284749ba9a370ff9ae547f89afdd/130_0_3438_2751/master/3438.jpg?width=140&quality=85&auto=format&fit=max&s=b64d3d4d39d42f53b74616b49f161649",
+      "pubDate": "2026-11-22T13:00:28Z",
+      "pubMs": 1795352428000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/education/ng-interactive/2026/sep/12/the-guardian-university-guide-2027-the-rankings",
+      "title": "The Guardian University Guide 2027 – the rankings",
+      "description": "Find a course at one of the top universities in the country. Our league tables rank them all subject by subject, as well as by student satisfaction, staff numbers, spending and career prospects Continue reading...",
+      "link": "https://www.theguardian.com/education/ng-interactive/2026/sep/12/the-guardian-university-guide-2027-the-rankings",
+      "image": "https://i.guim.co.uk/img/media/73677db527c5e1c5cfeca42293a08d8ad6a90887/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=d6686782238ea5a0e2af01dbb9883eff",
+      "pubDate": "2026-09-12T06:58:33Z",
+      "pubMs": 1789196313000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "ala:https://www.ala.org/news/2026/12/updated-introduction-field-knowledge-organization",
+      "title": "An updated introduction to the field of Knowledge Organization",
+      "description": "",
+      "link": "https://www.ala.org/news/2026/12/updated-introduction-field-knowledge-organization",
+      "image": "",
+      "pubDate": "",
+      "pubMs": 0,
+      "sourceId": "ala",
+      "source": "American Library Association",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.ala.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "ala:https://www.ala.org/news/2026/12/next-level-collection-analysis",
+      "title": "Next-Level Collection Analysis",
+      "description": "",
+      "link": "https://www.ala.org/news/2026/12/next-level-collection-analysis",
+      "image": "",
+      "pubDate": "",
+      "pubMs": 0,
+      "sourceId": "ala",
+      "source": "American Library Association",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.ala.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "ala:https://www.ala.org/news/2026/12/core-webinar-collab-core-build-leaders-all-levels",
+      "title": "Core Webinar: Collab at the Core: Build Leaders at all Levels",
+      "description": "",
+      "link": "https://www.ala.org/news/2026/12/core-webinar-collab-core-build-leaders-all-levels",
+      "image": "",
+      "pubDate": "December 3, 2026",
+      "pubMs": 0,
+      "sourceId": "ala",
+      "source": "American Library Association",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.ala.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "ala:https://www.ala.org/news/2026/12/aasl-announces-e-book-availability-second-edition-national-school-library-standards",
+      "title": "AASL Announces E-Book Availability of the Second Edition of the National School Library Standards",
+      "description": "",
+      "link": "https://www.ala.org/news/2026/12/aasl-announces-e-book-availability-second-edition-national-school-library-standards",
+      "image": "",
+      "pubDate": "December 3, 2026",
+      "pubMs": 0,
+      "sourceId": "ala",
+      "source": "American Library Association",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.ala.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "ala:https://www.ala.org/news/2026/12/core-webinar-building-idea-strategy-public-libraries",
+      "title": "Core Webinar: Building an IDEA Strategy for Public Libraries",
+      "description": "",
+      "link": "https://www.ala.org/news/2026/12/core-webinar-building-idea-strategy-public-libraries",
+      "image": "",
+      "pubDate": "December 2, 2026",
+      "pubMs": 0,
+      "sourceId": "ala",
+      "source": "American Library Association",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.ala.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "ala:https://www.ala.org/news/2026/12/announcing-2027-core-fundamentals-web-course-schedule",
+      "title": "Announcing the 2027 Core Fundamentals Web Course Schedule",
+      "description": "Core is pleased to announce the release of the 2027 Core Fundamentals Web Course schedule. This series of related online courses covers basic topics that enhance skills in various areas of library work.",
+      "link": "https://www.ala.org/news/2026/12/announcing-2027-core-fundamentals-web-course-schedule",
+      "image": "",
+      "pubDate": "December 3, 2026",
+      "pubMs": 0,
+      "sourceId": "ala",
+      "source": "American Library Association",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.ala.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "ala:https://www.ala.org/news/2026/12/spanish-language-edition-101-seeds-library-joy",
+      "title": "Spanish-language edition of \"101 Seeds for Library Joy\"",
+      "description": "",
+      "link": "https://www.ala.org/news/2026/12/spanish-language-edition-101-seeds-library-joy",
+      "image": "",
+      "pubDate": "",
+      "pubMs": 0,
+      "sourceId": "ala",
+      "source": "American Library Association",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.ala.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "ala:https://www.ala.org/news/2026/12/fostering-successful-data-culture",
+      "title": "Fostering a successful data culture",
+      "description": "",
+      "link": "https://www.ala.org/news/2026/12/fostering-successful-data-culture",
+      "image": "",
+      "pubDate": "",
+      "pubMs": 0,
+      "sourceId": "ala",
+      "source": "American Library Association",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.ala.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "ala:https://www.ala.org/news/2026/12/chicago-american-library-association-ala-invites-library-workers-apply-libraries",
+      "title": "ALA invites applications for eighth annual Libraries Transform Communities Engagement Grant: Communities in Transition: Libraries Helping Navigate Change",
+      "description": "",
+      "link": "https://www.ala.org/news/2026/12/chicago-american-library-association-ala-invites-library-workers-apply-libraries",
+      "image": "",
+      "pubDate": "",
+      "pubMs": 0,
+      "sourceId": "ala",
+      "source": "American Library Association",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.ala.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "ala:https://www.ala.org/news/2026/12/libraries-invited-apply-seventh-annual-peggy-barber-tribute-grant-support",
+      "title": "Libraries Invited to Apply for the Seventh Annual Peggy Barber Tribute Grant to Support Intergenerational Programming",
+      "description": "",
+      "link": "https://www.ala.org/news/2026/12/libraries-invited-apply-seventh-annual-peggy-barber-tribute-grant-support",
+      "image": "",
+      "pubDate": "",
+      "pubMs": 0,
+      "sourceId": "ala",
+      "source": "American Library Association",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.ala.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "ala:https://www.ala.org/news/2026/12/choice-announces-outstanding-academic-titles-2026",
+      "title": "Choice announces the Outstanding Academic Titles of 2026",
+      "description": "",
+      "link": "https://www.ala.org/news/2026/12/choice-announces-outstanding-academic-titles-2026",
+      "image": "",
+      "pubDate": "",
+      "pubMs": 0,
+      "sourceId": "ala",
+      "source": "American Library Association",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.ala.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "ala:https://www.ala.org/news/2026/11/new-model-data-driven-success",
+      "title": "A new model for data-driven success",
+      "description": "",
+      "link": "https://www.ala.org/news/2026/11/new-model-data-driven-success",
+      "image": "",
+      "pubDate": "",
+      "pubMs": 0,
+      "sourceId": "ala",
+      "source": "American Library Association",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.ala.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "ala:https://www.ala.org/news/2026/11/nominations-open-2027-intellectual-freedom-awards",
+      "title": "Nominations Open for 2027 Intellectual Freedom Awards",
+      "description": "",
+      "link": "https://www.ala.org/news/2026/11/nominations-open-2027-intellectual-freedom-awards",
+      "image": "",
+      "pubDate": "",
+      "pubMs": 0,
+      "sourceId": "ala",
+      "source": "American Library Association",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.ala.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "ala:https://www.ala.org/news/2026/11/megan-heady-appointed-core-director-large",
+      "title": "Megan Heady appointed Core Director-at-Large",
+      "description": "",
+      "link": "https://www.ala.org/news/2026/11/megan-heady-appointed-core-director-large",
+      "image": "",
+      "pubDate": "November 16, 2026",
+      "pubMs": 0,
+      "sourceId": "ala",
+      "source": "American Library Association",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.ala.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "ala:https://www.ala.org/news/2026/11/guide-decolonizing-public-libraries",
+      "title": "A guide to decolonizing public libraries",
+      "description": "",
+      "link": "https://www.ala.org/news/2026/11/guide-decolonizing-public-libraries",
+      "image": "",
+      "pubDate": "",
+      "pubMs": 0,
+      "sourceId": "ala",
+      "source": "American Library Association",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.ala.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "ala:https://www.ala.org/news/2026/11/activities-and-ideas-school-librarians-and-teachers",
+      "title": "Activities and ideas for school librarians and teachers",
+      "description": "",
+      "link": "https://www.ala.org/news/2026/11/activities-and-ideas-school-librarians-and-teachers",
+      "image": "",
+      "pubDate": "",
+      "pubMs": 0,
+      "sourceId": "ala",
+      "source": "American Library Association",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.ala.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "ala:https://www.ala.org/news/2026/11/aasl-commends-abc-read-and-cleveland-kids-book-bank",
+      "title": "AASL Commends ABC Read and Cleveland Kids' Book Bank",
+      "description": "",
+      "link": "https://www.ala.org/news/2026/11/aasl-commends-abc-read-and-cleveland-kids-book-bank",
+      "image": "",
+      "pubDate": "",
+      "pubMs": 0,
+      "sourceId": "ala",
+      "source": "American Library Association",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.ala.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "ala:https://www.ala.org/news/2026/11/aasl-opens-2027-national-conference-call-proposals",
+      "title": "AASL Opens 2027 National Conference Call for Proposals",
+      "description": "",
+      "link": "https://www.ala.org/news/2026/11/aasl-opens-2027-national-conference-call-proposals",
+      "image": "",
+      "pubDate": "November 10, 2026",
+      "pubMs": 0,
+      "sourceId": "ala",
+      "source": "American Library Association",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.ala.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "ala:https://www.ala.org/news/2026/11/aasl-commends-massachusetts-library-system",
+      "title": "AASL Commends Massachusetts Library System",
+      "description": "",
+      "link": "https://www.ala.org/news/2026/11/aasl-commends-massachusetts-library-system",
+      "image": "",
+      "pubDate": "",
+      "pubMs": 0,
+      "sourceId": "ala",
+      "source": "American Library Association",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.ala.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "ala:https://www.ala.org/news/2026/11/aasl-commends-talk-about-books-tab",
+      "title": "AASL Commends Talk About Books (TAB)",
+      "description": "",
+      "link": "https://www.ala.org/news/2026/11/aasl-commends-talk-about-books-tab",
+      "image": "",
+      "pubDate": "",
+      "pubMs": 0,
+      "sourceId": "ala",
+      "source": "American Library Association",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.ala.org/",
+      "verificationStatus": "discovered"
+    }
+  ],
+  "sourceHealth": [
+    {
+      "id": "ala",
+      "name": "American Library Association",
+      "feed": "https://www.ala.org/news/view-all-news/rss",
+      "ok": true,
+      "count": 20,
+      "error": "",
+      "checkedAt": "2026-12-10T15:34:33.144046Z",
+      "elapsedMs": 218
+    },
+    {
+      "id": "bbc-education",
+      "name": "BBC Education",
+      "feed": "https://feeds.bbci.co.uk/news/education/rss.xml",
+      "ok": true,
+      "count": 20,
+      "error": "",
+      "checkedAt": "2026-12-10T15:34:34.655120Z",
+      "elapsedMs": 232
+    },
+    {
+      "id": "edweek",
+      "name": "Education Week",
+      "feed": "https://www.edweek.org/index.rss",
+      "ok": true,
+      "count": 18,
+      "error": "",
+      "checkedAt": "2026-12-10T15:34:34.887142Z",
+      "elapsedMs": 386
+    },
+    {
+      "id": "inside-higher-ed",
+      "name": "Inside Higher Ed",
+      "feed": "https://www.insidehighered.com/rss.xml",
+      "ok": true,
+      "count": 10,
+      "error": "",
+      "checkedAt": "2026-12-10T15:34:35.272777Z",
+      "elapsedMs": 70
+    },
+    {
+      "id": "guardian-education",
+      "name": "The Guardian Education",
+      "feed": "https://www.theguardian.com/education/rss",
+      "ok": true,
+      "count": 16,
+      "error": "",
+      "checkedAt": "2026-12-10T15:34:35.342379Z",
+      "elapsedMs": 114
+    }
+  ]
+}
