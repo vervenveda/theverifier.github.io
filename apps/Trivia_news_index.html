@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Verifier — Daily News Quiz</title>
 <link rel="stylesheet" href="../assets/verifier-typography.css" data-verifier-typography="55-33-24">
-<script src="../assets/verifier-safety.js"></script><script src="../assets/verifier-quiz-engine.js"></script>
+<script src="../assets/verifier-safety.js"></script><script src="../assets/verifier-quiz-engine.js"></script><script src="../assets/verifier-literacy-engine.js"></script><script src="../assets/verifier-quiz-modes.js"></script>
 <style>
 body.quiz-desk{margin:0;background:#62596e;color:#fffefa;font:400 18px/1.6 Nunito,Arial,sans-serif}
 .quiz-desk .quiz-hero{text-align:center;padding:44px 16px;background:#62596e}.quiz-hero .eyebrow{font:400 33px/1.2 Cinzel,Georgia,serif;margin:0 auto 12px}.quiz-hero h1{font:400 clamp(38px,6vw,66px)/1.15 Cinzel,Georgia,serif;margin:0 auto 12px}.quiz-hero p{font-size:24px;max-width:800px;margin:auto}
@@ -18,40 +18,43 @@ body.quiz-desk{margin:0;background:#62596e;color:#fffefa;font:400 18px/1.6 Nunit
 .quiz-desk #quizEvidence{background:#eee8f3;border:1px solid #b6a6c6;border-radius:7px;padding:16px}.quiz-desk #quizEvidence a{display:inline-block;margin-top:10px}
 .quiz-desk summary{cursor:pointer;font:400 24px/1.4 Cinzel,Georgia,serif}.quiz-desk [hidden]{display:none!important}.quiz-desk footer{text-align:center;padding:20px}
 @media(max-width:720px){.quiz-desk #quizOptions{grid-template-columns:1fr}.quiz-hero p{font-size:18px}.quiz-metrics{font-size:16px}}
+.quiz-desk .quiz-mode-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}.quiz-desk .quiz-mode-grid button{white-space:normal;min-height:82px}.quiz-desk .quiz-mode-grid button[aria-pressed="true"]{background:#62596e;outline:2px solid #af8ed4;outline-offset:2px}.quiz-desk .quiz-mode-grid span{font-size:16px}.quiz-desk #quizKind{color:#62596e;font-size:16px}@media(max-width:720px){.quiz-desk .quiz-mode-grid{grid-template-columns:1fr}}
 </style></head><body class="quiz-desk">
 <header class="quiz-hero"><p class="eyebrow">Verve N Veda</p><h1>Daily News Quiz</h1><p>Read · Recall · Investigate · Understand</p></header>
-<main class="quiz-main"><section class="quiz-panel"><h2>News Knowledge Challenge</h2><p>Test your recognition of headlines, publishers and published summaries. These questions check what the feed reports, not whether its claims have been independently verified.</p><div class="quiz-actions"><label for="categorySelect">Newsroom</label><select id="categorySelect"><option>All</option><option>General</option><option>Science</option><option>Education</option><option>EcoPulse</option><option>Editorial</option><option>Technology</option><option>Business</option><option>Culture</option><option>International</option></select><label for="quizTiming">Mode</label><select id="quizTiming"><option value="0">Untimed practice</option><option value="30">30-second challenge</option></select><button id="quizStart" type="button" disabled>Start quiz</button><button id="quizRefresh" type="button">Refresh edition</button></div><p id="feedStatus" role="status">Loading editions…</p></section>
+<main class="quiz-main"><section class="quiz-panel"><h2>News Knowledge Challenge</h2><p>Test your recognition of headlines, publishers and published summaries. These questions check what the feed reports, not whether its claims have been independently verified.</p><div class="quiz-mode-grid" role="group" aria-label="Learning mode"><button type="button" data-learning="news" aria-pressed="true">Daily News Challenge<br><span>10 newsroom questions</span></button><button type="button" data-learning="literacy" aria-pressed="false">Critical Thinking<br><span>10 literacy scenarios</span></button><button type="button" data-learning="mixed" aria-pressed="false">Comprehensive Challenge<br><span>7 news + 3 literacy</span></button></div><p id="modeNote" role="status"></p><div class="quiz-actions"><label for="categorySelect">Newsroom</label><select id="categorySelect"><option>All</option><option>General</option><option>Science</option><option>Education</option><option>EcoPulse</option><option>Editorial</option><option>Technology</option><option>Business</option><option>Culture</option><option>International</option></select><label for="quizTiming">Timing</label><select id="quizTiming"><option value="0">Untimed practice</option><option value="30">30-second challenge</option></select><button id="quizStart" type="button" disabled>Start quiz</button><button id="quizRefresh" type="button">Refresh edition</button></div><p id="feedStatus" role="status">Loading editions…</p></section>
 <div class="quiz-metrics"><span id="quizProgress">Question 0 / 0</span><span id="scoreDisplay">Score: 0</span><span id="timerDisplay">Untimed</span></div>
-<section id="quizContainer" class="quiz-panel" hidden><h2 id="quizPrompt" tabindex="-1"></h2><p id="quizExcerpt"></p><div id="quizOptions"></div><div id="quizEvidence" role="status" hidden></div><div class="quiz-actions"><button id="quizNext" type="button" hidden>Next question</button></div></section>
+<section id="quizContainer" class="quiz-panel" hidden><p id="quizKind"></p><h2 id="quizPrompt" tabindex="-1"></h2><p id="quizExcerpt"></p><div id="quizOptions"></div><div id="quizEvidence" role="status" hidden></div><div class="quiz-actions"><button id="quizNext" type="button" hidden>Next question</button></div></section>
 <details class="quiz-panel"><summary>Personal score history</summary><p>Scores are saved on this browser only. No public ranking or account registration.</p><ol id="leaderboardDisplay"></ol></details>
 </main><footer>The Verifier · Daily News Quiz</footer>
 <script>
 (()=>{
 "use strict";
-const Q=window.VerifierQuiz,S=window.VerifierSafety,$=id=>document.getElementById(id),store=S.safeStorage("verifier-quiz-v2");
+const Q=window.VerifierQuiz,M=window.VerifierQuizModes,S=window.VerifierSafety,$=id=>document.getElementById(id),store=S.safeStorage("verifier-quiz-v2");
 let rows=[],round=[],index=0,score=0,locked=true,timer=null,request=0,completed=false,history=store.get("history",[]),used=store.get("used",[]);
 if(!Array.isArray(history))history=[];if(!Array.isArray(used))used=[];
+let learning="news",loading=false,literacyUsed=store.get("literacyUsed",[]);if(!Array.isArray(literacyUsed))literacyUsed=[];
+function updateMode(){const offline=learning==="literacy";$("categorySelect").disabled=offline;$("quizStart").disabled=!offline&&(loading||!rows.length)&&learning!=="mixed";$("modeNote").textContent=offline?"Hypothetical instructional scenarios · no news connection required.":learning==="mixed"?"Up to seven eligible newsroom questions and three instructional scenarios. A limited feed may shorten the round.":"Up to ten eligible published-news questions.";for(const b of document.querySelectorAll("[data-learning]"))b.setAttribute("aria-pressed",String(b.dataset.learning===learning));}
 function node(tag,value){const el=document.createElement(tag);el.textContent=value;return el}
-function showHistory(){const box=$("leaderboardDisplay");box.replaceChildren();for(const item of history.slice(0,10))if(item&&Number.isFinite(item.score)&&Number.isFinite(item.total))box.append(node("li",String(item.date)+" · "+item.score+" / "+item.total+" · "+String(item.desk)));if(!box.children.length)box.append(node("li","No completed quizzes yet."))}
+function showHistory(){const box=$("leaderboardDisplay");box.replaceChildren();for(const item of history.slice(0,10))if(item&&Number.isFinite(item.score)&&Number.isFinite(item.total))box.append(node("li",String(item.date)+" · "+item.score+" / "+item.total+" · "+String(item.mode?M.labels[item.mode]||item.mode:"Daily News Challenge")+" · "+String(item.desk)));if(!box.children.length)box.append(node("li","No completed quizzes yet."))}
 function stop(){clearInterval(timer);timer=null}
 async function load(){
- const id=++request;stop();locked=true;round=[];$("quizContainer").hidden=true;$("quizStart").disabled=true;$("feedStatus").textContent="Loading published editions…";
+ const id=++request;loading=true;stop();locked=true;round=[];$("quizContainer").hidden=true;updateMode();$("feedStatus").textContent="Loading published editions…";
  const names={General:"latest",Science:"science",Education:"education"};
  const results=await Promise.allSettled(Object.entries(names).map(async([desk,file])=>{const r=await fetch("../data/generated/"+file+".json",{cache:"no-store"});if(!r.ok)throw Error("Edition unavailable");return [desk,await r.json()]}));
  if(id!==request)return;
  const editions=Object.fromEntries(results.filter(r=>r.status==="fulfilled").map(r=>r.value));const fresh=Q.collect(editions);
  if(fresh.length){rows=fresh;store.set("editions",editions);$("feedStatus").textContent=rows.length+" eligible unique articles · "+Object.keys(editions).join(", ")+" editions available"}
  else{rows=Q.collect(store.get("editions",{})||{});$("feedStatus").textContent=rows.length?rows.length+" saved articles · refresh unavailable":"No eligible articles available. Refresh to try again."}
- $("quizStart").disabled=!rows.length;
+ loading=false;updateMode();
 }
 function metrics(){$("quizProgress").textContent="Question "+Math.min(index+1,round.length)+" / "+round.length;$("scoreDisplay").textContent="Score: "+score+" / "+round.length}
 function start(){
- stop();round=Q.questions(rows,$("categorySelect").value,10,Math.random,used);index=0;score=0;completed=false;locked=true;$("quizContainer").hidden=false;
- if(!round.length){$("quizPrompt").textContent="Not enough eligible articles";$("quizExcerpt").textContent="Choose another newsroom or refresh the edition.";$("quizOptions").replaceChildren();$("quizEvidence").hidden=true;$("quizNext").hidden=true;metrics();return}
+ stop();round=M.build(rows,learning,$("categorySelect").value,Math.random,used,literacyUsed);index=0;score=0;completed=false;locked=true;$("quizContainer").hidden=false;
+ if(!round.length){$("quizKind").textContent="";$("quizPrompt").textContent="Not enough eligible articles";$("quizExcerpt").textContent="Choose another newsroom or refresh the edition.";$("quizOptions").replaceChildren();$("quizEvidence").hidden=true;$("quizNext").hidden=true;metrics();return}
  show();
 }
 function show(){
- stop();locked=false;const q=round[index];metrics();$("quizPrompt").textContent=q.prompt;$("quizExcerpt").textContent=q.excerpt;$("quizEvidence").hidden=true;$("quizNext").hidden=true;const options=$("quizOptions");options.replaceChildren();
+ stop();locked=false;const q=round[index];metrics();$("quizKind").textContent=q.kind==="instructional scenario"?"Hypothetical instructional scenario · Critical Thinking":"Published news · "+q.desk;$("quizPrompt").textContent=q.prompt;$("quizExcerpt").textContent=q.excerpt;$("quizEvidence").hidden=true;$("quizNext").hidden=true;const options=$("quizOptions");options.replaceChildren();
  for(const opt of q.options){const b=node("button",opt);b.type="button";b.onclick=()=>answer(opt);options.append(b)}
  $("quizPrompt").focus();const seconds=Number($("quizTiming").value);$("timerDisplay").textContent=seconds?seconds+" seconds":"Untimed";
  if(seconds){const deadline=Date.now()+seconds*1000;timer=setInterval(()=>{const left=Math.max(0,Math.ceil((deadline-Date.now())/1000));$("timerDisplay").textContent=left+" seconds";if(!left)answer(null)},250)}
@@ -59,15 +62,16 @@ function show(){
 function answer(selected){
  if(locked||!round[index])return;locked=true;stop();const q=round[index],ok=Q.grade(q,selected);if(ok)score++;
  for(const b of $("quizOptions").children){b.disabled=true;if(b.textContent===q.answer)b.classList.add("correct");else if(b.textContent===selected)b.classList.add("wrong")}
- metrics();const e=$("quizEvidence");e.replaceChildren(node("h3",selected===null?"Time expired":ok?"Correct":"Review the answer"),node("p","Answer: "+q.answer),node("p",q.explanation||""),node("p",q.desk+" · "+q.evidence.source+" · "+new Date(q.evidence.date).toLocaleDateString()),node("p",q.evidence.summary));const a=node("a","Read original source ↗");a.className="quiz-link";if(S.externalLink(a,q.evidence.link))e.append(a);e.hidden=false;$("quizNext").textContent=index+1===round.length?"See results":"Next question";$("quizNext").hidden=false;
+ metrics();const e=$("quizEvidence");e.replaceChildren(node("h3",selected===null?"Time expired":ok?"Correct":"Review the answer"),node("p","Answer: "+q.answer),node("p",q.explanation||""));if(q.evidence){e.append(node("p",q.desk+" · "+q.evidence.source+" · "+new Date(q.evidence.date).toLocaleDateString()),node("p",q.evidence.summary));const a=node("a","Read original source ↗");a.className="quiz-link";if(S.externalLink(a,q.evidence.link))e.append(a)}else e.append(node("p","Instructional scenario, not a published report."));e.hidden=false;$("quizNext").textContent=index+1===round.length?"See results":"Next question";$("quizNext").hidden=false;
 }
 function finish(){
- if(completed)return;completed=true;locked=true;stop();$("quizPrompt").textContent="Quiz complete";$("quizExcerpt").textContent=score+" of "+round.length+" correct ("+Math.round(score/round.length*100)+"%).";$("quizOptions").replaceChildren();$("quizEvidence").hidden=true;$("quizNext").hidden=true;$("timerDisplay").textContent="Complete";
- history.unshift({date:new Date().toLocaleDateString(),score,total:round.length,desk:$("categorySelect").value});history=history.slice(0,10);store.set("history",history);used=[...new Set([...round.map(q=>q.key),...used])].slice(0,300);store.set("used",used);showHistory();
+ if(completed)return;completed=true;locked=true;stop();$("quizKind").textContent=M.labels[learning];$("quizPrompt").textContent="Quiz complete";$("quizExcerpt").textContent=score+" of "+round.length+" correct ("+Math.round(score/round.length*100)+"%).";$("quizOptions").replaceChildren();$("quizEvidence").hidden=true;$("quizNext").hidden=true;$("timerDisplay").textContent="Complete";
+ history.unshift({date:new Date().toLocaleDateString(),score,total:round.length,desk:learning==="literacy"?"Literacy":$("categorySelect").value,mode:learning});history=history.slice(0,10);store.set("history",history);used=[...new Set([...round.filter(q=>q.evidence).map(q=>q.key),...used])].slice(0,300);store.set("used",used);literacyUsed=[...new Set([...round.filter(q=>q.kind==="instructional scenario").map(q=>q.id),...literacyUsed])].slice(0,100);store.set("literacyUsed",literacyUsed);showHistory();
 }
 $("quizNext").onclick=()=>{if(!locked||completed||!round.length)return;if(index+1===round.length)finish();else{index++;show()}};
-$("quizStart").onclick=start;$("quizRefresh").onclick=load;for(const id of ["categorySelect","quizTiming"])$(id).onchange=()=>{stop();locked=true;round=[];$("quizContainer").hidden=true;$("quizProgress").textContent="Question 0 / 0";$("scoreDisplay").textContent="Score: 0";$("timerDisplay").textContent="Ready"};
-window.addEventListener("pagehide",stop);showHistory();load();
+$("quizStart").onclick=start;$("quizRefresh").onclick=load;function reset(){stop();locked=true;round=[];$("quizContainer").hidden=true;$("quizProgress").textContent="Question 0 / 0";$("scoreDisplay").textContent="Score: 0";$("timerDisplay").textContent="Ready";updateMode()}
+for(const id of ["categorySelect","quizTiming"])$(id).onchange=reset;for(const b of document.querySelectorAll("[data-learning]"))b.onclick=()=>{learning=b.dataset.learning;reset()};
+window.addEventListener("pagehide",stop);showHistory();updateMode();load();
 })();
 </script>
 <script src="../assets/verifier-newsroom-shell.js?v=1" defer data-newsroom-title="The Verifier Daily News Quiz"></script>

@@ -1,0 +1,6 @@
+const {test}=require("node:test"),assert=require("node:assert/strict"),Q=require("../assets/verifier-quiz-engine.js"),M=require("../assets/verifier-quiz-modes.js");
+const now=Date.parse("2026-12-10T12:00:00Z"),rows=Q.collect({General:{schemaVersion:1,stories:Array.from({length:20},(_,i)=>({title:"Headline "+i,description:"Summary "+i,source:"Publisher "+i,link:"https://example.org/"+i,pubDate:"2026-12-09T12:00:00Z"}))}},now);
+test("news mode retains ten source-backed questions",()=>{const q=M.build(rows,"news");assert.equal(q.length,10);assert.ok(q.every(x=>x.evidence&&x.kind==="published news"))});
+test("literacy works without news and grades correctly",()=>{const q=M.build([],"literacy");assert.equal(q.length,10);assert.ok(q.every(x=>!x.evidence&&x.kind==="instructional scenario"&&Q.grade(x,x.answer)))});
+test("mixed mode uses seven news and three scenarios",()=>{const q=M.build(rows,"mixed");assert.equal(q.length,10);assert.equal(q.filter(x=>x.evidence).length,7);assert.equal(q.filter(x=>!x.evidence).length,3);assert.equal(new Set(q.map(x=>x.key)).size,10)});
+test("sparse editions are not fabricated",()=>{assert.equal(M.build([],"mixed").length,3);assert.equal(M.build([],"news").length,0);assert.equal(M.build(rows,"unknown").length,0)});
