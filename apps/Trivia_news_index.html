@@ -1,326 +1,75 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Verifier – Daily News Quiz</title>
-  <style>
-    body { margin: 0; font-family: Arial, sans-serif; background: #f0f4f8; }
-    header { background: #2d6a4f; color: white; text-align: center; padding: 1rem; font-size: 1.5rem; position: sticky; top: 0; z-index: 100; }
-    .controls { display: flex; flex-wrap: wrap; justify-content: center; padding: 0.5rem; background: #95d5b2; }
-    .controls select { padding: 0.5rem; border-radius: 5px; border: 1px solid #ccc; margin: 0.25rem; }
-    .quiz-container { padding: 1rem; max-width: 600px; margin: auto; }
-    .question-card { background: white; padding: 1rem; border-radius: 8px; margin-bottom: 1rem; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
-    button.option { display: block; width: 100%; padding: 0.5rem; margin: 0.5rem 0; border: none; border-radius: 5px; background: #52b788; color: white; font-size: 1rem; cursor: pointer; }
-    button.option.correct { background: #198754; }
-    button.option.wrong { background: #dc3545; }
-    .timer, .score, .leaderboard { text-align: center; margin: 1rem 0; font-size: 1.2rem; }
-    footer { text-align: center; padding: 1rem; background: #2d6a4f; color: white; position: sticky; bottom: 0; }
-  </style>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Verifier — Daily News Quiz</title>
 <link rel="stylesheet" href="../assets/verifier-typography.css" data-verifier-typography="55-33-24">
-</head>
-<body>
-
-  <header>The Verifier<br>Daily News Quiz</header>
-
-  <div class="controls">
-    <label for="categorySelect">Category:</label>
-    <select id="categorySelect">
-      <option value="All">All</option>
-      <option value="Environment">Environment</option>
-      <option value="Health">Health</option>
-      <option value="Science">Science</option>
-      <option value="Global">Global</option>
-    </select>
-  </div>
-
-  <div class="timer" id="timerDisplay"></div>
-  <div class="quiz-container" id="quizContainer">
-    <p>Loading quiz...</p>
-  </div>
-  <div class="score" id="scoreDisplay">Score: 0 | Streak: 0</div>
-  <div class="leaderboard" id="leaderboardDisplay"></div>
-
-  <footer>&copy; 2025 The Verifier</footer>
-
-  <script>
-  // --- Service Worker Blob Setup ---
-  const swCode = `
-    self.addEventListener('install', e => { self.skipWaiting(); });
-    self.addEventListener('activate', e => { self.clients.claim(); });
-    self.addEventListener('notificationclick', e => {
-      e.notification.close();
-      e.waitUntil(clients.openWindow(e.notification.data.url || '/'));
-    });
-    self.addEventListener('push', e => {
-      const d = e.data.json();
-      self.registration.showNotification(d.title, { body: d.body, data: { url: d.url } });
-    });
-  `;
-  const blob = new Blob([swCode], { type: 'text/javascript' });
-  const swUrl = URL.createObjectURL(blob);
-
-  if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register(swUrl)
-      .then(() => console.log('Service worker registered'))
-      .catch(console.error);
-  }
-
-  // --- Core Quiz & News Logic ---
-  const FEEDS = ["Environment", "Health", "Science", "Global"].map(category=>({url:category,category}));
-  let editionPromise = null;
-  function triviaCategory(item) {
-    const text = [...(item.topics || []), item.title || ""].join(" ").toLowerCase();
-    if (/environment|climate|ecolog|conservation|wildlife/.test(text)) return "Environment";
-    if (/health|medical|medicine|disease|wellness/.test(text)) return "Health";
-    if (/science|technology|research|space|biology|physics/.test(text)) return "Science";
-    return "Global";
-  }
-  const questionsPerQuiz = 10;
-  const timePerQuestion = 20; // seconds
-
-  let allArticles = [];
-  let quizQuestions = [];
-  let currentQuestionIndex = 0;
-  let score = 0;
-  let streak = parseInt(localStorage.getItem('verifierStreak') || '0');
-  let timer = null;
-
-  const categorySelect = document.getElementById('categorySelect');
-  const quizContainer = document.getElementById('quizContainer');
-  const timerDisplay = document.getElementById('timerDisplay');
-  const scoreDisplay = document.getElementById('scoreDisplay');
-  const leaderboardDisplay = document.getElementById('leaderboardDisplay');
-
-  // Fetch RSS feed and return items
-  async function fetchFeed(url, category) {
-    try {
-      if(!editionPromise) editionPromise = fetch("../data/generated/latest.json", {cache:"no-store"}).then(response=>{
-        if(!response.ok) throw Error("Edition unavailable");
-        return response.json();
-      });
-      const data = await editionPromise;
-      if(!Array.isArray(data.stories)) return [];
-      return data.stories.filter(item=>triviaCategory(item)===category).map(item=>({
-        title: String(item.title || ""),
-        description: String(item.description || ""),
-        pubDate: item.pubDate || "",
-        link: item.link || "",
-        category
-      }));
-    } catch(err) {
-      editionPromise = null;
-      console.warn("News edition unavailable", err);
-      return [];
-    }
-  }
-
-  // Load and cache news
-  async function loadNews() {
-    let articles = [];
-    for (let f of FEEDS) {
-      const items = await fetchFeed(f.url, f.category);
-      articles = articles.concat(items);
-    }
-    // dedupe by link
-    const seen = new Set();
-    const unique = [];
-    for (let a of articles) {
-      if (!seen.has(a.link)) {
-        seen.add(a.link);
-        unique.push(a);
-      }
-    }
-    // sort by date desc
-    unique.sort((a, b) => new Date(b.pubDate) - new Date(a.pubDate));
-    allArticles = unique;
-    localStorage.setItem('verifierNews', JSON.stringify(allArticles));
-    localStorage.setItem('verifierNewsTime', Date.now());
-  }
-
-  // Generate quiz questions
-  function generateQuiz() {
-    const cat = categorySelect.value;
-    let pool = (cat === 'All' ? allArticles : allArticles.filter(a => a.category === cat));
-    pool = shuffle(pool).slice(0, questionsPerQuiz);
-    quizQuestions = pool.map(article => {
-      const type = randomChoice(['category','truefalse','date']);
-      if (type === 'category') {
-        return {
-          type: 'category',
-          question: `Which category does this headline belong to?\n\n"${article.title}"`,
-          options: shuffle(['Environment','Health','Science','Global']),
-          answer: article.category
-        };
-      } else if (type === 'truefalse') {
-        return {
-          type: 'truefalse',
-          question: `True or False: This headline is real\n\n"${article.title}"`,
-          options: ['True','False'],
-          answer: 'True'
-        };
-      } else if (type === 'date') {
-        const realYear = new Date(article.pubDate).getFullYear().toString();
-        const fake = (parseInt(realYear) - (1 + Math.floor(Math.random()*5))).toString();
-        const fake2 = (parseInt(realYear) + 1).toString();
-        return {
-          type: 'date',
-          question: `In which year was this article published?\n\n"${article.title}"`,
-          options: shuffle([realYear, fake, fake2]),
-          answer: realYear
-        };
-      }
-    }).filter(q => q);
-  }
-
-  function showQuestion() {
-    clearInterval(timer);
-    if (currentQuestionIndex >= quizQuestions.length) {
-      endQuiz();
-      return;
-    }
-    const q = quizQuestions[currentQuestionIndex];
-    quizContainer.innerHTML = '';
-    const card = document.createElement('div');
-    card.className = 'question-card';
-    card.innerHTML = `<p>${q.question.replace(/\\n/g, '<br>')}</p>`;
-    q.options.forEach(opt => {
-      const btn = document.createElement('button');
-      btn.className = 'option';
-      btn.innerText = opt;
-      btn.onclick = () => checkAnswer(opt);
-      card.appendChild(btn);
-    });
-    quizContainer.appendChild(card);
-    startTimer();
-  }
-
-  function checkAnswer(selected) {
-    const q = quizQuestions[currentQuestionIndex];
-    const btns = document.querySelectorAll('button.option');
-    btns.forEach(b => {
-      if (b.innerText === q.answer) b.classList.add('correct');
-      if (b.innerText === selected && selected !== q.answer) b.classList.add('wrong');
-      b.disabled = true;
-    });
-    if (selected === q.answer) score++;
-    scoreDisplay.innerText = `Score: ${score} | Streak: ${streak}`;
-    clearInterval(timer);
-    setTimeout(() => {
-      currentQuestionIndex++;
-      showQuestion();
-    }, 1000);
-  }
-
-  function startTimer() {
-    let t = timePerQuestion;
-    timerDisplay.innerText = `Time: ${t}`;
-    timer = setInterval(() => {
-      t--;
-      timerDisplay.innerText = `Time: ${t}`;
-      if (t <= 0) {
-        clearInterval(timer);
-        currentQuestionIndex++;
-        showQuestion();
-      }
-    }, 1000);
-  }
-
-  function endQuiz() {
-    if (score >= Math.ceil(questionsPerQuiz / 2)) streak++; else streak = 0;
-    localStorage.setItem('verifierStreak', streak);
-    scoreDisplay.innerText = `Score: ${score} | Streak: ${streak}`;
-    quizContainer.innerHTML = `<div class="question-card"><h3>Quiz Complete!</h3><p>Your final score: ${score} / ${quizQuestions.length}</p><p>Streak: ${streak}</p><button onclick="startGame()">Play Again</button></div>`;
-    timerDisplay.innerText = '';
-    updateLeaderboard();
-  }
-
-  function startGame() {
-    score = 0;
-    currentQuestionIndex = 0;
-    scoreDisplay.innerText = `Score: ${score} | Streak: ${streak}`;
-    generateQuiz();
-    showQuestion();
-  }
-
-  function updateLeaderboard() {
-    let board = JSON.parse(localStorage.getItem('verifierBoard') || '[]');
-    board.push({ date: new Date().toLocaleDateString(), score, streak });
-    board = board.sort((a,b) => b.score - a.score || b.streak - a.streak).slice(0, 10);
-    localStorage.setItem('verifierBoard', JSON.stringify(board));
-    renderLeaderboard(board);
-  }
-
-  function renderLeaderboard(board) {
-    let html = '<h3>Leaderboard</h3><ol>';
-    board.forEach(e => {
-      html += `<li>${e.date} — Score: ${e.score}, Streak: ${e.streak}</li>`;
-    });
-    html += '</ol>';
-    leaderboardDisplay.innerHTML = html;
-  }
-
-  function shuffle(a) {
-    return a.sort(() => Math.random() - 0.5);
-  }
-
-  function randomChoice(a) {
-    return a[Math.floor(Math.random() * a.length)];
-  }
-
-  // On load: load news, then init quiz
-  (async () => {
-    await loadNews();
-    const last = localStorage.getItem('verifierNewsTime');
-    const oneDay = 24 * 60 * 60 * 1000;
-    if (!last || Date.now() - last > oneDay) {
-      await loadNews();
-    } else {
-      allArticles = JSON.parse(localStorage.getItem('verifierNews') || '[]');
-    }
-    categorySelect.onchange = startGame;
-    startGame();
-    renderLeaderboard(JSON.parse(localStorage.getItem('verifierBoard') || '[]'));
-
-    // Ask notification permission and schedule local daily alarm at 9AM
-    if ('Notification' in window) {
-      Notification.requestPermission().then(p => {
-        if (p === 'granted') {
-          scheduleDailyNotification();
-        }
-      });
-    }
-  })();
-
-  // Schedule a daily local notification at 9:00 local time (approximate)
-  function scheduleDailyNotification() {
-    const now = new Date();
-    const target = new Date();
-    target.setHours(9, 0, 0, 0);
-    if (now > target) {
-      target.setDate(target.getDate() + 1);
-    }
-    const delay = target - now;
-    setTimeout(() => {
-      showLocalNotification();
-      scheduleDailyNotification();
-    }, delay);
-  }
-
-  function showLocalNotification() {
-    if (Notification.permission === 'granted') {
-      navigator.serviceWorker.getRegistration().then(reg => {
-        if (reg) {
-          reg.showNotification('The Verifier Quiz', {
-            body: 'New quiz questions are ready! Test your knowledge.',
-            data: { url: location.href }
-          });
-        }
-      });
-    }
-  }
-  </script>
-
+<script src="../assets/verifier-safety.js"></script><script src="../assets/verifier-quiz-engine.js"></script>
+<style>
+body.quiz-desk{margin:0;background:#62596e;color:#fffefa;font:400 18px/1.6 Nunito,Arial,sans-serif}
+.quiz-desk .quiz-hero{text-align:center;padding:44px 16px;background:#62596e}.quiz-hero .eyebrow{font:400 33px/1.2 Cinzel,Georgia,serif;margin:0 auto 12px}.quiz-hero h1{font:400 clamp(38px,6vw,66px)/1.15 Cinzel,Georgia,serif;margin:0 auto 12px}.quiz-hero p{font-size:24px;max-width:800px;margin:auto}
+.quiz-desk .quiz-main{box-sizing:border-box;width:calc(100% - 28px);max-width:1080px;margin:0 auto 36px;padding:clamp(14px,3vw,33px);background:#302941;border:1px solid #000;border-radius:7px}
+.quiz-desk .quiz-panel{box-sizing:border-box;background:#fffefa;color:#292929;border:1px solid #000;border-radius:7px;padding:20px;margin:0 0 16px}
+.quiz-desk .quiz-panel h2{font:400 33px/1.3 Cinzel,Georgia,serif;margin:0 0 12px;color:#292929}.quiz-desk .quiz-panel p{overflow-wrap:anywhere}
+.quiz-desk .quiz-actions{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px}
+.quiz-desk .quiz-main :is(button,select,a.quiz-link){font:400 16px/1.4 Nunito,Arial,sans-serif;border:1px solid #000;border-radius:7px;padding:10px 16px;min-height:44px;box-sizing:border-box}
+.quiz-desk .quiz-main :is(button,a.quiz-link){background:#292929;color:#fffefa;cursor:pointer;text-decoration:none}.quiz-desk .quiz-main select{background:#fffefa;color:#292929}
+.quiz-desk .quiz-main button:disabled{cursor:default;opacity:.75}.quiz-desk .quiz-main :is(button,select,a,summary):focus-visible{outline:3px solid #bda1dc;outline-offset:3px}
+.quiz-desk #quizOptions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0}.quiz-desk #quizOptions button{text-align:left;white-space:normal;overflow-wrap:anywhere}
+.quiz-desk #quizOptions .correct{background:#286044;color:#fffefa;opacity:1}.quiz-desk #quizOptions .wrong{background:#8a3b47;color:#fffefa;opacity:1}
+.quiz-desk .quiz-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;text-align:center;margin:14px 0}.quiz-metrics span{padding:12px;background:#e9e2f0;color:#292929;border-radius:7px}
+.quiz-desk #quizEvidence{background:#eee8f3;border:1px solid #b6a6c6;border-radius:7px;padding:16px}.quiz-desk #quizEvidence a{display:inline-block;margin-top:10px}
+.quiz-desk summary{cursor:pointer;font:400 24px/1.4 Cinzel,Georgia,serif}.quiz-desk [hidden]{display:none!important}.quiz-desk footer{text-align:center;padding:20px}
+@media(max-width:720px){.quiz-desk #quizOptions{grid-template-columns:1fr}.quiz-hero p{font-size:18px}.quiz-metrics{font-size:16px}}
+</style></head><body class="quiz-desk">
+<header class="quiz-hero"><p class="eyebrow">Verve N Veda</p><h1>Daily News Quiz</h1><p>Read · Recall · Investigate · Understand</p></header>
+<main class="quiz-main"><section class="quiz-panel"><h2>News Knowledge Challenge</h2><p>Test your recognition of headlines, publishers and published summaries. These questions check what the feed reports, not whether its claims have been independently verified.</p><div class="quiz-actions"><label for="categorySelect">Newsroom</label><select id="categorySelect"><option>All</option><option>General</option><option>Science</option><option>Education</option><option>Technology</option><option>Business</option><option>Culture</option><option>International</option></select><label for="quizTiming">Mode</label><select id="quizTiming"><option value="0">Untimed practice</option><option value="30">30-second challenge</option></select><button id="quizStart" type="button" disabled>Start quiz</button><button id="quizRefresh" type="button">Refresh edition</button></div><p id="feedStatus" role="status">Loading editions…</p></section>
+<div class="quiz-metrics"><span id="quizProgress">Question 0 / 0</span><span id="scoreDisplay">Score: 0</span><span id="timerDisplay">Untimed</span></div>
+<section id="quizContainer" class="quiz-panel" hidden><h2 id="quizPrompt" tabindex="-1"></h2><p id="quizExcerpt"></p><div id="quizOptions"></div><div id="quizEvidence" role="status" hidden></div><div class="quiz-actions"><button id="quizNext" type="button" hidden>Next question</button></div></section>
+<details class="quiz-panel"><summary>Personal score history</summary><p>Scores are saved on this browser only. No public ranking or account registration.</p><ol id="leaderboardDisplay"></ol></details>
+</main><footer>The Verifier · Daily News Quiz</footer>
+<script>
+(()=>{
+"use strict";
+const Q=window.VerifierQuiz,S=window.VerifierSafety,$=id=>document.getElementById(id),store=S.safeStorage("verifier-quiz-v2");
+let rows=[],round=[],index=0,score=0,locked=true,timer=null,request=0,completed=false,history=store.get("history",[]),used=store.get("used",[]);
+if(!Array.isArray(history))history=[];if(!Array.isArray(used))used=[];
+function node(tag,value){const el=document.createElement(tag);el.textContent=value;return el}
+function showHistory(){const box=$("leaderboardDisplay");box.replaceChildren();for(const item of history.slice(0,10))if(item&&Number.isFinite(item.score)&&Number.isFinite(item.total))box.append(node("li",String(item.date)+" · "+item.score+" / "+item.total+" · "+String(item.desk)));if(!box.children.length)box.append(node("li","No completed quizzes yet."))}
+function stop(){clearInterval(timer);timer=null}
+async function load(){
+ const id=++request;stop();locked=true;round=[];$("quizContainer").hidden=true;$("quizStart").disabled=true;$("feedStatus").textContent="Loading published editions…";
+ const names={General:"latest",Science:"science",Education:"education"};
+ const results=await Promise.allSettled(Object.entries(names).map(async([desk,file])=>{const r=await fetch("../data/generated/"+file+".json",{cache:"no-store"});if(!r.ok)throw Error("Edition unavailable");return [desk,await r.json()]}));
+ if(id!==request)return;
+ const editions=Object.fromEntries(results.filter(r=>r.status==="fulfilled").map(r=>r.value));const fresh=Q.collect(editions);
+ if(fresh.length){rows=fresh;store.set("editions",editions);$("feedStatus").textContent=rows.length+" eligible unique articles · "+Object.keys(editions).join(", ")+" editions available"}
+ else{rows=Q.collect(store.get("editions",{})||{});$("feedStatus").textContent=rows.length?rows.length+" saved articles · refresh unavailable":"No eligible articles available. Refresh to try again."}
+ $("quizStart").disabled=!rows.length;
+}
+function metrics(){$("quizProgress").textContent="Question "+Math.min(index+1,round.length)+" / "+round.length;$("scoreDisplay").textContent="Score: "+score+" / "+round.length}
+function start(){
+ stop();round=Q.questions(rows,$("categorySelect").value,10,Math.random,used);index=0;score=0;completed=false;locked=true;$("quizContainer").hidden=false;
+ if(!round.length){$("quizPrompt").textContent="Not enough eligible articles";$("quizExcerpt").textContent="Choose another newsroom or refresh the edition.";$("quizOptions").replaceChildren();$("quizEvidence").hidden=true;$("quizNext").hidden=true;metrics();return}
+ show();
+}
+function show(){
+ stop();locked=false;const q=round[index];metrics();$("quizPrompt").textContent=q.prompt;$("quizExcerpt").textContent=q.excerpt;$("quizEvidence").hidden=true;$("quizNext").hidden=true;const options=$("quizOptions");options.replaceChildren();
+ for(const opt of q.options){const b=node("button",opt);b.type="button";b.onclick=()=>answer(opt);options.append(b)}
+ $("quizPrompt").focus();const seconds=Number($("quizTiming").value);$("timerDisplay").textContent=seconds?seconds+" seconds":"Untimed";
+ if(seconds){const deadline=Date.now()+seconds*1000;timer=setInterval(()=>{const left=Math.max(0,Math.ceil((deadline-Date.now())/1000));$("timerDisplay").textContent=left+" seconds";if(!left)answer(null)},250)}
+}
+function answer(selected){
+ if(locked||!round[index])return;locked=true;stop();const q=round[index],ok=Q.grade(q,selected);if(ok)score++;
+ for(const b of $("quizOptions").children){b.disabled=true;if(b.textContent===q.answer)b.classList.add("correct");else if(b.textContent===selected)b.classList.add("wrong")}
+ metrics();const e=$("quizEvidence");e.replaceChildren(node("h3",selected===null?"Time expired":ok?"Correct":"Review the answer"),node("p","Answer: "+q.answer),node("p",q.evidence.source+" · "+new Date(q.evidence.date).toLocaleDateString()),node("p",q.evidence.summary));const a=node("a","Read original source ↗");a.className="quiz-link";if(S.externalLink(a,q.evidence.link))e.append(a);e.hidden=false;$("quizNext").textContent=index+1===round.length?"See results":"Next question";$("quizNext").hidden=false;
+}
+function finish(){
+ if(completed)return;completed=true;locked=true;stop();$("quizPrompt").textContent="Quiz complete";$("quizExcerpt").textContent=score+" of "+round.length+" correct ("+Math.round(score/round.length*100)+"%).";$("quizOptions").replaceChildren();$("quizEvidence").hidden=true;$("quizNext").hidden=true;$("timerDisplay").textContent="Complete";
+ history.unshift({date:new Date().toLocaleDateString(),score,total:round.length,desk:$("categorySelect").value});history=history.slice(0,10);store.set("history",history);used=[...new Set([...round.map(q=>q.key),...used])].slice(0,300);store.set("used",used);showHistory();
+}
+$("quizNext").onclick=()=>{if(!locked||completed||!round.length)return;if(index+1===round.length)finish();else{index++;show()}};
+$("quizStart").onclick=start;$("quizRefresh").onclick=load;for(const id of ["categorySelect","quizTiming"])$(id).onchange=()=>{stop();locked=true;round=[];$("quizContainer").hidden=true;$("quizProgress").textContent="Question 0 / 0";$("scoreDisplay").textContent="Score: 0";$("timerDisplay").textContent="Ready"};
+window.addEventListener("pagehide",stop);showHistory();load();
+})();
+</script>
 <script src="../assets/verifier-newsroom-shell.js?v=1" defer data-newsroom-title="The Verifier Daily News Quiz"></script>
 <script src="https://vervenveda.com/assets/vnv-ecosystem-toolbar.js?v=1.0.11"></script>
 <script src="../assets/verifier-chrome-v3.js" defer></script>
