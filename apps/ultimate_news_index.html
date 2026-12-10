@@ -178,7 +178,19 @@ footer a{color:var(--cream)}
   footer{background:#fff;color:#202724}
 }
 </style>
-<link rel="stylesheet" href="../assets/verifier-typography.css" data-verifier-typography="55-33-24">
+<link rel="stylesheet" href="../assets/verifier-typography.css?v=ver-fa02b" data-verifier-typography="55-33-24">
+<style>
+@media screen{
+body:has(#directoryGroups){background:#60606f;color:#fffefa}
+body:has(#directoryGroups) > .hero{background:#60606f}
+body:has(#directoryGroups) .main{background:#0c1d35;border:1px solid #000;border-radius:7px}
+body:has(#directoryGroups) .news-card{background:#fffefa;color:#292929;border:1px solid #000}
+body:has(#directoryGroups) .news-card p{color:#292929}
+body:has(#directoryGroups) .group-title p{color:#fffefa}
+body:has(#directoryGroups) .hero-actions .btn,body:has(#directoryGroups) .filter-btn{background:#292929;color:#fffefa;border:1px solid #000;border-radius:7px}
+body:has(#directoryGroups) .filter-btn[aria-pressed=true]{outline:2px solid #c7a978;outline-offset:2px}
+}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#directory">Skip to Verifier Directory</a>

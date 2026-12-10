@@ -433,17 +433,31 @@ async function initialize(){
     message.textContent="Editorial columns are temporarily unavailable. Please refresh to retry.";
     grid.replaceChildren(message);
   });
-  await loadNewsroomDirectory();
-  renderTrail();
+  try {
+    await loadNewsroomDirectory();
+    favorites=loadFavorites();
+    buildCategory();
+    renderApps();
+    updateFavoriteCount();
+    filterApps();
+    renderTrail();
+  } catch(error) {
+    console.warn("Newsroom directory unavailable",error);
+    const message=document.createElement("p");
+    message.className="newsroom-loading";
+    message.setAttribute("role","status");
+    message.textContent="Newsroom desks are temporarily unavailable. Refresh to retry.";
+    $("appGroups").replaceChildren(message);
+  } finally {
+    $("appGroups").setAttribute("aria-busy","false");
+  }
   await editorialReady;
   await loadCanonicalSites();
   syncCounts();
-  buildCategory();
-  renderApps();
   renderNetwork();
   buildDrawer();
   updateFavoriteCount();
-  filterApps();
+  if(APPS.length)filterApps();
   setDrawerState(false);
   auditManifest();
 

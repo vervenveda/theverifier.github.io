@@ -10,7 +10,7 @@
 <title>
    The Verifier | Truth · Facts · Accountability
   </title>
-<link rel="stylesheet" href="assets/verifier-home.css?v=ver-fa01d">
+<link rel="stylesheet" href="assets/verifier-home.css?v=ver-fa02b">
 
 
 <link rel="stylesheet" href="assets/verifier-typography.css?v=ver-fa01c" data-verifier-typography="55-33-24">
@@ -157,10 +157,10 @@
        Verifier resources available
       </strong>
 <span>
-       Search by beat or resource type, save favorites locally, or enter The Verifier Directory for a guided overview.
+       Search by beat or resource type and save favorite newsroom resources locally.
       </span>
 </div>
-<aside class="directory-feature" aria-labelledby="directoryFeatureTitle"><div><p class="directory-feature-kicker" data-i18n-public data-i18n-domain="research">Start here</p><h3 id="directoryFeatureTitle" data-i18n-public data-i18n-domain="research">The Verifier Directory</h3><p data-i18n-public data-i18n-domain="research">Use the visual directory to choose a newsroom desk, research pathway, source tool, learning resource, or archive.</p></div><a class="directory-feature-link" href="./apps/ultimate_news_index.html" data-i18n-public data-i18n-domain="research">Open The Verifier Directory →</a></aside>
+
 <div class="catalog">
 <div class="toolbar">
 <input autocomplete="off" class="field" id="appSearch" placeholder="Search today’s news, interactive tools, research, science, education, archives…" type="search"/>
@@ -178,8 +178,7 @@
 </div>
 <p aria-live="polite" class="results" id="results">
 </p>
-<div id="appGroups">
-</div>
+<div id="appGroups" aria-busy="true"><p class="newsroom-loading" role="status">Loading newsroom desks…</p></div>
 <div class="empty" id="empty">
 <h3>
         No newsroom desk matched that search.
@@ -205,6 +204,7 @@
 </nav>
 </div>
 </section>
+<section class="section" id="directory-feature" aria-labelledby="directoryFeatureTitle"><div class="shell"><aside class="directory-feature" aria-labelledby="directoryFeatureTitle"><div><p class="directory-feature-kicker" data-i18n-public data-i18n-domain="research">Start here</p><h3 id="directoryFeatureTitle" data-i18n-public data-i18n-domain="research">The Verifier Directory</h3><p data-i18n-public data-i18n-domain="research">Use the visual directory to choose a newsroom desk, research pathway, source tool, learning resource, or archive.</p></div><a class="directory-feature-link" href="./apps/ultimate_news_index.html" data-i18n-public data-i18n-domain="research">Open The Verifier Directory →</a></aside></div></section>
 <section class="section alt" id="standards">
 <div class="shell">
 <div class="heading">
@@ -475,7 +475,7 @@
 </footer>
 <div aria-live="polite" class="toast" id="toast" role="status">
 </div>
-<script src="./assets/verifier-home.js?v=ver-fa01d"></script>
+<script src="./assets/verifier-home.js?v=ver-fa02b"></script>
 <script id="verifier-public-navigation-guard">
    document.addEventListener("click",function(event){
   const link=event.target.closest("a[href]");
