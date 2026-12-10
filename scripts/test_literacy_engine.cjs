@@ -1,0 +1,4 @@
+const {test}=require("node:test"),assert=require("node:assert/strict"),L=require("../assets/verifier-literacy-engine.js");
+test("unique scenarios and one keyed answer",()=>{const qs=L.questions(12,()=>.42);assert.equal(qs.length,12);assert.equal(new Set(qs.map(q=>q.id)).size,12);for(const q of qs){assert.equal(new Set(q.options).size,4);assert.equal(q.options.filter(x=>x===q.answer).length,1);assert.ok(q.excerpt&&q.prompt&&q.explanation);assert.equal(q.kind,"instructional scenario")}});
+test("unseen priority",()=>{const used=L.questions(12,()=>.42).slice(0,4).map(q=>q.id);assert.ok(L.questions(8,()=>.42,used).every(q=>!used.includes(q.id)))});
+test("bounds and immutable options",()=>{assert.equal(L.questions(100).length,12);assert.equal(L.questions(-1).length,0);assert.equal(L.questions(NaN).length,0);L.questions(12,()=>.42)[0].options.pop();assert.equal(L.questions(12,()=>.42)[0].options.length,4)});
