@@ -89,6 +89,8 @@ jobs:
               h1 = len(re.findall(r'<h1\b', text, re.I))
               footer = len(re.findall(r'<footer\b', text, re.I))
 
+              if 'vnv-ecosystem-toolbar.js?v=1.0.11' not in text or 'verifier-chrome-v3.js' not in text:
+                  failures.append(f'{rel}: current toolbar or chrome reconciliation missing')
               if counts['toolbar'] != 1:
                   failures.append(f'{rel}: expected exactly one official ecosystem toolbar, found {counts["toolbar"]}')
               if counts['external_landing']:
