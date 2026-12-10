@@ -420,14 +420,26 @@ async function initialize(){
   
   updateClock();
   setInterval(updateClock,1000);
+  // Editorial cards depend only on the local editorial registry, not on other feeds.
+  const editorialReady=loadEditorialColumns().then(()=>{
+    renderColumns();
+    $("columnStat").textContent=COLUMNS.length;
+  }).catch(error=>{
+    console.warn("Editorial directory unavailable",error);
+    const grid=$("columnGrid");
+    const message=document.createElement("p");
+    message.className="editorial-loading";
+    message.setAttribute("role","status");
+    message.textContent="Editorial columns are temporarily unavailable. Please refresh to retry.";
+    grid.replaceChildren(message);
+  });
   await loadNewsroomDirectory();
   renderTrail();
-  await loadEditorialColumns();
+  await editorialReady;
   await loadCanonicalSites();
   syncCounts();
   buildCategory();
   renderApps();
-  renderColumns();
   renderNetwork();
   buildDrawer();
   updateFavoriteCount();
