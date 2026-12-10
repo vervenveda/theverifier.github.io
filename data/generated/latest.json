@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T15:16:47.511178Z",
+  "generatedAt": "2026-12-10T15:34:35.642034Z",
   "sourceRegistryVersion": 1,
   "sourceRegistryUpdated": "2026-10-12",
   "method": "direct server-side RSS/Atom retrieval from configured canonical feeds; same-origin JSON publication",
   "disclosure": "Stories are discovered from publisher feeds. Inclusion is not endorsement or factual verification.",
   "feedSourcesConfigured": 31,
-  "feedSourcesSuccessful": 29,
-  "storyCount": 465,
+  "feedSourcesSuccessful": 30,
+  "storyCount": 485,
   "stories": [
     {
       "id": "edweek:https://www.edweek.org/events/k-12-essentials-forum/pre-k-and-beyond-how-schools-can-best-support-early-learning",
@@ -120,6 +120,683 @@
       "verificationStatus": "discovered"
     },
     {
+      "id": "global-news-ca:https://globalnews.ca/news/12187144/walnuts-recall-loblaws/",
+      "title": "Walnuts sold at Loblaws are being recalled across Canada",
+      "description": "Several walnut brands are being pulled off shelves across Canada because shell fragments could pose a 'moderate risk' to consumers.",
+      "link": "https://globalnews.ca/news/12187144/walnuts-recall-loblaws/",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/09/6f0d9cf12795115d2061a8cc79e34dcedf13a9c6c9a3f49d60f73fb0d10a1ffb.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+      "pubDate": "2026-12-10T15:33:54Z",
+      "pubMs": 1796916834000,
+      "sourceId": "global-news-ca",
+      "source": "Global News",
+      "region": "North America",
+      "country": "Canada",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "General",
+        "Canada"
+      ],
+      "sourceType": "commercial broadcaster",
+      "sourceHomepage": "https://globalnews.ca/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "politico-eu:https://www.politico.eu/sponsored-content/a-stronger-carbon-market-for-the-next-industrial-era/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "title": "A stronger carbon market for the next industrial era",
+      "description": "Europe's ongoing ETS review is a chance to strengthen competitiveness and resilience. A predictable carbon market drives investment, modernizes industry, accelerates electrification, and reinforces economic resilience and energy security.",
+      "link": "https://www.politico.eu/sponsored-content/a-stronger-carbon-market-for-the-next-industrial-era/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "image": "",
+      "pubDate": "2026-12-10T15:32:54Z",
+      "pubMs": 1796916774000,
+      "sourceId": "politico-eu",
+      "source": "POLITICO Europe",
+      "region": "Europe",
+      "country": "European Union",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "EU Politics",
+        "Policy"
+      ],
+      "sourceType": "policy newsroom",
+      "sourceHomepage": "https://www.politico.eu/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "france24:https://www.france24.com/en/tv-shows/entre-nous/20261210-the-little-black-dress-from-shopgirls-to-coco-chanel-to-diana-s-revenge",
+      "title": "The Little Black Dress: From shopgirls, to Coco Chanel, to Diana's revenge",
+      "description": "With Princess Diana's so-called revenge dress reaching a record-breaking $7.2 million at auction, we take a look at the history of the little black dress. We dive into why Diana's dress has become a symbol of empowerment and how other women, like Coco Chanel, Anne of Brittany, Queen Victoria and, above all, shopgirls made \"la petite robe noire\" an emblematic fashion statement and a societal one too.",
+      "link": "https://www.france24.com/en/tv-shows/entre-nous/20261210-the-little-black-dress-from-shopgirls-to-coco-chanel-to-diana-s-revenge",
+      "image": "https://s.france24.com/media/display/19eb0a82-f4a9-11f1-875a-f11af202405b/w:1024/p:16x9/capture-7245aa09.jpg",
+      "pubDate": "2026-12-10T15:32:27Z",
+      "pubMs": 1796916747000,
+      "sourceId": "france24",
+      "source": "France 24",
+      "region": "Europe",
+      "country": "France",
+      "languages": [
+        "English",
+        "French",
+        "Arabic",
+        "Spanish"
+      ],
+      "topics": [
+        "International",
+        "Global News"
+      ],
+      "sourceType": "international broadcaster",
+      "sourceHomepage": "https://www.france24.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "the-hindu:https://www.thehindu.com/news/national/telangana/neary-8-telangana-continues-to-have-very-deep-or-moderately-deep-groundwater-levels-average-drops-to-870-m-bgl-in-november-2026/article71800033.ece",
+      "title": "Neary 8% Telangana continues to have very deep or moderately deep groundwater levels; average drops to 8.70 m bgl in November 2026",
+      "description": "With nearly 80% to 90% of groundwater extraction used for irrigation, groundwater expert suggests methods to conserve the natural resource",
+      "link": "https://www.thehindu.com/news/national/telangana/neary-8-telangana-continues-to-have-very-deep-or-moderately-deep-groundwater-levels-average-drops-to-870-m-bgl-in-november-2026/article71800033.ece",
+      "image": "https://th-i.thgim.com/public/incoming/5ph27v/article71800118.ece/alternates/LANDSCAPE_1200/dry%20paddy%20fields%20%2001.jpg",
+      "pubDate": "2026-12-10T15:27:10Z",
+      "pubMs": 1796916430000,
+      "sourceId": "the-hindu",
+      "source": "The Hindu",
+      "region": "Asia",
+      "country": "India",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "General",
+        "Politics"
+      ],
+      "sourceType": "newspaper",
+      "sourceHomepage": "https://www.thehindu.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "the-hindu:https://www.thehindu.com/news/international/pm-modi-four-nation-tour-departure-czech-republic-prague-us-canada-belgium-live-updates-december-10-2026/article71798257.ece",
+      "title": "PM Modi four-nation tour LIVE updates: PM Modi arrives in Czech Republic on the first leg of his four-nation tour",
+      "description": "During the eight-day tour, the Prime Minister will attend the G20 Summit in the U.S., hold bilateral meetings with his counterparts in the Czech Republic and Canada, and meet the European Union leadership in Belgium",
+      "link": "https://www.thehindu.com/news/international/pm-modi-four-nation-tour-departure-czech-republic-prague-us-canada-belgium-live-updates-december-10-2026/article71798257.ece",
+      "image": "",
+      "pubDate": "2026-12-10T15:27:09Z",
+      "pubMs": 1796916429000,
+      "sourceId": "the-hindu",
+      "source": "The Hindu",
+      "region": "Asia",
+      "country": "India",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "General",
+        "Politics"
+      ],
+      "sourceType": "newspaper",
+      "sourceHomepage": "https://www.thehindu.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "the-hindu:https://www.thehindu.com/news/national/kerala/updated-ayyan-app-aids-sabarimala-pilgrims-with-real-time-support/article71800329.ece",
+      "title": "Updated Ayyan app aids Sabarimala pilgrims with real-time support",
+      "description": "",
+      "link": "https://www.thehindu.com/news/national/kerala/updated-ayyan-app-aids-sabarimala-pilgrims-with-real-time-support/article71800329.ece",
+      "image": "https://th-i.thgim.com/public/incoming/p2o96e/article71800413.ece/alternates/LANDSCAPE_1200/80759_10_12_2026_19_41_6_1_AYYAN1.JPEG",
+      "pubDate": "2026-12-10T15:26:45Z",
+      "pubMs": 1796916405000,
+      "sourceId": "the-hindu",
+      "source": "The Hindu",
+      "region": "Asia",
+      "country": "India",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "General",
+        "Politics"
+      ],
+      "sourceType": "newspaper",
+      "sourceHomepage": "https://www.thehindu.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "the-hindu:https://www.thehindu.com/news/cities/Mangalore/literature-seeks-welfare-of-all-says-writer-m-krishne-gowda/article71794491.ece",
+      "title": "Literature seeks welfare of all, says writer M. Krishne Gowda",
+      "description": "94th Sahitya Sammelana organised on the occasion of Lakshadeepotsava aims to foster reading habits and interest in literature, says Mr. Gowda at its inauguration in Dharmasthala",
+      "link": "https://www.thehindu.com/news/cities/Mangalore/literature-seeks-welfare-of-all-says-writer-m-krishne-gowda/article71794491.ece",
+      "image": "https://th-i.thgim.com/public/news/cities/Mangalore/jf59a3/article71794493.ece/alternates/LANDSCAPE_1200/SDK_2867.JPG",
+      "pubDate": "2026-12-10T15:26:39Z",
+      "pubMs": 1796916399000,
+      "sourceId": "the-hindu",
+      "source": "The Hindu",
+      "region": "Asia",
+      "country": "India",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "General",
+        "Politics"
+      ],
+      "sourceType": "newspaper",
+      "sourceHomepage": "https://www.thehindu.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "the-hindu:https://www.thehindu.com/news/cities/Madurai/one-held-with-22-kg-of-ganja-near-madurai/article71800098.ece",
+      "title": "One held with 22 kg of ganja near Madurai",
+      "description": "",
+      "link": "https://www.thehindu.com/news/cities/Madurai/one-held-with-22-kg-of-ganja-near-madurai/article71800098.ece",
+      "image": "",
+      "pubDate": "2026-12-10T15:26:34Z",
+      "pubMs": 1796916394000,
+      "sourceId": "the-hindu",
+      "source": "The Hindu",
+      "region": "Asia",
+      "country": "India",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "General",
+        "Politics"
+      ],
+      "sourceType": "newspaper",
+      "sourceHomepage": "https://www.thehindu.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "the-hindu:https://www.thehindu.com/news/cities/chennai/chennai-metrowater-implements-alternate-day-water-supply-with-revised-distribution-hours/article71799523.ece",
+      "title": "Chennai Metrowater implements alternate-day water supply with revised distribution hours",
+      "description": "A press release said that supply hours have been revised, ranging between 1.5 to four hours in the morning and evening on alternate days",
+      "link": "https://www.thehindu.com/news/cities/chennai/chennai-metrowater-implements-alternate-day-water-supply-with-revised-distribution-hours/article71799523.ece",
+      "image": "https://th-i.thgim.com/public/incoming/f6n6r6/article71799721.ece/alternates/LANDSCAPE_1200/WATER_SCARCITY_METRO_TANKER_LORRY_PLASTIC_POT_DRINKING_SUMMER_07.jpg",
+      "pubDate": "2026-12-10T15:26:24Z",
+      "pubMs": 1796916384000,
+      "sourceId": "the-hindu",
+      "source": "The Hindu",
+      "region": "Asia",
+      "country": "India",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "General",
+        "Politics"
+      ],
+      "sourceType": "newspaper",
+      "sourceHomepage": "https://www.thehindu.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "the-hindu:https://www.thehindu.com/news/national/karnataka/government-moves-to-fill-vacancies-in-urban-local-bodies/article71800408.ece",
+      "title": "Government moves to fill vacancies in urban local bodies",
+      "description": "The State government has submitted a proposal to the Finance Department seeking approval to fill vacant direct recruitment posts in urban local bodies, Minister for Municipal Administration H.C. Balakrishna informed the Legislative Council on Thursday",
+      "link": "https://www.thehindu.com/news/national/karnataka/government-moves-to-fill-vacancies-in-urban-local-bodies/article71800408.ece",
+      "image": "https://th-i.thgim.com/public/incoming/nyryoh/article71800818.ece/alternates/LANDSCAPE_1200/Karnataka-legisG5UGTGLIU.3.jpg.jpg",
+      "pubDate": "2026-12-10T15:26:13Z",
+      "pubMs": 1796916373000,
+      "sourceId": "the-hindu",
+      "source": "The Hindu",
+      "region": "Asia",
+      "country": "India",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "General",
+        "Politics"
+      ],
+      "sourceType": "newspaper",
+      "sourceHomepage": "https://www.thehindu.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "the-hindu:https://www.thehindu.com/news/cities/Tiruchirapalli/police-family-welfare-shgs-formed-in-ariyalur/article71800157.ece",
+      "title": "Police Family Welfare SHGs formed in Ariyalur",
+      "description": "",
+      "link": "https://www.thehindu.com/news/cities/Tiruchirapalli/police-family-welfare-shgs-formed-in-ariyalur/article71800157.ece",
+      "image": "https://th-i.thgim.com/public/news/cities/Tiruchirapalli/pdtm2z/article71800092.ece/alternates/LANDSCAPE_1200/IMG-20261210-WA0218.jpg",
+      "pubDate": "2026-12-10T15:26:10Z",
+      "pubMs": 1796916370000,
+      "sourceId": "the-hindu",
+      "source": "The Hindu",
+      "region": "Asia",
+      "country": "India",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "General",
+        "Politics"
+      ],
+      "sourceType": "newspaper",
+      "sourceHomepage": "https://www.thehindu.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "times-of-india:https://timesofindia.indiatimes.com/world/us/us-inflation-cools-to-3-7-in-november-as-gas-prices-fall-but-food-and-rent-costs-remain-high/articleshow/136629169.cms",
+      "title": "US inflation cools to 3.7% in November as gas prices fall, but food and rent costs remain high",
+      "description": "",
+      "link": "https://timesofindia.indiatimes.com/world/us/us-inflation-cools-to-3-7-in-november-as-gas-prices-fall-but-food-and-rent-costs-remain-high/articleshow/136629169.cms",
+      "image": "https://static.toiimg.com/photo/msid-136629240,imgsize-238026.cms",
+      "pubDate": "2026-12-10T15:26:09Z",
+      "pubMs": 1796916369000,
+      "sourceId": "times-of-india",
+      "source": "Times of India",
+      "region": "Asia",
+      "country": "India",
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "topics": [
+        "General",
+        "Politics"
+      ],
+      "sourceType": "newspaper",
+      "sourceHomepage": "https://timesofindia.indiatimes.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "the-hindu:https://www.thehindu.com/business/lakshmi-venu-is-shedding-crocodile-tears-says-her-father-venu-srinivasan-before-madras-high-court/article71799849.ece",
+      "title": "Lakshmi Venu is shedding “crocodile tears,” says her father Venu Srinivasan before Madras High Court",
+      "description": "However, mother Mallika Srinivasan says the father wants to be intrinisically unfair to their daughter when it comes to sharing family properties",
+      "link": "https://www.thehindu.com/business/lakshmi-venu-is-shedding-crocodile-tears-says-her-father-venu-srinivasan-before-madras-high-court/article71799849.ece",
+      "image": "https://th-i.thgim.com/public/incoming/b9t4k4/article71800786.ece/alternates/LANDSCAPE_1200/Madras%20High%20Court%20Building_2.jpg",
+      "pubDate": "2026-12-10T15:25:38Z",
+      "pubMs": 1796916338000,
+      "sourceId": "the-hindu",
+      "source": "The Hindu",
+      "region": "Asia",
+      "country": "India",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "General",
+        "Politics"
+      ],
+      "sourceType": "newspaper",
+      "sourceHomepage": "https://www.thehindu.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "the-hindu:https://www.thehindu.com/news/cities/Madurai/man-wins-bid-by-placing-an-offer-of-122-crore-for-felling-karuvelam-trees-in-wrd-tank-in-sivaganga-district/article71800689.ece",
+      "title": "Man wins bid by placing an offer of ₹1.22 crore for felling karuvelam trees in WRD tank in Sivaganga district",
+      "description": "",
+      "link": "https://www.thehindu.com/news/cities/Madurai/man-wins-bid-by-placing-an-offer-of-122-crore-for-felling-karuvelam-trees-in-wrd-tank-in-sivaganga-district/article71800689.ece",
+      "image": "",
+      "pubDate": "2026-12-10T15:24:17Z",
+      "pubMs": 1796916257000,
+      "sourceId": "the-hindu",
+      "source": "The Hindu",
+      "region": "Asia",
+      "country": "India",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "General",
+        "Politics"
+      ],
+      "sourceType": "newspaper",
+      "sourceHomepage": "https://www.thehindu.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "the-hindu:https://www.thehindu.com/news/cities/Visakhapatnam/nirmala-sitharaman-to-inaugurate-icais-wofa-on-dec-16/article71800228.ece",
+      "title": "Nirmala Sitharaman to inaugurate ICAI’s WOFA on Dec. 16",
+      "description": "",
+      "link": "https://www.thehindu.com/news/cities/Visakhapatnam/nirmala-sitharaman-to-inaugurate-icais-wofa-on-dec-16/article71800228.ece",
+      "image": "",
+      "pubDate": "2026-12-10T15:23:49Z",
+      "pubMs": 1796916229000,
+      "sourceId": "the-hindu",
+      "source": "The Hindu",
+      "region": "Asia",
+      "country": "India",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "General",
+        "Politics"
+      ],
+      "sourceType": "newspaper",
+      "sourceHomepage": "https://www.thehindu.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "the-hindu:https://www.thehindu.com/news/national/andhra-pradesh/kurnool-collector-urges-people-to-not-panic-but-take-precautions-against-nipah-virus/article71799985.ece",
+      "title": "Kurnool Collector urges people to not panic but take precautions against Nipah virus",
+      "description": "",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/kurnool-collector-urges-people-to-not-panic-but-take-precautions-against-nipah-virus/article71799985.ece",
+      "image": "",
+      "pubDate": "2026-12-10T15:23:36Z",
+      "pubMs": 1796916216000,
+      "sourceId": "the-hindu",
+      "source": "The Hindu",
+      "region": "Asia",
+      "country": "India",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "General",
+        "Politics"
+      ],
+      "sourceType": "newspaper",
+      "sourceHomepage": "https://www.thehindu.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "the-hindu:https://www.thehindu.com/news/national/karnataka/christian-muslim-leaders-in-karnataka-welcome-repeal-of-anti-conversion-law/article71800501.ece",
+      "title": "Christian, Muslim leaders in Karnataka welcome repeal of anti-conversion law",
+      "description": "Archbishop says move reaffirms minorities’ faith in constitutional institutions; calls for similar laws in other States to be withdrawn",
+      "link": "https://www.thehindu.com/news/national/karnataka/christian-muslim-leaders-in-karnataka-welcome-repeal-of-anti-conversion-law/article71800501.ece",
+      "image": "https://th-i.thgim.com/public/incoming/961mpe/article71800784.ece/alternates/LANDSCAPE_1200/Anti-conversionGLRGSPQPC.3.jpg.jpg",
+      "pubDate": "2026-12-10T15:23:32Z",
+      "pubMs": 1796916212000,
+      "sourceId": "the-hindu",
+      "source": "The Hindu",
+      "region": "Asia",
+      "country": "India",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "General",
+        "Politics"
+      ],
+      "sourceType": "newspaper",
+      "sourceHomepage": "https://www.thehindu.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "the-hindu:https://www.thehindu.com/news/cities/Coimbatore/two-weeks-passed-police-yet-to-identify-details-of-minor-girl-found-dead-in-yercaud/article71799687.ece",
+      "title": "Two weeks passed, police yet to identify details of minor girl found dead in Yercaud",
+      "description": "",
+      "link": "https://www.thehindu.com/news/cities/Coimbatore/two-weeks-passed-police-yet-to-identify-details-of-minor-girl-found-dead-in-yercaud/article71799687.ece",
+      "image": "",
+      "pubDate": "2026-12-10T15:23:30Z",
+      "pubMs": 1796916210000,
+      "sourceId": "the-hindu",
+      "source": "The Hindu",
+      "region": "Asia",
+      "country": "India",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "General",
+        "Politics"
+      ],
+      "sourceType": "newspaper",
+      "sourceHomepage": "https://www.thehindu.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "the-hindu:https://www.thehindu.com/news/national/andhra-pradesh/christian-groups-to-hold-rally-in-guntur-over-alleged-deletion-of-names-from-electoral-roll/article71799110.ece",
+      "title": "Christian groups to hold rally in Guntur over alleged deletion of names from electoral roll",
+      "description": "",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/christian-groups-to-hold-rally-in-guntur-over-alleged-deletion-of-names-from-electoral-roll/article71799110.ece",
+      "image": "https://th-i.thgim.com/public/incoming/5tc7j0/article71800320.ece/alternates/LANDSCAPE_1200/10215_10_12_2026_15_26_14_1_IMG_20261210_WA00181.JPG",
+      "pubDate": "2026-12-10T15:23:18Z",
+      "pubMs": 1796916198000,
+      "sourceId": "the-hindu",
+      "source": "The Hindu",
+      "region": "Asia",
+      "country": "India",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "General",
+        "Politics"
+      ],
+      "sourceType": "newspaper",
+      "sourceHomepage": "https://www.thehindu.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "the-hindu:https://www.thehindu.com/news/cities/Madurai/dismissal-of-advance-bail-plea-or-non-cooperation-during-investigation-cannot-be-ground-for-arrest-hc/article71800358.ece",
+      "title": "Dismissal of advance bail plea or non-cooperation during investigation cannot be ground for arrest: HC",
+      "description": "Police must record new materials that have emerged after the issuance of notice under Section 35(3) of the BNSS, and explain why the arrest has become essential in view of those materials, the court said",
+      "link": "https://www.thehindu.com/news/cities/Madurai/dismissal-of-advance-bail-plea-or-non-cooperation-during-investigation-cannot-be-ground-for-arrest-hc/article71800358.ece",
+      "image": "https://th-i.thgim.com/public/incoming/h5s28o/article71800785.ece/alternates/LANDSCAPE_1200/Akash-Delison-cG42GRU87A.3.jpg.jpg",
+      "pubDate": "2026-12-10T15:23:17Z",
+      "pubMs": 1796916197000,
+      "sourceId": "the-hindu",
+      "source": "The Hindu",
+      "region": "Asia",
+      "country": "India",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "General",
+        "Politics"
+      ],
+      "sourceType": "newspaper",
+      "sourceHomepage": "https://www.thehindu.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "the-hindu:https://www.thehindu.com/news/national/kerala/udf-defers-decision-on-dry-day-in-keralam/article71800607.ece",
+      "title": "UDF defers decision on dry day in Keralam",
+      "description": "Meeting decides to circulate report of UDF subcommittee constituted to examine proposed liquor policy among constituent parties of front; they will convey views to UDF leadership before a final decision is taken",
+      "link": "https://www.thehindu.com/news/national/kerala/udf-defers-decision-on-dry-day-in-keralam/article71800607.ece",
+      "image": "https://th-i.thgim.com/public/incoming/m31n32/article71800772.ece/alternates/LANDSCAPE_1200/80692_28_11_2026_12_15_48_3_VDSATHEESAN1.JPG",
+      "pubDate": "2026-12-10T15:22:59Z",
+      "pubMs": 1796916179000,
+      "sourceId": "the-hindu",
+      "source": "The Hindu",
+      "region": "Asia",
+      "country": "India",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "General",
+        "Politics"
+      ],
+      "sourceType": "newspaper",
+      "sourceHomepage": "https://www.thehindu.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "the-hindu:https://www.thehindu.com/news/cities/Mangalore/udupi-photojournalist-astro-mohan-earns-fiap-portfolio-distinction/article71798943.ece",
+      "title": "Udupi photojournalist Astro Mohan earns FIAP portfolio distinction",
+      "description": "Comprising 10 carefully curated photographs, the portfolio explores the sacred culinary traditions of Udupi",
+      "link": "https://www.thehindu.com/news/cities/Mangalore/udupi-photojournalist-astro-mohan-earns-fiap-portfolio-distinction/article71798943.ece",
+      "image": "https://th-i.thgim.com/public/news/cities/Mangalore/zifwho/article71798946.ece/alternates/LANDSCAPE_1200/01-The%20Sacred%20Kitchen.jpg",
+      "pubDate": "2026-12-10T15:22:39Z",
+      "pubMs": 1796916159000,
+      "sourceId": "the-hindu",
+      "source": "The Hindu",
+      "region": "Asia",
+      "country": "India",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "General",
+        "Politics"
+      ],
+      "sourceType": "newspaper",
+      "sourceHomepage": "https://www.thehindu.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "the-hindu:https://www.thehindu.com/news/cities/Tiruchirapalli/undertrial-on-bail-arrested-in-murder-case/article71800116.ece",
+      "title": "Undertrial on bail arrested in murder case",
+      "description": "",
+      "link": "https://www.thehindu.com/news/cities/Tiruchirapalli/undertrial-on-bail-arrested-in-murder-case/article71800116.ece",
+      "image": "",
+      "pubDate": "2026-12-10T15:21:46Z",
+      "pubMs": 1796916106000,
+      "sourceId": "the-hindu",
+      "source": "The Hindu",
+      "region": "Asia",
+      "country": "India",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "General",
+        "Politics"
+      ],
+      "sourceType": "newspaper",
+      "sourceHomepage": "https://www.thehindu.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "the-hindu:https://www.thehindu.com/news/national/kerala/former-ambassador-calls-on-youngsters-to-lead-anti-corruption-campaign/article71800547.ece",
+      "title": "Former Ambassador calls on youngsters to lead anti-corruption campaign",
+      "description": "Sreekumar Menon inaugurates international anti-corruption day observance in Keralam’s Palakkad",
+      "link": "https://www.thehindu.com/news/national/kerala/former-ambassador-calls-on-youngsters-to-lead-anti-corruption-campaign/article71800547.ece",
+      "image": "https://th-i.thgim.com/public/news/national/kerala/x7x7ud/article71800539.ece/alternates/LANDSCAPE_1200/Menon.jpeg",
+      "pubDate": "2026-12-10T15:21:39Z",
+      "pubMs": 1796916099000,
+      "sourceId": "the-hindu",
+      "source": "The Hindu",
+      "region": "Asia",
+      "country": "India",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "General",
+        "Politics"
+      ],
+      "sourceType": "newspaper",
+      "sourceHomepage": "https://www.thehindu.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc:https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+      "description": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
+      "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cb7/live/12b4aec0-f478-11f1-a177-cdd300155b36.jpg",
+      "pubDate": "2026-12-10T15:21:37Z",
+      "pubMs": 1796916097000,
+      "sourceId": "bbc",
+      "source": "BBC News",
+      "region": "Europe",
+      "country": "United Kingdom",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "General",
+        "International"
+      ],
+      "sourceType": "public broadcaster",
+      "sourceHomepage": "https://www.bbc.com/news",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "times-of-india:https://timesofindia.indiatimes.com/india/bihar-is-not-pakistan-bangladesh-or-malaysia-union-minister-backs-proposal-for-urdu-schools-to-open-on-fridays/articleshow/136628267.cms",
+      "title": "‘Bihar is not Pakistan or Bangladesh’: Union minister on Urdu schools row",
+      "description": "",
+      "link": "https://timesofindia.indiatimes.com/india/bihar-is-not-pakistan-bangladesh-or-malaysia-union-minister-backs-proposal-for-urdu-schools-to-open-on-fridays/articleshow/136628267.cms",
+      "image": "https://static.toiimg.com/photo/msid-136629104,imgsize-63354.cms",
+      "pubDate": "2026-12-10T15:20:58Z",
+      "pubMs": 1796916058000,
+      "sourceId": "times-of-india",
+      "source": "Times of India",
+      "region": "Asia",
+      "country": "India",
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "topics": [
+        "General",
+        "Politics"
+      ],
+      "sourceType": "newspaper",
+      "sourceHomepage": "https://timesofindia.indiatimes.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "france24:https://www.france24.com/en/tv-shows/arts24/20261210-star-soprano-pretty-yende-on-opera-fashion-and-life-s-many-seasons",
+      "title": "Star soprano Pretty Yende on opera, fashion and life's many seasons",
+      "description": "Since discovering opera music in a TV commercial at age 16, Pretty Yende says she's had a dream journey – from singing at both the coronation of King Charles III and the historic reopening of Paris's Notre-Dame Cathedral, to being named an ambassador for fashion house Dior. She's back in Paris playing Leïla in Bizet's \"The Pearl Fishers\" – a role she first sang at New York's Metropolitan Opera nearly a decade ago.",
+      "link": "https://www.france24.com/en/tv-shows/arts24/20261210-star-soprano-pretty-yende-on-opera-fashion-and-life-s-many-seasons",
+      "image": "https://s.france24.com/media/display/f69125c2-f4a2-11f1-9585-af8654021c81/w:1024/p:16x9/ARTS-2408-12-2026-14-45-ING26-CLEAN-A-frame-55862.jpeg",
+      "pubDate": "2026-12-10T15:20:28Z",
+      "pubMs": 1796916028000,
+      "sourceId": "france24",
+      "source": "France 24",
+      "region": "Europe",
+      "country": "France",
+      "languages": [
+        "English",
+        "French",
+        "Arabic",
+        "Spanish"
+      ],
+      "topics": [
+        "International",
+        "Global News"
+      ],
+      "sourceType": "international broadcaster",
+      "sourceHomepage": "https://www.france24.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "times-of-india:https://timesofindia.indiatimes.com/city/chennai/many-things-have-happened-which-should-not-have-happened-venu-srinivasan-son-reject-mediation-in-tvs-partition-dispute/articleshow/136629007.cms",
+      "title": "TVS partition dispute: Venu Srinivasan, son reject mediation",
+      "description": "Since there was no consensus for mediation among the parties, the court proceeded to hear the arguments of Lakshmi's plea seeking an interim injunction against her father and brother restraining them from creating any third-party interest or otherwise in relation to the properties in dispute.",
+      "link": "https://timesofindia.indiatimes.com/city/chennai/many-things-have-happened-which-should-not-have-happened-venu-srinivasan-son-reject-mediation-in-tvs-partition-dispute/articleshow/136629007.cms",
+      "image": "https://static.toiimg.com/photo/msid-136629047,imgsize-35064.cms",
+      "pubDate": "2026-12-10T15:18:55Z",
+      "pubMs": 1796915935000,
+      "sourceId": "times-of-india",
+      "source": "Times of India",
+      "region": "Asia",
+      "country": "India",
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "topics": [
+        "General",
+        "Politics"
+      ],
+      "sourceType": "newspaper",
+      "sourceHomepage": "https://timesofindia.indiatimes.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "times-of-india:https://timesofindia.indiatimes.com/sports/international-sports/caitlin-clarks-unexpected-team-usa-assignment-comes-to-light-as-cori-close-reveals-what-jeff-walz-told-her-before-the-final/articleshow/136628351.cms",
+      "title": "Caitlin Clark’s unexpected Team USA role revealed by Cori Close",
+      "description": "Caitlin Clark’s unexpected role in Team USA’s 2019 gold medal win has come back into focus after Cori Close shared Jeff Walz’s pre-game instructions. Clark was chosen to take free throws if the need arose, and that exact situation unfolded against Australia. Her calm response helped the Americans stay in the game and eventually win the championship.",
+      "link": "https://timesofindia.indiatimes.com/sports/international-sports/caitlin-clarks-unexpected-team-usa-assignment-comes-to-light-as-cori-close-reveals-what-jeff-walz-told-her-before-the-final/articleshow/136628351.cms",
+      "image": "https://static.toiimg.com/photo/msid-136628377,imgsize-953688.cms",
+      "pubDate": "2026-12-10T15:15:00Z",
+      "pubMs": 1796915700000,
+      "sourceId": "times-of-india",
+      "source": "Times of India",
+      "region": "Asia",
+      "country": "India",
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "topics": [
+        "General",
+        "Politics"
+      ],
+      "sourceType": "newspaper",
+      "sourceHomepage": "https://timesofindia.indiatimes.com/",
+      "verificationStatus": "discovered"
+    },
+    {
       "id": "politico-eu:https://www.politico.eu/sponsored-content/coming-soon-abbvie-old/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
       "title": "Coming soon Abbvie old",
       "description": "",
@@ -144,7 +821,7 @@
     },
     {
       "id": "global-news-ca:https://globalnews.ca/news/12187163/liberals-new-spy-strategy-melds-national-interest-with-national-security/",
-      "title": "Liberals’ new spy strategy melds national interest with national security",
+      "title": "Canada’s spies cleared to target “competitors,” not just adversaries",
       "description": "Prime Minister Mark Carney is making clear that Canada’s “competitors,” not just “adversaries,” are fair game in the spy world, as the Liberals unveil a new intelligence strategy.",
       "link": "https://globalnews.ca/news/12187163/liberals-new-spy-strategy-melds-national-interest-with-national-security/",
       "image": "https://globalnews.ca/wp-content/uploads/2026/05/CP13214033-e1777672969499.jpg?quality=65&strip=all&w=720&h=480&crop=1",
@@ -166,49 +843,27 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "the-hindu:https://www.thehindu.com/news/national/kerala/human-remains-found-at-two-locations-near-perumbavoor-police-launch-probe/article71799220.ece",
-      "title": "Human remains found at two locations near Perumbavoor; police launch probe",
-      "description": "The incident came to light on Thursday when a body part was found outside a house",
-      "link": "https://www.thehindu.com/news/national/kerala/human-remains-found-at-two-locations-near-perumbavoor-police-launch-probe/article71799220.ece",
+      "id": "aljazeera:https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high?traffic_source=rss",
+      "title": "US consumer inflation eases slightly in November, but stays stubbornly high",
+      "description": "Consumer price index report in line with expectations, comes as federal reserve defied Trump to raise interest rates.",
+      "link": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high?traffic_source=rss",
       "image": "",
-      "pubDate": "2026-12-10T15:11:38Z",
-      "pubMs": 1796915498000,
-      "sourceId": "the-hindu",
-      "source": "The Hindu",
-      "region": "Asia",
-      "country": "India",
+      "pubDate": "2026-12-10T15:12:50Z",
+      "pubMs": 1796915570000,
+      "sourceId": "aljazeera",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "country": "Qatar",
       "languages": [
-        "English"
+        "English",
+        "Arabic"
       ],
       "topics": [
-        "General",
-        "Politics"
+        "Middle East",
+        "International"
       ],
-      "sourceType": "newspaper",
-      "sourceHomepage": "https://www.thehindu.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "the-hindu:https://www.thehindu.com/news/national/telangana/telangana-eesl-mou-to-develop-solar-power-battery-energy-storage-system-bess-projects/article71799793.ece",
-      "title": "Telangana-EESL MoU to develop solar power, Battery Energy Storage System (BESS) projects",
-      "description": "",
-      "link": "https://www.thehindu.com/news/national/telangana/telangana-eesl-mou-to-develop-solar-power-battery-energy-storage-system-bess-projects/article71799793.ece",
-      "image": "",
-      "pubDate": "2026-12-10T15:11:29Z",
-      "pubMs": 1796915489000,
-      "sourceId": "the-hindu",
-      "source": "The Hindu",
-      "region": "Asia",
-      "country": "India",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "General",
-        "Politics"
-      ],
-      "sourceType": "newspaper",
-      "sourceHomepage": "https://www.thehindu.com/",
+      "sourceType": "international broadcaster",
+      "sourceHomepage": "https://www.aljazeera.com/",
       "verificationStatus": "discovered"
     },
     {
@@ -238,190 +893,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "the-hindu:https://www.thehindu.com/news/national/telangana/excise-officials-incinerate-marijuana-worth-337-crore-seized-in-46-cases-in-khammam-and-bhadradri-kothagudem-districts/article71799644.ece",
-      "title": "Excise officials incinerate marijuana worth ₹3.37 crore seized in 46 cases in Khammam and Bhadradri Kothagudem districts",
-      "description": "",
-      "link": "https://www.thehindu.com/news/national/telangana/excise-officials-incinerate-marijuana-worth-337-crore-seized-in-46-cases-in-khammam-and-bhadradri-kothagudem-districts/article71799644.ece",
-      "image": "https://th-i.thgim.com/public/news/national/telangana/9c32it/article71799643.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-10%20at%205.25.14%20PM.jpeg",
-      "pubDate": "2026-12-10T15:09:46Z",
-      "pubMs": 1796915386000,
-      "sourceId": "the-hindu",
-      "source": "The Hindu",
-      "region": "Asia",
-      "country": "India",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "General",
-        "Politics"
-      ],
-      "sourceType": "newspaper",
-      "sourceHomepage": "https://www.thehindu.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "the-hindu:https://www.thehindu.com/news/national/andhra-pradesh/safeguarding-human-rights-is-a-collective-responsibility-says-district-legal-services-authority-secretary/article71799907.ece",
-      "title": "Safeguarding human rights is a collective responsibility, says District Legal Services Authority secretary",
-      "description": "",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/safeguarding-human-rights-is-a-collective-responsibility-says-district-legal-services-authority-secretary/article71799907.ece",
-      "image": "https://th-i.thgim.com/public/incoming/7px79g/article71800344.ece/alternates/LANDSCAPE_1200/10215_10_12_2026_19_36_0_1_IMG_20261210_WA0124.JPG",
-      "pubDate": "2026-12-10T15:09:32Z",
-      "pubMs": 1796915372000,
-      "sourceId": "the-hindu",
-      "source": "The Hindu",
-      "region": "Asia",
-      "country": "India",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "General",
-        "Politics"
-      ],
-      "sourceType": "newspaper",
-      "sourceHomepage": "https://www.thehindu.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "the-hindu:https://www.thehindu.com/news/national/kerala/47911-ha-of-keralam-government-land-under-illegal-occupation-minister/article71799890.ece",
-      "title": "479.11 ha of Keralam government land under illegal occupation: Minister",
-      "description": "Government will comprehensively revise the fair value of land since it had been 16 years since the last revision",
-      "link": "https://www.thehindu.com/news/national/kerala/47911-ha-of-keralam-government-land-under-illegal-occupation-minister/article71799890.ece",
-      "image": "https://th-i.thgim.com/public/incoming/twyv8p/article71800342.ece/alternates/LANDSCAPE_1200/anil%20kumar.jpg",
-      "pubDate": "2026-12-10T15:09:26Z",
-      "pubMs": 1796915366000,
-      "sourceId": "the-hindu",
-      "source": "The Hindu",
-      "region": "Asia",
-      "country": "India",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "General",
-        "Politics"
-      ],
-      "sourceType": "newspaper",
-      "sourceHomepage": "https://www.thehindu.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "the-hindu:https://www.thehindu.com/news/national/telangana/ap-planning-one-more-illegal-project-from-nsp-with-tg-govt-connivance-ktr/article71800285.ece",
-      "title": "A.P. planning one more illegal project from NSP with TG govt. connivance: KTR",
-      "description": "BRS working president says together with Palnadu water-grid tunnel from NSP, the new LI scheme from it would leave Krishna Basin area in TG parched for ever",
-      "link": "https://www.thehindu.com/news/national/telangana/ap-planning-one-more-illegal-project-from-nsp-with-tg-govt-connivance-ktr/article71800285.ece",
-      "image": "",
-      "pubDate": "2026-12-10T15:08:29Z",
-      "pubMs": 1796915309000,
-      "sourceId": "the-hindu",
-      "source": "The Hindu",
-      "region": "Asia",
-      "country": "India",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "General",
-        "Politics"
-      ],
-      "sourceType": "newspaper",
-      "sourceHomepage": "https://www.thehindu.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "the-hindu:https://www.thehindu.com/news/national/andhra-pradesh/appsc-to-release-hall-tickets-for-assistant-professor-rgukt-lecturer-exams-on-dec-14/article71800534.ece",
-      "title": "APPSC to release hall tickets for Assistant Professor, RGUKT Lecturer exams on Dec. 14",
-      "description": "",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/appsc-to-release-hall-tickets-for-assistant-professor-rgukt-lecturer-exams-on-dec-14/article71800534.ece",
-      "image": "",
-      "pubDate": "2026-12-10T15:08:26Z",
-      "pubMs": 1796915306000,
-      "sourceId": "the-hindu",
-      "source": "The Hindu",
-      "region": "Asia",
-      "country": "India",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "General",
-        "Politics"
-      ],
-      "sourceType": "newspaper",
-      "sourceHomepage": "https://www.thehindu.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "the-hindu:https://www.thehindu.com/news/national/kerala/cm-to-present-viswas-lifetime-achievement-award-to-chettur-sankaran-nair/article71800634.ece",
-      "title": "CM to present VISWAS lifetime achievement award to Chettur Sankaran Nair",
-      "description": "The event recognises Nair’s tenure as advocate general, judge of the Kerala High Court, and former chairman of the Central Administrative Tribunal, whose landmark Ashraf v. State of Kerala ruling helped shape the State’s victim-rehabilitation scheme.",
-      "link": "https://www.thehindu.com/news/national/kerala/cm-to-present-viswas-lifetime-achievement-award-to-chettur-sankaran-nair/article71800634.ece",
-      "image": "https://th-i.thgim.com/public/news/national/kerala/s1c956/article71800659.ece/alternates/LANDSCAPE_1200/Chettur.jpeg",
-      "pubDate": "2026-12-10T15:07:42Z",
-      "pubMs": 1796915262000,
-      "sourceId": "the-hindu",
-      "source": "The Hindu",
-      "region": "Asia",
-      "country": "India",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "General",
-        "Politics"
-      ],
-      "sourceType": "newspaper",
-      "sourceHomepage": "https://www.thehindu.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "the-hindu:https://www.thehindu.com/news/national/karnataka/bengaluru-cab-driver-bludgeoned-to-death-by-four-friends-over-1000-loan-all-four-arrested/article71800537.ece",
-      "title": "Bengaluru cab driver bludgeoned to death by four friends over ₹1,000 loan; all four arrested",
-      "description": "",
-      "link": "https://www.thehindu.com/news/national/karnataka/bengaluru-cab-driver-bludgeoned-to-death-by-four-friends-over-1000-loan-all-four-arrested/article71800537.ece",
-      "image": "https://th-i.thgim.com/public/incoming/ogtnqs/article71800694.ece/alternates/LANDSCAPE_1200/iStock-1056779176.jpg",
-      "pubDate": "2026-12-10T15:07:36Z",
-      "pubMs": 1796915256000,
-      "sourceId": "the-hindu",
-      "source": "The Hindu",
-      "region": "Asia",
-      "country": "India",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "General",
-        "Politics"
-      ],
-      "sourceType": "newspaper",
-      "sourceHomepage": "https://www.thehindu.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "the-hindu:https://www.thehindu.com/news/cities/Mangalore/coastal-karnataka-mps-urge-centre-to-withdraw-duty-free-arecanut-imports-from-least-developed-countries/article71799547.ece",
-      "title": "Coastal Karnataka MPs urge Centre to withdraw duty-free arecanut imports from least developed countries",
-      "description": "They met Union ministers Amit Shah, Piyush Goyal and Shivraj Singh Chouhan in Delhi on Wednesday",
-      "link": "https://www.thehindu.com/news/cities/Mangalore/coastal-karnataka-mps-urge-centre-to-withdraw-duty-free-arecanut-imports-from-least-developed-countries/article71799547.ece",
-      "image": "https://th-i.thgim.com/public/incoming/am62ft/article71800337.ece/alternates/LANDSCAPE_1200/10505_10_12_2026_16_26_56_2_B50D01BF_5793_48F6_A638_C1E553EFEB83.JPEG",
-      "pubDate": "2026-12-10T15:06:48Z",
-      "pubMs": 1796915208000,
-      "sourceId": "the-hindu",
-      "source": "The Hindu",
-      "region": "Asia",
-      "country": "India",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "General",
-        "Politics"
-      ],
-      "sourceType": "newspaper",
-      "sourceHomepage": "https://www.thehindu.com/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "global-news-ca:https://globalnews.ca/news/12187146/canada-extends-ei-benefits-to-parents-who-adopt-have-kids-through-surrogacy/",
       "title": "Canada extends EI benefits to parents who adopt, have kids through surrogacy",
       "description": "The expansion will allow newly eligible parents under the new Employment Insurance Adoption Benefit, which takes effect on Monday, to apply for 15 additional weeks of EI benefits.",
@@ -445,233 +916,27 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "the-hindu:https://www.thehindu.com/news/cities/Coimbatore/salem-collector-mandates-gps-devices-for-mineral-transport-vehicles/article71800130.ece",
-      "title": "Salem Collector mandates GPS devices for mineral transport vehicles",
-      "description": "",
-      "link": "https://www.thehindu.com/news/cities/Coimbatore/salem-collector-mandates-gps-devices-for-mineral-transport-vehicles/article71800130.ece",
+      "id": "aljazeera:https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate?traffic_source=rss",
+      "title": "EU delays budget talks to January as Spain unable to negotiate",
+      "description": "⁠Discussions on EU long-term budget and 2027 Ukraine financing were expected at a summit planned for December 17-18.",
+      "link": "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate?traffic_source=rss",
       "image": "",
-      "pubDate": "2026-12-10T15:05:59Z",
-      "pubMs": 1796915159000,
-      "sourceId": "the-hindu",
-      "source": "The Hindu",
-      "region": "Asia",
-      "country": "India",
+      "pubDate": "2026-12-10T15:00:26Z",
+      "pubMs": 1796914826000,
+      "sourceId": "aljazeera",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "country": "Qatar",
       "languages": [
-        "English"
+        "English",
+        "Arabic"
       ],
       "topics": [
-        "General",
-        "Politics"
+        "Middle East",
+        "International"
       ],
-      "sourceType": "newspaper",
-      "sourceHomepage": "https://www.thehindu.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "the-hindu:https://www.thehindu.com/news/cities/Delhi/delhi-hc-rejects-plea-to-defer-higher-judicial-services-examination/article71800686.ece",
-      "title": "Delhi HC rejects plea to defer higher judicial services examination",
-      "description": "",
-      "link": "https://www.thehindu.com/news/cities/Delhi/delhi-hc-rejects-plea-to-defer-higher-judicial-services-examination/article71800686.ece",
-      "image": "https://th-i.thgim.com/public/incoming/l7k4u4/article71800678.ece/alternates/LANDSCAPE_1200/PTI-NEET-paper-GLNGR3CSP.3.jpg.jpg",
-      "pubDate": "2026-12-10T15:05:23Z",
-      "pubMs": 1796915123000,
-      "sourceId": "the-hindu",
-      "source": "The Hindu",
-      "region": "Asia",
-      "country": "India",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "General",
-        "Politics"
-      ],
-      "sourceType": "newspaper",
-      "sourceHomepage": "https://www.thehindu.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "the-hindu:https://www.thehindu.com/news/national/karnataka/bjp-yuva-morcha-district-president-booked-for-trespassing-into-congress-office/article71800195.ece",
-      "title": "BJP Yuva Morcha district president booked for trespassing into Congress office",
-      "description": "BJP workers allegedly defaced Congress office walls with derogatory remarks",
-      "link": "https://www.thehindu.com/news/national/karnataka/bjp-yuva-morcha-district-president-booked-for-trespassing-into-congress-office/article71800195.ece",
-      "image": "https://th-i.thgim.com/public/incoming/wclhj0/article71800677.ece/alternates/LANDSCAPE_1200/10258_10_12_2026_19_17_45_1_KLB_WRITING_ON_CONGREES_OFFICE_WALL_1.JPEG",
-      "pubDate": "2026-12-10T15:05:18Z",
-      "pubMs": 1796915118000,
-      "sourceId": "the-hindu",
-      "source": "The Hindu",
-      "region": "Asia",
-      "country": "India",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "General",
-        "Politics"
-      ],
-      "sourceType": "newspaper",
-      "sourceHomepage": "https://www.thehindu.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "the-hindu:https://www.thehindu.com/news/national/telangana/malkajgiri-police-train-750-girl-students-in-self-defence-under-dheera-initiative/article71800426.ece",
-      "title": "Malkajgiri police train 750 girl students in self-defence under DHEERA initiative",
-      "description": "",
-      "link": "https://www.thehindu.com/news/national/telangana/malkajgiri-police-train-750-girl-students-in-self-defence-under-dheera-initiative/article71800426.ece",
-      "image": "https://th-i.thgim.com/public/news/national/telangana/4n0e72/article71800415.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-10%20at%207.25.09%20PM.jpeg",
-      "pubDate": "2026-12-10T15:04:03Z",
-      "pubMs": 1796915043000,
-      "sourceId": "the-hindu",
-      "source": "The Hindu",
-      "region": "Asia",
-      "country": "India",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "General",
-        "Politics"
-      ],
-      "sourceType": "newspaper",
-      "sourceHomepage": "https://www.thehindu.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "the-hindu:https://www.thehindu.com/news/national/telangana/spotted-deer-stuck-in-nallagandla-lake-rescued-by-hydraa/article71800352.ece",
-      "title": "Spotted deer stuck in Nallagandla Lake rescued by HYDRAA",
-      "description": "",
-      "link": "https://www.thehindu.com/news/national/telangana/spotted-deer-stuck-in-nallagandla-lake-rescued-by-hydraa/article71800352.ece",
-      "image": "",
-      "pubDate": "2026-12-10T15:03:55Z",
-      "pubMs": 1796915035000,
-      "sourceId": "the-hindu",
-      "source": "The Hindu",
-      "region": "Asia",
-      "country": "India",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "General",
-        "Politics"
-      ],
-      "sourceType": "newspaper",
-      "sourceHomepage": "https://www.thehindu.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "the-hindu:https://www.thehindu.com/news/national/andhra-pradesh/sharmila-says-jagan-was-behind-inclusion-of-ysrs-name-in-cbi-charge-sheet/article71800411.ece",
-      "title": "Sharmila says Jagan was behind inclusion of YSR’s name in CBI charge sheet",
-      "description": "APCC chief says she learnt the truth during a meeting with Sonia Gandhi and Rahul Gandhi before merging her YSRTP with the Congress",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/sharmila-says-jagan-was-behind-inclusion-of-ysrs-name-in-cbi-charge-sheet/article71800411.ece",
-      "image": "https://th-i.thgim.com/public/incoming/q8i0rt/article71800663.ece/alternates/LANDSCAPE_1200/10215_10_12_2026_15_15_20_1_IMG_20261210_WA0026.JPG",
-      "pubDate": "2026-12-10T15:02:24Z",
-      "pubMs": 1796914944000,
-      "sourceId": "the-hindu",
-      "source": "The Hindu",
-      "region": "Asia",
-      "country": "India",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "General",
-        "Politics"
-      ],
-      "sourceType": "newspaper",
-      "sourceHomepage": "https://www.thehindu.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "the-hindu:https://www.thehindu.com/news/national/kerala/ksrtc-to-run-extra-buses-for-ugc-net-candidates-across-keralam/article71800060.ece",
-      "title": "KSRTC to run extra buses for UGC NET candidates across Keralam",
-      "description": "",
-      "link": "https://www.thehindu.com/news/national/kerala/ksrtc-to-run-extra-buses-for-ugc-net-candidates-across-keralam/article71800060.ece",
-      "image": "",
-      "pubDate": "2026-12-10T15:01:52Z",
-      "pubMs": 1796914912000,
-      "sourceId": "the-hindu",
-      "source": "The Hindu",
-      "region": "Asia",
-      "country": "India",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "General",
-        "Politics"
-      ],
-      "sourceType": "newspaper",
-      "sourceHomepage": "https://www.thehindu.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "the-hindu:https://www.thehindu.com/news/national/karnataka/senior-citizens-advised-to-be-cautious-before-transferring-property-to-children/article71799598.ece",
-      "title": "Senior citizens advised to be cautious before transferring property to children",
-      "description": "senior citizens should preferably retain ownership of their property during their lifetime, says district officer for the Empowerment of Differently Abled and Senior Citizens",
-      "link": "https://www.thehindu.com/news/national/karnataka/senior-citizens-advised-to-be-cautious-before-transferring-property-to-children/article71799598.ece",
-      "image": "https://th-i.thgim.com/public/incoming/ox4cfh/article71800314.ece/alternates/LANDSCAPE_1200/10258_10_12_2026_17_31_5_1_SENIOR_CITIZEN_1.JPG",
-      "pubDate": "2026-12-10T15:01:01Z",
-      "pubMs": 1796914861000,
-      "sourceId": "the-hindu",
-      "source": "The Hindu",
-      "region": "Asia",
-      "country": "India",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "General",
-        "Politics"
-      ],
-      "sourceType": "newspaper",
-      "sourceHomepage": "https://www.thehindu.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "the-hindu:https://www.thehindu.com/news/national/karnataka/railway-reservation-counter-opened-at-madikeri/article71799145.ece",
-      "title": "Railway reservation counter opened at Madikeri",
-      "description": "",
-      "link": "https://www.thehindu.com/news/national/karnataka/railway-reservation-counter-opened-at-madikeri/article71799145.ece",
-      "image": "",
-      "pubDate": "2026-12-10T15:00:56Z",
-      "pubMs": 1796914856000,
-      "sourceId": "the-hindu",
-      "source": "The Hindu",
-      "region": "Asia",
-      "country": "India",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "General",
-        "Politics"
-      ],
-      "sourceType": "newspaper",
-      "sourceHomepage": "https://www.thehindu.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "the-hindu:https://www.thehindu.com/news/cities/Hyderabad/french-syrup-maker-monin-opens-400-crore-facility-near-hyderabad/article71799674.ece",
-      "title": "French syrup maker Monin opens ₹400 crore facility near Hyderabad",
-      "description": "The 40-acre campus with around 2 lakh sq ft of built-up area is its largest globally and the first phase of facility can produce upto 16 million bottles",
-      "link": "https://www.thehindu.com/news/cities/Hyderabad/french-syrup-maker-monin-opens-400-crore-facility-near-hyderabad/article71799674.ece",
-      "image": "https://th-i.thgim.com/public/news/national/telangana/c36fwg/article71799639.ece/alternates/LANDSCAPE_1200/10.12.2026%20Monin.jpg",
-      "pubDate": "2026-12-10T15:00:29Z",
-      "pubMs": 1796914829000,
-      "sourceId": "the-hindu",
-      "source": "The Hindu",
-      "region": "Asia",
-      "country": "India",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "General",
-        "Politics"
-      ],
-      "sourceType": "newspaper",
-      "sourceHomepage": "https://www.thehindu.com/",
+      "sourceType": "international broadcaster",
+      "sourceHomepage": "https://www.aljazeera.com/",
       "verificationStatus": "discovered"
     },
     {
@@ -718,6 +983,30 @@
       ],
       "sourceType": "public media nonprofit",
       "sourceHomepage": "https://www.npr.org/sections/news/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "times-of-india:https://timesofindia.indiatimes.com/world/rest-of-world/singapores-changi-airport-data-theft-passport-information-of-1-7-million-passengers-exposed/articleshow/136627616.cms",
+      "title": "Singapore's Changi Airport data theft: Passport information of 1.7m passengers exposed",
+      "description": "",
+      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/singapores-changi-airport-data-theft-passport-information-of-1-7-million-passengers-exposed/articleshow/136627616.cms",
+      "image": "https://static.toiimg.com/photo/msid-136628343,imgsize-237082.cms",
+      "pubDate": "2026-12-10T14:57:28Z",
+      "pubMs": 1796914648000,
+      "sourceId": "times-of-india",
+      "source": "Times of India",
+      "region": "Asia",
+      "country": "India",
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "topics": [
+        "General",
+        "Politics"
+      ],
+      "sourceType": "newspaper",
+      "sourceHomepage": "https://timesofindia.indiatimes.com/",
       "verificationStatus": "discovered"
     },
     {
@@ -806,6 +1095,32 @@
       ],
       "sourceType": "research institution",
       "sourceHomepage": "https://www.pewresearch.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "france24:https://www.france24.com/en/tv-shows/perspective/20261210-perhaps-the-most-polluted-place-on-earth-greenpeace-africa-on-ghana-s-agbogbloshie",
+      "title": "'Perhaps the most polluted place on Earth': Greenpeace Africa on Ghana's Agbogbloshie",
+      "description": "Greenpeace Africa is hitting out at UK retailers for contributing to what is perhaps the most polluted place on Earth. Agbogbloshie is a part of the Ghanian capital Accra that has become a huge toxic digital dump – with its pollution levels even compared to Chernobyl. Greenpeace has found products from well-known UK brands like Tesco, Argos and George at Asda among the goods abandoned there. In Perspective, we spoke to the organisation's Africa Head of Investigations, Sam Quashie-Idun.",
+      "link": "https://www.france24.com/en/tv-shows/perspective/20261210-perhaps-the-most-polluted-place-on-earth-greenpeace-africa-on-ghana-s-agbogbloshie",
+      "image": "https://s.france24.com/media/display/cb508b22-f4a8-11f1-ae12-79671445f994/w:1024/p:16x9/capture-b94633dd.jpg",
+      "pubDate": "2026-12-10T14:50:19Z",
+      "pubMs": 1796914219000,
+      "sourceId": "france24",
+      "source": "France 24",
+      "region": "Europe",
+      "country": "France",
+      "languages": [
+        "English",
+        "French",
+        "Arabic",
+        "Spanish"
+      ],
+      "topics": [
+        "International",
+        "Global News"
+      ],
+      "sourceType": "international broadcaster",
+      "sourceHomepage": "https://www.france24.com/",
       "verificationStatus": "discovered"
     },
     {
@@ -1208,30 +1523,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "times-of-india:https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/aspiring-actress-anjali-vermas-police-custody-extended-till-december-14-in-illegal-arms-case-mumbai-crime-branch-probes-pakistani-number-found-on-her-phone/articleshow/136626861.cms",
-      "title": "Aspiring actress Anjali Verma's custody extended till Dec 14 in illegal arms case",
-      "description": "On December 5, the Mumbai Crime Branch arrested actress Anjali Verma over her suspected involvement in an illegal arms trafficking case. Authorities seized various firearms and cartridges during her arrest, having received a tip about her intent to distribute these weapons in Sewri. The investigation has unveiled foreign contacts, including a Pakistani number, prompting further inquiries into the origin of the weapons and possible accomplices involved.",
-      "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/aspiring-actress-anjali-vermas-police-custody-extended-till-december-14-in-illegal-arms-case-mumbai-crime-branch-probes-pakistani-number-found-on-her-phone/articleshow/136626861.cms",
-      "image": "https://static.toiimg.com/photo/msid-136627051,imgsize-419099.cms",
-      "pubDate": "2026-12-10T14:16:53Z",
-      "pubMs": 1796912213000,
-      "sourceId": "times-of-india",
-      "source": "Times of India",
-      "region": "Asia",
-      "country": "India",
-      "languages": [
-        "English",
-        "Hindi"
-      ],
-      "topics": [
-        "General",
-        "Politics"
-      ],
-      "sourceType": "newspaper",
-      "sourceHomepage": "https://timesofindia.indiatimes.com/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "times-of-india:https://timesofindia.indiatimes.com/world/us/hillary-clinton-takes-dig-at-trumps-deportation-record-says-clinton-obama-did-more/articleshow/136626976.cms",
       "title": "Hillary Clinton takes dig at Trump’s deportation record, says Clinton & Obama did more",
       "description": "",
@@ -1452,7 +1743,7 @@
     {
       "id": "aljazeera:https://www.aljazeera.com/news/liveblog/2026/12/10/lebanon-protests-live-hezbollah-supporters-take-to-the-streets-of-beirut?traffic_source=rss",
       "title": "Lebanon protests live: Hezbollah supporters take to the streets of Beirut",
-      "description": "Hezbollah supporters take to streets of capital in what they labelled an 'existential' fight against the government.",
+      "description": "Hezbollah supporters demonstrate in capital in what they have labelled an 'existential' fight against authorities.",
       "link": "https://www.aljazeera.com/news/liveblog/2026/12/10/lebanon-protests-live-hezbollah-supporters-take-to-the-streets-of-beirut?traffic_source=rss",
       "image": "",
       "pubDate": "2026-12-10T14:04:49Z",
@@ -1613,6 +1904,32 @@
       "verificationStatus": "discovered"
     },
     {
+      "id": "france24:https://www.france24.com/en/tv-shows/focus/20261210-as-sexual-tourism-grows-japanese-lawmakers-seek-to-change-prostitution-law",
+      "title": "As sexual tourism grows, Japanese lawmakers seek to change prostitution law",
+      "description": "Prostitution is officially illegal in Japan, but its commercial sex industry is flourishing due to a tourism boom since the end of the Covid pandemic. Many establishments, usually staffed by Japanese women, get around the law by offering services that do not include intercourse. Japan is now seen as a destination for sex tourism, but some lawmakers are trying to change the law. FRANCE 24's Alexis Bregere, Melodie Sforza, Ayana Nishikawa, Aruna Popuri and Justin McCurry report from Tokyo.",
+      "link": "https://www.france24.com/en/tv-shows/focus/20261210-as-sexual-tourism-grows-japanese-lawmakers-seek-to-change-prostitution-law",
+      "image": "https://s.france24.com/media/display/8c7877e0-f3e8-11f1-93f9-79671445f994/w:1024/p:16x9/EN-NW-PKG-F24-FOCUS-JAPAN-SEX-TOURISM-NO-MIX-Video-Mixdown-2-FF.jpg",
+      "pubDate": "2026-12-10T13:59:56Z",
+      "pubMs": 1796911196000,
+      "sourceId": "france24",
+      "source": "France 24",
+      "region": "Europe",
+      "country": "France",
+      "languages": [
+        "English",
+        "French",
+        "Arabic",
+        "Spanish"
+      ],
+      "topics": [
+        "International",
+        "Global News"
+      ],
+      "sourceType": "international broadcaster",
+      "sourceHomepage": "https://www.france24.com/",
+      "verificationStatus": "discovered"
+    },
+    {
       "id": "fmt:https://www.freemalaysiatoday.com/category/nation/2026/12/10/perlis-to-welcome-its-first-form-6-college-soon",
       "title": "Perlis to welcome its first Form 6 college soon",
       "description": "Prime Minister Anwar Ibrahim says the college will be set up within the grounds of SMK Syed Sirajuddin, in Jejawi, Arau.",
@@ -1636,6 +1953,32 @@
       "verificationStatus": "discovered"
     },
     {
+      "id": "france24:https://www.france24.com/en/europe/20261210-spanish-police-suspect-morocco-government-role-in-ceuta-border-surge",
+      "title": "Spanish police suspect Morocco government role in Ceuta border surge",
+      "description": "Spain's national police force on Thursday said it suspected Moroccan authorities of fomenting and exploiting Ceuta's ongoing migrant crisis. On July 30-31, tens of thousands of migrants rushed to the small, autonomous Spanish city located on the North African coast from Morocco, which claims sovereignty over the territory.",
+      "link": "https://www.france24.com/en/europe/20261210-spanish-police-suspect-morocco-government-role-in-ceuta-border-surge",
+      "image": "https://s.france24.com/media/display/0cf6d932-a517-11f1-b815-005056bfb2b6/w:1024/p:16x9/AP26233420530465.jpg",
+      "pubDate": "2026-12-10T13:52:17Z",
+      "pubMs": 1796910737000,
+      "sourceId": "france24",
+      "source": "France 24",
+      "region": "Europe",
+      "country": "France",
+      "languages": [
+        "English",
+        "French",
+        "Arabic",
+        "Spanish"
+      ],
+      "topics": [
+        "International",
+        "Global News"
+      ],
+      "sourceType": "international broadcaster",
+      "sourceHomepage": "https://www.france24.com/",
+      "verificationStatus": "discovered"
+    },
+    {
       "id": "times-of-india:https://timesofindia.indiatimes.com/sports/badminton/after-upsetting-world-no-1-vitidsarn-lakshya-sen-stuns-world-no-3-antonsen-to-storm-into-bwf-world-tour-finals-semis/articleshow/136626120.cms",
       "title": "After world No. 1, Lakshya Sen stuns No. 3 Antonsen to storm into BWF Finals semis",
       "description": "Lakshya Sen achieved a significant win against world No. 3 Anders Antonsen at the BWF World Tour Finals. After losing the first game, he rallied to win the next two games, securing his semifinal spot. This victory follows his earlier win against world No. 1 Kunlavut Vitidsarn, showing his competitive edge. PV Sindhu, however, was eliminated from semifinal contention after losing to Akane Yamaguchi.",
@@ -1643,30 +1986,6 @@
       "image": "https://static.toiimg.com/photo/msid-136626344,imgsize-318497.cms",
       "pubDate": "2026-12-10T13:49:12Z",
       "pubMs": 1796910552000,
-      "sourceId": "times-of-india",
-      "source": "Times of India",
-      "region": "Asia",
-      "country": "India",
-      "languages": [
-        "English",
-        "Hindi"
-      ],
-      "topics": [
-        "General",
-        "Politics"
-      ],
-      "sourceType": "newspaper",
-      "sourceHomepage": "https://timesofindia.indiatimes.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "times-of-india:https://timesofindia.indiatimes.com/india/new-doors-have-opened-for-congress-in-maharashtra-bihar-rahul-gandhi-at-cwc-meet-amid-delimitation-row/articleshow/136626142.cms",
-      "title": "‘New doors have opened for Congress in Maharashtra, Bihar’: Rahul Gandhi at CWC",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/india/new-doors-have-opened-for-congress-in-maharashtra-bihar-rahul-gandhi-at-cwc-meet-amid-delimitation-row/articleshow/136626142.cms",
-      "image": "https://static.toiimg.com/photo/msid-136626220,imgsize-80304.cms",
-      "pubDate": "2026-12-10T13:48:00Z",
-      "pubMs": 1796910480000,
       "sourceId": "times-of-india",
       "source": "Times of India",
       "region": "Asia",
@@ -1728,6 +2047,29 @@
       ],
       "sourceType": "digital newsroom",
       "sourceHomepage": "https://www.freemalaysiatoday.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc:https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+      "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+      "description": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d746/live/8a5fd0d0-f48c-11f1-95e4-7551c3b45a6e.jpg",
+      "pubDate": "2026-12-10T13:44:50Z",
+      "pubMs": 1796910290000,
+      "sourceId": "bbc",
+      "source": "BBC News",
+      "region": "Europe",
+      "country": "United Kingdom",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "General",
+        "International"
+      ],
+      "sourceType": "public broadcaster",
+      "sourceHomepage": "https://www.bbc.com/news",
       "verificationStatus": "discovered"
     },
     {
@@ -1803,10 +2145,10 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "dw:https://www.dw.com/en/guggenheim-abu-dhabi-opens-its-doors/a-80178826?maca=en-rss-en-all-1573-rdf",
-      "title": "Guggenheim Abu Dhabi opens its doors",
+      "id": "dw:https://www.dw.com/en/guggenheim-abu-dhabi-set-to-open-after-two-decades-in-the-making/a-80178826?maca=en-rss-en-all-1573-rdf",
+      "title": "Guggenheim Abu Dhabi set to open after two decades in the making",
       "description": "Announced 20 years ago, the long-delayed museum designed by Frank Gehry finally opens. It is part of the Emirates' push to change its conservative image.",
-      "link": "https://www.dw.com/en/guggenheim-abu-dhabi-opens-its-doors/a-80178826?maca=en-rss-en-all-1573-rdf",
+      "link": "https://www.dw.com/en/guggenheim-abu-dhabi-set-to-open-after-two-decades-in-the-making/a-80178826?maca=en-rss-en-all-1573-rdf",
       "image": "",
       "pubDate": "2026-12-10T13:41:00Z",
       "pubMs": 1796910060000,
@@ -1900,6 +2242,32 @@
       "verificationStatus": "discovered"
     },
     {
+      "id": "france24:https://www.france24.com/en/middle-east/20261210-israel-who-s-who-in-gadi-eisenkot-s-proposed-government",
+      "title": "Israel: Who's who in Gadi Eisenkot's proposed government",
+      "description": "Gadi Eisenkot is expected to narrowly win a Knesset confidence vote on Thursday that would end Benjamin Netanyahu's time in office and install a fragile minority government. From hawkish defence pick Avigdor Lieberman to left-winger Yair Golan, here are the key figures set to take charge.",
+      "link": "https://www.france24.com/en/middle-east/20261210-israel-who-s-who-in-gadi-eisenkot-s-proposed-government",
+      "image": "https://s.france24.com/media/display/85a0c3ae-f475-11f1-8a5a-79671445f994/w:1024/p:16x9/AP26336494786112.jpg",
+      "pubDate": "2026-12-10T13:30:43Z",
+      "pubMs": 1796909443000,
+      "sourceId": "france24",
+      "source": "France 24",
+      "region": "Europe",
+      "country": "France",
+      "languages": [
+        "English",
+        "French",
+        "Arabic",
+        "Spanish"
+      ],
+      "topics": [
+        "International",
+        "Global News"
+      ],
+      "sourceType": "international broadcaster",
+      "sourceHomepage": "https://www.france24.com/",
+      "verificationStatus": "discovered"
+    },
+    {
       "id": "fmt:https://www.freemalaysiatoday.com/category/nation/2026/12/10/court-rejects-bid-to-quash-drink-driving-charge-over-delayed-blood-test",
       "title": "Court rejects bid to quash drink-driving charge over delayed blood test",
       "description": "Judicial Commissioner Avinder Singh Gill says prosecution must be given the opportunity to produce expert evidence on the accused’s blood alcohol level.",
@@ -1944,6 +2312,162 @@
       ],
       "sourceType": "newspaper",
       "sourceHomepage": "https://timesofindia.indiatimes.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "france24:https://www.france24.com/en/video/20261210-un-security-council-steps-up-search-for-guterres-s-successor",
+      "title": "UN Security Council steps up search for Guterres's successor",
+      "description": "The UN Security Council is holding another informal vote in its search for the next secretary-general, with Emirati candidate Lana Nusseibeh gaining ground on Costa Rica's Rebeca Grynspan in the latest poll. But Britain's opposition to Nusseibeh, amid concerns over the UAE's role in the war in Sudan, could complicate the race. The Security Council is under pressure to agree on a successor to António Guterres, whose second term ends on December 31.",
+      "link": "https://www.france24.com/en/video/20261210-un-security-council-steps-up-search-for-guterres-s-successor",
+      "image": "https://s.france24.com/media/display/4a7f80c2-f492-11f1-a17d-79671445f994/w:1024/p:16x9/EN-20261210-102354-102554-CS.jpg",
+      "pubDate": "2026-12-10T13:27:02Z",
+      "pubMs": 1796909222000,
+      "sourceId": "france24",
+      "source": "France 24",
+      "region": "Europe",
+      "country": "France",
+      "languages": [
+        "English",
+        "French",
+        "Arabic",
+        "Spanish"
+      ],
+      "topics": [
+        "International",
+        "Global News"
+      ],
+      "sourceType": "international broadcaster",
+      "sourceHomepage": "https://www.france24.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "france24:https://www.france24.com/en/video/20261210-france-s-ginette-kolinka-among-last-auschwitz-survivors-dies-at-101",
+      "title": "France's Ginette Kolinka, among last Auschwitz survivors, dies at 101",
+      "description": "French Holocaust survivor Ginette Kolinka, one of the last survivors of the Auschwitz-Birkenau death camp, has died at the age of 101, President Emmanuel Macron announced, hailing her as \"the conscience of a century\". She tirelessly shared her experiences in schools and on television programmes. Several books were written about her life, while a graphic novel, \"Adieu Birkenau\" (\"Farewell Birkenau\"), was published in 2023.",
+      "link": "https://www.france24.com/en/video/20261210-france-s-ginette-kolinka-among-last-auschwitz-survivors-dies-at-101",
+      "image": "https://s.france24.com/media/display/f76989be-f49b-11f1-875e-f11af202405b/w:1024/p:16x9/EN-20261210-121218-121423-CS.jpg",
+      "pubDate": "2026-12-10T13:25:51Z",
+      "pubMs": 1796909151000,
+      "sourceId": "france24",
+      "source": "France 24",
+      "region": "Europe",
+      "country": "France",
+      "languages": [
+        "English",
+        "French",
+        "Arabic",
+        "Spanish"
+      ],
+      "topics": [
+        "International",
+        "Global News"
+      ],
+      "sourceType": "international broadcaster",
+      "sourceHomepage": "https://www.france24.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "france24:https://www.france24.com/en/tv-shows/france-in-focus/20261210-french-restaurants-why-are-they-closing",
+      "title": "French restaurants: Why are they closing?",
+      "description": "Gastronomy is one of the jewels of the French economy, but the sector is facing tough times. Some 25 restaurants are closing every day, according to the sector’s main trade organisation, the UMIH (Union of Hospitality Trades and Industries). Restaurant owners have faced a succession of crises – from Covid-19, to social unrest, to soaring energy and food prices. France in Focus's reporters met with some of these restaurant owners to understand why so many are choosing to throw in the towel.",
+      "link": "https://www.france24.com/en/tv-shows/france-in-focus/20261210-french-restaurants-why-are-they-closing",
+      "image": "https://s.france24.com/media/display/110e83b0-f3b6-11f1-98dd-7347ce762d59/w:1024/p:16x9/image-cusinier-flopp%C3%A9%C3%A9.png",
+      "pubDate": "2026-12-10T13:24:49Z",
+      "pubMs": 1796909089000,
+      "sourceId": "france24",
+      "source": "France 24",
+      "region": "Europe",
+      "country": "France",
+      "languages": [
+        "English",
+        "French",
+        "Arabic",
+        "Spanish"
+      ],
+      "topics": [
+        "International",
+        "Global News"
+      ],
+      "sourceType": "international broadcaster",
+      "sourceHomepage": "https://www.france24.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "france24:https://www.france24.com/en/video/20261210-diverse-faces-from-left-to-right-in-eisenkot-coalition-government",
+      "title": "Diverse faces from left to right in Eisenkot coalition government",
+      "description": "Gadi Eisenkot is expected to take over Thursday as prime minister of Israel's 38th government, leading a diverse left-to-right coalition united in a desire to oust veteran leader Benjamin Netanyahu. He has already named his cabinet. Here are the key figures.",
+      "link": "https://www.france24.com/en/video/20261210-diverse-faces-from-left-to-right-in-eisenkot-coalition-government",
+      "image": "https://s.france24.com/media/display/be4af7dc-f499-11f1-b04a-f11af202405b/w:1024/p:16x9/EN-20261210-120202-120347-CS.jpg",
+      "pubDate": "2026-12-10T13:22:01Z",
+      "pubMs": 1796908921000,
+      "sourceId": "france24",
+      "source": "France 24",
+      "region": "Europe",
+      "country": "France",
+      "languages": [
+        "English",
+        "French",
+        "Arabic",
+        "Spanish"
+      ],
+      "topics": [
+        "International",
+        "Global News"
+      ],
+      "sourceType": "international broadcaster",
+      "sourceHomepage": "https://www.france24.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "france24:https://www.france24.com/en/video/20261210-eisenkot-on-course-to-become-israel-pm-ousting-netanyahu",
+      "title": "Eisenkot on course to become Israel PM, ousting Netanyahu",
+      "description": "Former army chief Gadi Eisenkot was on course Thursday to become Israel's prime minister, ending the long tenure of Benjamin Netanyahu who has sharply divided both the country and the world. The Israeli parliament was scheduled to convene Thursday evening to approve a government put forward by Eisenkot, who has enough votes to win barring last-minute defections and has already named a cabinet. FRANCE 24's Noga Tarnopolsky reports from Jerusalem.",
+      "link": "https://www.france24.com/en/video/20261210-eisenkot-on-course-to-become-israel-pm-ousting-netanyahu",
+      "image": "https://s.france24.com/media/display/4ba4614e-f49b-11f1-afb8-efe0e62d6892/w:1024/p:16x9/EN-20261210-120348-120744-CS.jpg",
+      "pubDate": "2026-12-10T13:20:35Z",
+      "pubMs": 1796908835000,
+      "sourceId": "france24",
+      "source": "France 24",
+      "region": "Europe",
+      "country": "France",
+      "languages": [
+        "English",
+        "French",
+        "Arabic",
+        "Spanish"
+      ],
+      "topics": [
+        "International",
+        "Global News"
+      ],
+      "sourceType": "international broadcaster",
+      "sourceHomepage": "https://www.france24.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "france24:https://www.france24.com/en/video/20261210-us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing",
+      "title": "US lawmakers to grill Nvidia CEO in classified intelligence briefing",
+      "description": "Nvidia CEO Jensen Huang will face another grilling from lawmakers on Thursday, this time in a classified setting, deepening scrutiny of his affair with a Chinese businesswoman whose former firm is being investigated for smuggling Nvidia chips to China. Jensen Huang has been at the center of a scandal engulfing the chipmaker, following ​revelations he had an ‌affair with Alice Huang, an executive at Megaspeed who is alleged to have ties to Chinese intelligence by some ⁠US officials.",
+      "link": "https://www.france24.com/en/video/20261210-us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing",
+      "image": "https://s.france24.com/media/display/89670c2a-f49b-11f1-8bc9-79671445f994/w:1024/p:16x9/EN-20261210-120917-121117-CS.jpg",
+      "pubDate": "2026-12-10T13:19:08Z",
+      "pubMs": 1796908748000,
+      "sourceId": "france24",
+      "source": "France 24",
+      "region": "Europe",
+      "country": "France",
+      "languages": [
+        "English",
+        "French",
+        "Arabic",
+        "Spanish"
+      ],
+      "topics": [
+        "International",
+        "Global News"
+      ],
+      "sourceType": "international broadcaster",
+      "sourceHomepage": "https://www.france24.com/",
       "verificationStatus": "discovered"
     },
     {
@@ -2253,6 +2777,32 @@
       "verificationStatus": "discovered"
     },
     {
+      "id": "france24:https://www.france24.com/en/video/20261210-israel-netanyahu-calls-on-supporters-to-fight-as-potential-ouster-nears",
+      "title": "Israel: Netanyahu calls on supporters to ‘fight’ as potential ouster nears",
+      "description": "They could be his final hours as prime minister of Israel, but Benjamin Netanyahu has signalled that he will not go down without a fight. On Wednesday, he called on his supporters to rally outside the Knesset and delivered a video message via a large screen, declaring “we are only just beginning this struggle\". The Knesset is set to hold a confidence vote Thursday on a new coalition government led by Gadi Eisenkot, which if approved would spell the end of Netanyahu’s premiership.",
+      "link": "https://www.france24.com/en/video/20261210-israel-netanyahu-calls-on-supporters-to-fight-as-potential-ouster-nears",
+      "image": "https://s.france24.com/media/display/fb50a7f0-f497-11f1-8043-af8654021c81/w:1024/p:16x9/Netanyahu-thumbnail.jpg",
+      "pubDate": "2026-12-10T12:54:27Z",
+      "pubMs": 1796907267000,
+      "sourceId": "france24",
+      "source": "France 24",
+      "region": "Europe",
+      "country": "France",
+      "languages": [
+        "English",
+        "French",
+        "Arabic",
+        "Spanish"
+      ],
+      "topics": [
+        "International",
+        "Global News"
+      ],
+      "sourceType": "international broadcaster",
+      "sourceHomepage": "https://www.france24.com/",
+      "verificationStatus": "discovered"
+    },
+    {
       "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
       "title": "Astronomers discover the first known “disappearing planet”",
       "description": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surprising clues about how giant planets form and migrate.",
@@ -2368,29 +2918,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "global-news-ca:https://globalnews.ca/news/12187028/canada-autonomy-strategy-carney/",
-      "title": "Carney to announce new plan to strengthen Canada’s independence",
-      "description": "The announcement follows the national security strategy, which stressed the need to manage shocks to the economy while encouraging growth and innovation.",
-      "link": "https://globalnews.ca/news/12187028/canada-autonomy-strategy-carney/",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/78ddae6c888be0084f64e1356545db319f772937d61665f563f439659012f487.jpg?quality=65&strip=all&w=720&h=480&crop=1",
-      "pubDate": "2026-12-10T12:42:39Z",
-      "pubMs": 1796906559000,
-      "sourceId": "global-news-ca",
-      "source": "Global News",
-      "region": "North America",
-      "country": "Canada",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "General",
-        "Canada"
-      ],
-      "sourceType": "commercial broadcaster",
-      "sourceHomepage": "https://globalnews.ca/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "politico-eu:https://www.politico.eu/article/antonio-costa-pushes-eu-budget-summit-back-to-2027-due-to-spanish-election/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
       "title": "EU budget summit postponed",
       "description": "The talks, scheduled for Dec. 17, will now take place in the new year.",
@@ -2457,30 +2984,6 @@
       ],
       "sourceType": "digital newsroom",
       "sourceHomepage": "https://www.freemalaysiatoday.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "times-of-india:https://timesofindia.indiatimes.com/city/lucknow/up-man-kills-younger-brothers-wife-over-alleged-eight-year-affair-dies-by-suicide/articleshow/136622539.cms",
-      "title": "Eight-year affair ends in double death: UP man kills sister-in-law, dies by suicide",
-      "description": "In Hardoi, a man allegedly killed his younger brother's wife before committing suicide in a nearby orchard. The bodies were discovered approximately 200 meters apart by a villager conducting agricultural work. Preliminary investigations suggest an alleged eight-year affair between the man and the woman, which caused family tensions. The victim's son mentioned that frequent arguments occurred over the previous days.",
-      "link": "https://timesofindia.indiatimes.com/city/lucknow/up-man-kills-younger-brothers-wife-over-alleged-eight-year-affair-dies-by-suicide/articleshow/136622539.cms",
-      "image": "https://static.toiimg.com/photo/msid-136624006,imgsize-193506.cms",
-      "pubDate": "2026-12-10T12:32:28Z",
-      "pubMs": 1796905948000,
-      "sourceId": "times-of-india",
-      "source": "Times of India",
-      "region": "Asia",
-      "country": "India",
-      "languages": [
-        "English",
-        "Hindi"
-      ],
-      "topics": [
-        "General",
-        "Politics"
-      ],
-      "sourceType": "newspaper",
-      "sourceHomepage": "https://timesofindia.indiatimes.com/",
       "verificationStatus": "discovered"
     },
     {
@@ -2675,6 +3178,58 @@
       "verificationStatus": "discovered"
     },
     {
+      "id": "france24:https://www.france24.com/en/video/20261210-ukraine-weighs-putin-s-year-end-remarks-as-war-enters-another-winter",
+      "title": "Ukraine weighs Putin's year-end remarks as war enters another winter",
+      "description": "Russian President Vladimir Putin struck a defiant tone at his annual end-of-year news conference on Thursday, refusing to say when the war in Ukraine might end and issuing fresh warnings to Kyiv and its Western allies. But how are Putin's remarks being received in Ukraine? With Moscow doubling down on its military rhetoric and the war entering another winter, FRANCE 24's Gulliver Cragg reports from Kyiv on how this speech is being perceived on the ground.",
+      "link": "https://www.france24.com/en/video/20261210-ukraine-weighs-putin-s-year-end-remarks-as-war-enters-another-winter",
+      "image": "https://s.france24.com/media/display/ca5e3c26-f487-11f1-9f49-79671445f994/w:1024/p:16x9/EN-20261210-100216-100653-CS.jpg",
+      "pubDate": "2026-12-10T12:18:12Z",
+      "pubMs": 1796905092000,
+      "sourceId": "france24",
+      "source": "France 24",
+      "region": "Europe",
+      "country": "France",
+      "languages": [
+        "English",
+        "French",
+        "Arabic",
+        "Spanish"
+      ],
+      "topics": [
+        "International",
+        "Global News"
+      ],
+      "sourceType": "international broadcaster",
+      "sourceHomepage": "https://www.france24.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "france24:https://www.france24.com/en/video/20261210-israeli-parliament-set-to-vote-on-eisenkot-coalition-government",
+      "title": "Israeli parliament set to vote on Eisenkot coalition government",
+      "description": "Israel's parliament will vote Thursday evening on whether to approve a coalition government proposed by opposition leader Gadi Eisenkot. If approved, the new government would unseat Israel's longest-serving prime minister, Benjamin Netanyahu. Eisenkot, a former military chief, has formed a coalition with factions from across the political spectrum. FRANCE 24's International Affairs Editor Kethevane Gorjestani tells us more.",
+      "link": "https://www.france24.com/en/video/20261210-israeli-parliament-set-to-vote-on-eisenkot-coalition-government",
+      "image": "https://s.france24.com/media/display/73a6cd96-f48a-11f1-afdf-79671445f994/w:1024/p:16x9/EN-20261210-100734-101406-CS.jpg",
+      "pubDate": "2026-12-10T12:16:12Z",
+      "pubMs": 1796904972000,
+      "sourceId": "france24",
+      "source": "France 24",
+      "region": "Europe",
+      "country": "France",
+      "languages": [
+        "English",
+        "French",
+        "Arabic",
+        "Spanish"
+      ],
+      "topics": [
+        "International",
+        "Global News"
+      ],
+      "sourceType": "international broadcaster",
+      "sourceHomepage": "https://www.france24.com/",
+      "verificationStatus": "discovered"
+    },
+    {
       "id": "fmt:https://www.freemalaysiatoday.com/category/highlight/2026/12/10/singapore-s-changi-airport-investigates-breach-of-1-7-million-passengers-data",
       "title": "Singapore’s Changi Airport investigates breach of 1.7 million passengers’ data",
       "description": "The breach, detected on Dec 6, involved unauthorised access to a cloud-based computing environment hosting support systems.",
@@ -2720,6 +3275,32 @@
       "verificationStatus": "discovered"
     },
     {
+      "id": "france24:https://www.france24.com/en/video/20261210-us-house-passes-short-term-government-funding-bill-to-avoid-looming-shutdown",
+      "title": "US House passes short-term government funding bill to avoid looming shutdown",
+      "description": "The House passed legislation Wednesday to continue funding the vast majority of the federal government into March, a first step toward taking a potential shutdown off the table as lawmakers work to wrap up their legislative business for the year. The House and Senate had charted different paths in efforts to pass a spending bill before the midnight Friday deadline, but Senate Democrats blocked a Republican attempt to pass a more robust package that included several other legislative priorities.",
+      "link": "https://www.france24.com/en/video/20261210-us-house-passes-short-term-government-funding-bill-to-avoid-looming-shutdown",
+      "image": "https://s.france24.com/media/display/232d3764-f48b-11f1-8fd1-efe0e62d6892/w:1024/p:16x9/EN-20261210-101446-101639-CS.jpg",
+      "pubDate": "2026-12-10T12:14:04Z",
+      "pubMs": 1796904844000,
+      "sourceId": "france24",
+      "source": "France 24",
+      "region": "Europe",
+      "country": "France",
+      "languages": [
+        "English",
+        "French",
+        "Arabic",
+        "Spanish"
+      ],
+      "topics": [
+        "International",
+        "Global News"
+      ],
+      "sourceType": "international broadcaster",
+      "sourceHomepage": "https://www.france24.com/",
+      "verificationStatus": "discovered"
+    },
+    {
       "id": "bbc:https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
       "title": "Nigeria demands justice after citizen is shot dead by South African police",
       "description": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa",
@@ -2740,6 +3321,58 @@
       ],
       "sourceType": "public broadcaster",
       "sourceHomepage": "https://www.bbc.com/news",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "france24:https://www.france24.com/en/video/20261210-french-parties-to-discuss-change-to-presidential-election-dates",
+      "title": "French parties to discuss change to presidential election dates",
+      "description": "French President Emmanuel Macron on Wednesday ordered talks on a possible change to the dates of next year's presidential election, after the initial choice of a second round on May 2 – a day after the May 1 labour holiday – sparked unease on the right. Macron asked interior minister Laurent Nunez to conduct talks with candidates \"to unlock a consensus on the date\", government spokesman Mathieu Lefèvre said after a cabinet meeting.",
+      "link": "https://www.france24.com/en/video/20261210-french-parties-to-discuss-change-to-presidential-election-dates",
+      "image": "https://s.france24.com/media/display/f06a7f8e-f490-11f1-82af-79671445f994/w:1024/p:16x9/EN-20261210-101914-102054-CS.jpg",
+      "pubDate": "2026-12-10T12:12:31Z",
+      "pubMs": 1796904751000,
+      "sourceId": "france24",
+      "source": "France 24",
+      "region": "Europe",
+      "country": "France",
+      "languages": [
+        "English",
+        "French",
+        "Arabic",
+        "Spanish"
+      ],
+      "topics": [
+        "International",
+        "Global News"
+      ],
+      "sourceType": "international broadcaster",
+      "sourceHomepage": "https://www.france24.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "france24:https://www.france24.com/en/tv-shows/t%C3%AAte-%C3%A0-t%C3%AAte/20261210-washington-sending-wrong-message-over-iraq-centralisation-iraqi-kurdistan-president-says",
+      "title": "Washington sending 'wrong message' over Iraq centralisation, Iraqi Kurdistan president says",
+      "description": "In an interview with FRANCE 24, Nechirvan Barzani, the president of Iraq's autonomous Kurdistan region, said Washington was sending \"a wrong message\" by leaving it to Iraq to decide his region's status. Amid a crisis with Baghdad, he argued that the constitution \"has not been fully implemented\" and that no current \"threat\" justifies sending troops to Kurdish borders.",
+      "link": "https://www.france24.com/en/tv-shows/t%C3%AAte-%C3%A0-t%C3%AAte/20261210-washington-sending-wrong-message-over-iraq-centralisation-iraqi-kurdistan-president-says",
+      "image": "https://s.france24.com/media/display/ac446408-f31b-11f1-b5f7-bb901a9e300d/w:1024/p:16x9/BARZANI-FULL-AUDIO.jpg",
+      "pubDate": "2026-12-10T12:12:11Z",
+      "pubMs": 1796904731000,
+      "sourceId": "france24",
+      "source": "France 24",
+      "region": "Europe",
+      "country": "France",
+      "languages": [
+        "English",
+        "French",
+        "Arabic",
+        "Spanish"
+      ],
+      "topics": [
+        "International",
+        "Global News"
+      ],
+      "sourceType": "international broadcaster",
+      "sourceHomepage": "https://www.france24.com/",
       "verificationStatus": "discovered"
     },
     {
@@ -2766,6 +3399,32 @@
       "verificationStatus": "discovered"
     },
     {
+      "id": "france24:https://www.france24.com/en/video/20261210-ai-fuels-sharp-rise-in-child-sexual-abuse-material-report-warns",
+      "title": "AI fuels sharp rise in child sexual abuse material, report warns",
+      "description": "Artificial intelligence is making it easier than ever to produce child sexual abuse material, with the scale and sophistication of AI-generated content growing faster than experts had anticipated. A new report by the Internet Watch Foundation reveals that 3,443 AI-generated videos were identified in 2025, up from just 13 the previous year – an increase of more than 26,000 percent.",
+      "link": "https://www.france24.com/en/video/20261210-ai-fuels-sharp-rise-in-child-sexual-abuse-material-report-warns",
+      "image": "https://s.france24.com/media/display/e6d56e2e-f491-11f1-8587-79671445f994/w:1024/p:16x9/EN-20261210-102128-102321-CS.jpg",
+      "pubDate": "2026-12-10T12:10:43Z",
+      "pubMs": 1796904643000,
+      "sourceId": "france24",
+      "source": "France 24",
+      "region": "Europe",
+      "country": "France",
+      "languages": [
+        "English",
+        "French",
+        "Arabic",
+        "Spanish"
+      ],
+      "topics": [
+        "International",
+        "Global News"
+      ],
+      "sourceType": "international broadcaster",
+      "sourceHomepage": "https://www.france24.com/",
+      "verificationStatus": "discovered"
+    },
+    {
       "id": "bbc-science:https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
       "title": "Second terminal to reopen at Holyhead Port in the new year",
       "description": "The UK's second largest port has faced disruption for more than two years, partly due to weather damage.",
@@ -2788,51 +3447,29 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "aljazeera:https://www.aljazeera.com/news/2026/12/10/netanyahu-out-eisenkot-in-what-changes-for-iran?traffic_source=rss",
-      "title": "Netanyahu out, Eisenkot in: What changes for Iran?",
-      "description": "Tehran will watch closely to see if Israel's threshold for war changes, but it will not expect a strategic shift.",
-      "link": "https://www.aljazeera.com/news/2026/12/10/netanyahu-out-eisenkot-in-what-changes-for-iran?traffic_source=rss",
-      "image": "",
-      "pubDate": "2026-12-10T12:05:35Z",
-      "pubMs": 1796904335000,
-      "sourceId": "aljazeera",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "country": "Qatar",
+      "id": "france24:https://www.france24.com/en/video/20261210-china-alarm-at-report-cia-sharing-ai-intel-with-us-firms",
+      "title": "China alarm at report CIA sharing AI intel with US firms",
+      "description": "Beijing expressed \"serious concern\" Wednesday after a media report said that the CIA was sharing intelligence and analysis with leading US AI firms to help them keep ahead of Chinese rivals.The Washington Post report, citing one current and two former US officials, comes as China and the United States vie for dominance in artificial intelligence technology.",
+      "link": "https://www.france24.com/en/video/20261210-china-alarm-at-report-cia-sharing-ai-intel-with-us-firms",
+      "image": "https://s.france24.com/media/display/cb1b6842-f490-11f1-b316-f7e012e49acf/w:1024/p:16x9/EN-20261210-101717-101845-CS.jpg",
+      "pubDate": "2026-12-10T12:08:35Z",
+      "pubMs": 1796904515000,
+      "sourceId": "france24",
+      "source": "France 24",
+      "region": "Europe",
+      "country": "France",
       "languages": [
         "English",
-        "Arabic"
+        "French",
+        "Arabic",
+        "Spanish"
       ],
       "topics": [
-        "Middle East",
-        "International"
+        "International",
+        "Global News"
       ],
       "sourceType": "international broadcaster",
-      "sourceHomepage": "https://www.aljazeera.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "aljazeera:https://www.aljazeera.com/news/2026/12/10/eisenkots-government-takes-its-first-swing-at-netanyahus-judicial-legacy?traffic_source=rss",
-      "title": "Eisenkot’s government takes its first swing at Netanyahu’s judicial legacy",
-      "description": "Undoing some Netanyahu-era laws could be relatively easy for the new Knesset — except those concerning Palestinians.",
-      "link": "https://www.aljazeera.com/news/2026/12/10/eisenkots-government-takes-its-first-swing-at-netanyahus-judicial-legacy?traffic_source=rss",
-      "image": "",
-      "pubDate": "2026-12-10T12:02:41Z",
-      "pubMs": 1796904161000,
-      "sourceId": "aljazeera",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "country": "Qatar",
-      "languages": [
-        "English",
-        "Arabic"
-      ],
-      "topics": [
-        "Middle East",
-        "International"
-      ],
-      "sourceType": "international broadcaster",
-      "sourceHomepage": "https://www.aljazeera.com/",
+      "sourceHomepage": "https://www.france24.com/",
       "verificationStatus": "discovered"
     },
     {
@@ -3448,29 +4085,6 @@
       ],
       "sourceType": "policy newsroom",
       "sourceHomepage": "https://www.politico.eu/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc:https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
-      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-      "description": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
-      "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cb7/live/12b4aec0-f478-11f1-a177-cdd300155b36.jpg",
-      "pubDate": "2026-12-10T10:55:51Z",
-      "pubMs": 1796900151000,
-      "sourceId": "bbc",
-      "source": "BBC News",
-      "region": "Europe",
-      "country": "United Kingdom",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "General",
-        "International"
-      ],
-      "sourceType": "public broadcaster",
-      "sourceHomepage": "https://www.bbc.com/news",
       "verificationStatus": "discovered"
     },
     {
@@ -5450,29 +6064,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "politico-eu:https://www.politico.eu/podcast/brussels-playbook-podcast/the-big-reveal-europes-power-players-for-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "title": "The big reveal: Europe’s power players for 2027",
-      "description": "Presented by Naturgy.",
-      "link": "https://www.politico.eu/podcast/brussels-playbook-podcast/the-big-reveal-europes-power-players-for-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "image": "",
-      "pubDate": "2026-12-10T05:05:00Z",
-      "pubMs": 1796879100000,
-      "sourceId": "politico-eu",
-      "source": "POLITICO Europe",
-      "region": "Europe",
-      "country": "European Union",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "EU Politics",
-        "Policy"
-      ],
-      "sourceType": "policy newsroom",
-      "sourceHomepage": "https://www.politico.eu/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "nasa:https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
       "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
       "description": "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Toward the Galactic […]",
@@ -5815,29 +6406,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.sciencedaily.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc:https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-      "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
-      "description": "More children reported using eight out of ten platforms than they did before the ban came into effect.",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b19d/live/75a18410-f426-11f1-98bd-7b8833281694.jpg",
-      "pubDate": "2026-12-10T03:04:24Z",
-      "pubMs": 1796871864000,
-      "sourceId": "bbc",
-      "source": "BBC News",
-      "region": "Europe",
-      "country": "United Kingdom",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "General",
-        "International"
-      ],
-      "sourceType": "public broadcaster",
-      "sourceHomepage": "https://www.bbc.com/news",
       "verificationStatus": "discovered"
     },
     {
@@ -6313,30 +6881,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.pbs.org/newshour/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "times-of-india:https://timesofindia.indiatimes.com/sports/nfl/news/from-steel-and-silver-to-sterling-and-golden-brittany-mahomes-reveals-the-family-story-behind-her-kids-names/articleshow/136607304.cms",
-      "title": "Brittany Mahomes reveals the meaning behind her children’s names Sterling and Golden",
-      "description": "Brittany Mahomes has revealed the inspiration behind her children Sterling, Bronze and Golden Raye’s names. The idea began with two family dogs named Steel and Silver, which inspired Sterling. She also explained the personal messages behind each child's name. Brittany discussed balancing motherhood, business and personal well-being while preparing to welcome her fourth child with Patrick Mahomes.",
-      "link": "https://timesofindia.indiatimes.com/sports/nfl/news/from-steel-and-silver-to-sterling-and-golden-brittany-mahomes-reveals-the-family-story-behind-her-kids-names/articleshow/136607304.cms",
-      "image": "https://static.toiimg.com/photo/msid-136607310,imgsize-1494427.cms",
-      "pubDate": "2026-12-09T23:50:00Z",
-      "pubMs": 1796860200000,
-      "sourceId": "times-of-india",
-      "source": "Times of India",
-      "region": "Asia",
-      "country": "India",
-      "languages": [
-        "English",
-        "Hindi"
-      ],
-      "topics": [
-        "General",
-        "Politics"
-      ],
-      "sourceType": "newspaper",
-      "sourceHomepage": "https://timesofindia.indiatimes.com/",
       "verificationStatus": "discovered"
     },
     {
@@ -8109,30 +8653,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "times-of-india:https://timesofindia.indiatimes.com/sports/international-sports/inspiring-story-of-the-day-i-said-yes-from-the-first-day-we-met-maria-sharapovas-journey-from-heartbreaks-to-finding-love-with-alexander-gilkes-and-embracing-motherhood/articleshow/136576169.cms",
-      "title": "Maria Sharapova's journey from heartbreaks to finding love and motherhood",
-      "description": "Maria Sharapova’s journey in love has included an engagement that ended, a relationship with fellow tennis star Grigor Dimitrov and a new beginning with British businessman Alexander Gilkes. After getting engaged in 2020 and welcoming their son Theodore in 2022, the former tennis champion is now enjoying life beyond professional tennis, with family and motherhood.",
-      "link": "https://timesofindia.indiatimes.com/sports/international-sports/inspiring-story-of-the-day-i-said-yes-from-the-first-day-we-met-maria-sharapovas-journey-from-heartbreaks-to-finding-love-with-alexander-gilkes-and-embracing-motherhood/articleshow/136576169.cms",
-      "image": "https://static.toiimg.com/photo/msid-136576171,imgsize-144780.cms",
-      "pubDate": "2026-12-09T00:00:00Z",
-      "pubMs": 1796774400000,
-      "sourceId": "times-of-india",
-      "source": "Times of India",
-      "region": "Asia",
-      "country": "India",
-      "languages": [
-        "English",
-        "Hindi"
-      ],
-      "topics": [
-        "General",
-        "Politics"
-      ],
-      "sourceType": "newspaper",
-      "sourceHomepage": "https://timesofindia.indiatimes.com/",
       "verificationStatus": "discovered"
     },
     {
@@ -10608,8 +11128,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:16.908776Z",
-      "elapsedMs": 340
+      "checkedAt": "2026-12-10T15:34:11.878726Z",
+      "elapsedMs": 142
     },
     {
       "id": "vox",
@@ -10618,8 +11138,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:17.248737Z",
-      "elapsedMs": 97
+      "checkedAt": "2026-12-10T15:34:12.020946Z",
+      "elapsedMs": 107
     },
     {
       "id": "cbc",
@@ -10628,8 +11148,8 @@
       "ok": false,
       "count": 0,
       "error": "The read operation timed out",
-      "checkedAt": "2026-12-10T15:16:17.345742Z",
-      "elapsedMs": 18311
+      "checkedAt": "2026-12-10T15:34:12.128278Z",
+      "elapsedMs": 18096
     },
     {
       "id": "global-news-ca",
@@ -10638,8 +11158,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:35.656855Z",
-      "elapsedMs": 545
+      "checkedAt": "2026-12-10T15:34:30.224487Z",
+      "elapsedMs": 59
     },
     {
       "id": "bbc",
@@ -10648,8 +11168,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:36.202090Z",
-      "elapsedMs": 282
+      "checkedAt": "2026-12-10T15:34:30.283768Z",
+      "elapsedMs": 235
     },
     {
       "id": "guardian",
@@ -10658,8 +11178,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:36.484124Z",
-      "elapsedMs": 29
+      "checkedAt": "2026-12-10T15:34:30.518457Z",
+      "elapsedMs": 78
     },
     {
       "id": "dw",
@@ -10668,18 +11188,18 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:36.513247Z",
-      "elapsedMs": 204
+      "checkedAt": "2026-12-10T15:34:30.596474Z",
+      "elapsedMs": 209
     },
     {
       "id": "france24",
       "name": "France 24",
       "feed": "https://www.france24.com/en/rss",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 403: Forbidden",
-      "checkedAt": "2026-12-10T15:16:36.717606Z",
-      "elapsedMs": 184
+      "ok": true,
+      "count": 20,
+      "error": "",
+      "checkedAt": "2026-12-10T15:34:30.806061Z",
+      "elapsedMs": 128
     },
     {
       "id": "politico-eu",
@@ -10688,8 +11208,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:36.901483Z",
-      "elapsedMs": 4017
+      "checkedAt": "2026-12-10T15:34:30.934485Z",
+      "elapsedMs": 245
     },
     {
       "id": "the-hindu",
@@ -10698,8 +11218,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:40.918688Z",
-      "elapsedMs": 86
+      "checkedAt": "2026-12-10T15:34:31.179304Z",
+      "elapsedMs": 75
     },
     {
       "id": "times-of-india",
@@ -10708,8 +11228,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:41.004737Z",
-      "elapsedMs": 201
+      "checkedAt": "2026-12-10T15:34:31.254642Z",
+      "elapsedMs": 95
     },
     {
       "id": "japan-times",
@@ -10718,8 +11238,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:41.206109Z",
-      "elapsedMs": 330
+      "checkedAt": "2026-12-10T15:34:31.349928Z",
+      "elapsedMs": 308
     },
     {
       "id": "fmt",
@@ -10728,8 +11248,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:41.536441Z",
-      "elapsedMs": 423
+      "checkedAt": "2026-12-10T15:34:31.658383Z",
+      "elapsedMs": 296
     },
     {
       "id": "abc-au",
@@ -10738,8 +11258,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:41.960013Z",
-      "elapsedMs": 493
+      "checkedAt": "2026-12-10T15:34:31.954599Z",
+      "elapsedMs": 480
     },
     {
       "id": "rnz",
@@ -10748,8 +11268,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:42.452921Z",
-      "elapsedMs": 877
+      "checkedAt": "2026-12-10T15:34:32.434862Z",
+      "elapsedMs": 97
     },
     {
       "id": "aljazeera",
@@ -10758,8 +11278,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:43.330041Z",
-      "elapsedMs": 182
+      "checkedAt": "2026-12-10T15:34:32.532356Z",
+      "elapsedMs": 158
     },
     {
       "id": "npr",
@@ -10768,8 +11288,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:43.511841Z",
-      "elapsedMs": 250
+      "checkedAt": "2026-12-10T15:34:32.690628Z",
+      "elapsedMs": 276
     },
     {
       "id": "epi",
@@ -10778,8 +11298,8 @@
       "ok": true,
       "count": 1,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:43.761992Z",
-      "elapsedMs": 217
+      "checkedAt": "2026-12-10T15:34:32.966292Z",
+      "elapsedMs": 178
     },
     {
       "id": "ala",
@@ -10788,8 +11308,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:43.979388Z",
-      "elapsedMs": 104
+      "checkedAt": "2026-12-10T15:34:33.144046Z",
+      "elapsedMs": 218
     },
     {
       "id": "pew",
@@ -10798,8 +11318,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:44.083469Z",
-      "elapsedMs": 1429
+      "checkedAt": "2026-12-10T15:34:33.362346Z",
+      "elapsedMs": 281
     },
     {
       "id": "eff",
@@ -10808,8 +11328,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:45.512877Z",
-      "elapsedMs": 114
+      "checkedAt": "2026-12-10T15:34:33.643853Z",
+      "elapsedMs": 44
     },
     {
       "id": "nasa",
@@ -10818,8 +11338,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:45.626462Z",
-      "elapsedMs": 74
+      "checkedAt": "2026-12-10T15:34:33.687965Z",
+      "elapsedMs": 95
     },
     {
       "id": "nature-ai",
@@ -10828,8 +11348,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:45.700641Z",
-      "elapsedMs": 129
+      "checkedAt": "2026-12-10T15:34:33.782539Z",
+      "elapsedMs": 83
     },
     {
       "id": "bbc-science",
@@ -10838,8 +11358,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:45.830291Z",
-      "elapsedMs": 292
+      "checkedAt": "2026-12-10T15:34:33.865704Z",
+      "elapsedMs": 151
     },
     {
       "id": "pbs",
@@ -10848,8 +11368,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:46.121944Z",
-      "elapsedMs": 205
+      "checkedAt": "2026-12-10T15:34:34.016424Z",
+      "elapsedMs": 367
     },
     {
       "id": "ft",
@@ -10858,8 +11378,8 @@
       "ok": true,
       "count": 9,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:46.327015Z",
-      "elapsedMs": 414
+      "checkedAt": "2026-12-10T15:34:34.383091Z",
+      "elapsedMs": 272
     },
     {
       "id": "bbc-education",
@@ -10868,8 +11388,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:46.740997Z",
-      "elapsedMs": 147
+      "checkedAt": "2026-12-10T15:34:34.655120Z",
+      "elapsedMs": 232
     },
     {
       "id": "edweek",
@@ -10878,8 +11398,8 @@
       "ok": true,
       "count": 18,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:46.887883Z",
-      "elapsedMs": 295
+      "checkedAt": "2026-12-10T15:34:34.887142Z",
+      "elapsedMs": 386
     },
     {
       "id": "inside-higher-ed",
@@ -10888,8 +11408,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:47.182925Z",
-      "elapsedMs": 66
+      "checkedAt": "2026-12-10T15:34:35.272777Z",
+      "elapsedMs": 70
     },
     {
       "id": "guardian-education",
@@ -10898,8 +11418,8 @@
       "ok": true,
       "count": 16,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:47.248800Z",
-      "elapsedMs": 109
+      "checkedAt": "2026-12-10T15:34:35.342379Z",
+      "elapsedMs": 114
     },
     {
       "id": "sciencedaily",
@@ -10908,8 +11428,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:47.358367Z",
-      "elapsedMs": 151
+      "checkedAt": "2026-12-10T15:34:35.456632Z",
+      "elapsedMs": 184
     }
   ]
 }

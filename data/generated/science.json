@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T15:16:47.511178Z",
+  "generatedAt": "2026-12-10T15:34:35.642034Z",
   "method": "Dedicated specialist publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
+    "bbc-science",
     "nasa",
     "nature-ai",
-    "sciencedaily",
-    "bbc-science"
+    "sciencedaily"
   ],
   "storyCount": 67,
   "stories": [
@@ -1494,8 +1494,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:45.626462Z",
-      "elapsedMs": 74
+      "checkedAt": "2026-12-10T15:34:33.687965Z",
+      "elapsedMs": 95
     },
     {
       "id": "nature-ai",
@@ -1504,8 +1504,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:45.700641Z",
-      "elapsedMs": 129
+      "checkedAt": "2026-12-10T15:34:33.782539Z",
+      "elapsedMs": 83
     },
     {
       "id": "bbc-science",
@@ -1514,8 +1514,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:45.830291Z",
-      "elapsedMs": 292
+      "checkedAt": "2026-12-10T15:34:33.865704Z",
+      "elapsedMs": 151
     },
     {
       "id": "sciencedaily",
@@ -1524,8 +1524,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T15:16:47.358367Z",
-      "elapsedMs": 151
+      "checkedAt": "2026-12-10T15:34:35.456632Z",
+      "elapsedMs": 184
     }
   ]
 }
