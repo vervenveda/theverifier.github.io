@@ -322,7 +322,17 @@
     ["Nothing in life is to be feared. It is only to be understood.","Marie Curie","Attributed"],
     ["Believe you can and you’re halfway there.","Theodore Roosevelt","Attributed"],
     ["Do what you can, with what you have, where you are.","Theodore Roosevelt","An Autobiography"],
-    ["Failure is impossible.","Susan B. Anthony","Speech celebrating her eighty-sixth birthday"]
+    ["Failure is impossible.","Susan B. Anthony","Speech celebrating her eighty-sixth birthday"],
+    ["Reading maketh a full man; conference a ready man; and writing an exact man.","Francis Bacon","Essays, Of Studies","https://www.gutenberg.org/cache/epub/575/pg575-images.html","Education"],
+    ["Strengthen the female mind by enlarging it, and there will be an end to blind obedience","Mary Wollstonecraft","A Vindication of the Rights of Woman (excerpt)","https://www.gutenberg.org/cache/epub/3420/pg3420.html","Education"],
+    ["education and slavery were incompatible with each other.","Frederick Douglass","Narrative of the Life of Frederick Douglass, chapter VII (excerpt)","https://www.gutenberg.org/files/23/23-h/23-h.htm","Liberty"],
+    ["He who knows only his own side of the case, knows little of that.","John Stuart Mill","On Liberty, chapter II","https://www.gutenberg.org/files/34901/34901-h/34901-h.htm","Inquiry"],
+    ["The great end of life is not knowledge, but action.","Thomas Henry Huxley","Aphorisms and Reflections from the Works of T. H. Huxley","https://www.gutenberg.org/cache/epub/38097/pg38097-images.html","Responsibility"],
+    ["It is a capital mistake to theorize before one has data.","Arthur Conan Doyle","The Adventures of Sherlock Holmes, A Scandal in Bohemia (fictional dialogue)","https://dev.gutenberg.org/cache/epub/48320/pg48320-images.html","Evidence"],
+    ["The world is full of obvious things which nobody by any chance ever observes.","Arthur Conan Doyle","The Hound of the Baskervilles, chapter 3 (fictional dialogue)","https://www.gutenberg.org/cache/epub/3070/pg3070-images.html","Observation"],
+    ["the secret of Education lies in respecting the pupil.","Ralph Waldo Emerson","Lectures and Biographical Sketches, Education (excerpt)","https://www.gutenberg.org/files/75942/75942-h/75942-h.htm","Education"],
+    ["We hold these truths to be self-evident, that all men are created equal","Continental Congress","Declaration of Independence, 1776 (excerpt)","https://www.archives.gov/founding-docs/declaration-transcript","Equality"],
+    ["deriving their just powers from the consent of the governed","Continental Congress","Declaration of Independence, 1776 (excerpt)","https://www.archives.gov/founding-docs/declaration-transcript","Civic responsibility"]
   ];
 
   const text = document.getElementById("quoteText");
@@ -350,10 +360,12 @@
   }
 
   function render(){
-    const [quotation, name, work] = quotes[order[position]];
+    const [quotation, name, work, reference, theme] = quotes[order[position]];
     text.textContent = quotation;
     author.textContent = name;
-    source.textContent = work;
+    source.replaceChildren(document.createTextNode(work));
+    if(reference){const link=document.createElement('a');link.href=reference;link.target='_blank';link.rel='noopener noreferrer';link.textContent=' · Read source ↗';link.style.color='inherit';link.style.textDecoration='underline';source.append(link);}
+    if(theme)source.append(document.createTextNode(' · '+theme));
     count.textContent = (position + 1) + " / " + quotes.length;
   }
 
