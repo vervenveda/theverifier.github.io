@@ -277,6 +277,32 @@ body.science-desk.light{background:#dce4ed;--text:#292929;--muted:#424e60}
 }
 </style>
 <style>@media screen{.science-desk .science-media{width:100%;max-width:none;box-sizing:border-box}.science-desk .science-media:not(:has(img)){aspect-ratio:auto;min-height:48px;padding:12px}.science-desk .science-media img{max-width:100%}}</style>
+<style id="science-discovery-grid-style">
+@media screen{
+.science-desk #tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.science-desk #tabs .tab{min-width:0;white-space:normal;text-align:center}
+.science-desk #scienceDiscovery{margin:22px 0;text-align:center}
+.science-desk #scienceDiscovery h2{font:400 33px/1.3 Cinzel,Georgia,serif;color:#fffefa}
+.science-desk #scienceGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;text-align:left}
+.science-desk .discovery-card{display:flex;flex-direction:column;min-width:0;background:#fffefa;color:#292929;border:1px solid #000;border-radius:7px;overflow:hidden}
+.science-desk .discovery-card:last-child:nth-child(odd){grid-column:1/-1;width:calc((100% - 16px)/2);justify-self:center}
+.science-desk .discovery-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.science-desk .discovery-body{display:flex;flex:1;flex-direction:column;align-items:flex-start;gap:12px;padding:20px;overflow-wrap:anywhere}
+.science-desk .discovery-body h3{font:400 24px/1.35 Cinzel,Georgia,serif;margin:0}
+.science-desk .discovery-body p{font:400 16px/1.6 Nunito,Arial,sans-serif;margin:0}
+.science-desk .discovery-body button{margin-top:auto}
+.science-desk #scienceMore{margin:18px auto}
+.science-desk #scienceReader{box-sizing:border-box;width:min(1080px,calc(100% - 28px));max-width:1080px;max-height:90vh;overflow:auto;background:#fffefa;color:#292929;border:1px solid #000;border-radius:7px;padding:24px}
+.science-desk #scienceReader::backdrop{background:rgba(11,12,30,.78)}
+.science-desk #scienceReader .reader-bar{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.science-desk #scienceReader .reader-bar a{background:#292929;color:#fffefa;border-radius:7px;padding:10px 14px;text-decoration:none}
+.science-desk #scienceReader .reader-disclosure{font-size:16px;color:#505666}
+.science-desk #scienceReader #newsCard{width:auto;max-width:none;min-height:0;cursor:default}
+.science-desk #scienceReader .science-media:not(:has(img)){display:none}
+@media(max-width:760px){.science-desk #tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.science-desk #scienceGrid{grid-template-columns:1fr}.science-desk .discovery-card:last-child:nth-child(odd){width:100%}}
+}
+@media print{body.science-desk.science-print *{visibility:hidden!important}body.science-desk.science-print #scienceReader,body.science-desk.science-print #newsCard,body.science-desk.science-print #newsCard *,body.science-desk.science-print .reader-disclosure{visibility:visible!important}body.science-desk.science-print #scienceReader{position:absolute;inset:0;width:100%;max-width:none;max-height:none;overflow:visible;border:0;background:white;color:black}body.science-desk.science-print #scienceReader .reader-bar,body.science-desk.science-print #scienceReader .controls{display:none!important}}
+</style>
 </head>
 <body class="science-desk">
 <a class="skip-link" href="#scienceNewsMain">Skip to Science News</a>
@@ -289,19 +315,19 @@ body.science-desk.light{background:#dce4ed;--text:#292929;--muted:#424e60}
 
 <main class="wrap" id="scienceNewsMain">
   <details class="research-library"><summary>Open Science Library · 8 resources</summary><p>Read research and reporting at the original source. Preprints are not necessarily peer reviewed; news summaries are not independent verification.</p><div class="library-grid"><article><h2>PLOS ONE</h2><p>Open-access journal</p><a href="https://journals.plos.org/plosone/" target="_blank" rel="noopener noreferrer">Explore source ↗</a></article><article><h2>PLOS Biology</h2><p>Open-access journal</p><a href="https://journals.plos.org/plosbiology/" target="_blank" rel="noopener noreferrer">Explore source ↗</a></article><article><h2>PubMed Central</h2><p>Free full-text archive</p><a href="https://pmc.ncbi.nlm.nih.gov/" target="_blank" rel="noopener noreferrer">Explore source ↗</a></article><article><h2>DOAJ</h2><p>Open-access journal index</p><a href="https://doaj.org/" target="_blank" rel="noopener noreferrer">Explore source ↗</a></article><article><h2>arXiv</h2><p>Preprints · not necessarily peer reviewed</p><a href="https://arxiv.org/" target="_blank" rel="noopener noreferrer">Explore source ↗</a></article><article><h2>NASA Science</h2><p>Mission and research news</p><a href="https://science.nasa.gov/science-news/" target="_blank" rel="noopener noreferrer">Explore source ↗</a></article><article><h2>ScienceDaily</h2><p>Research news</p><a href="https://www.sciencedaily.com/" target="_blank" rel="noopener noreferrer">Explore source ↗</a></article><article><h2>BBC Science & Environment</h2><p>Science journalism</p><a href="https://www.bbc.com/news/science_and_environment" target="_blank" rel="noopener noreferrer">Explore source ↗</a></article></div></details>
-<div class="tabs" id="tabs">
-    <div class="tab active" data-topic="all">All</div>
-    <div class="tab" data-topic="space">Space</div>
-    <div class="tab" data-topic="physics">Physics</div>
-    <div class="tab" data-topic="biology">Biology</div>
-    <div class="tab" data-topic="chemistry">Chemistry</div>
-    <div class="tab" data-topic="medicine">Medicine</div>
-    <div class="tab" data-topic="earth">Earth</div>
-    <div class="tab" data-topic="ai">AI</div>
-    <div class="tab" data-topic="tech">Engineering</div>
-    <div class="tab" data-topic="science">General Science</div>
-    <div class="tab" data-topic="context">Context</div>
-    <div class="tab" data-topic="trends">Trends</div>
+<div class="tabs science-disciplines" id="tabs">
+    <button type="button" class="tab active" data-topic="all" aria-pressed="true">All</button>
+    <button type="button" class="tab" data-topic="space" aria-pressed="false">Space</button>
+    <button type="button" class="tab" data-topic="physics" aria-pressed="false">Physics</button>
+    <button type="button" class="tab" data-topic="biology" aria-pressed="false">Biology</button>
+    <button type="button" class="tab" data-topic="chemistry" aria-pressed="false">Chemistry</button>
+    <button type="button" class="tab" data-topic="medicine" aria-pressed="false">Medicine</button>
+    <button type="button" class="tab" data-topic="earth" aria-pressed="false">Earth</button>
+    <button type="button" class="tab" data-topic="ai" aria-pressed="false">AI</button>
+    <button type="button" class="tab" data-topic="tech" aria-pressed="false">Engineering</button>
+    <button type="button" class="tab" data-topic="science" aria-pressed="false">General Science</button>
+    <button type="button" class="tab" data-topic="context" aria-pressed="false">Context</button>
+    <button type="button" class="tab" data-topic="trends" aria-pressed="false">Trends</button>
     <div class="tab" id="tabFav">⭐ Favorites</div>
     <div class="tab" id="tabSettings">⚙️ Settings</div>
     <div class="tab" id="tabTheme">🌙/☀️</div>
@@ -321,7 +347,8 @@ body.science-desk.light{background:#dce4ed;--text:#292929;--muted:#424e60}
     </div>
   </div>
 
-  <div class="card" id="newsCard" role="button" tabindex="0" aria-label="Open article">
+  <section id="scienceDiscovery" aria-label="Scientific discoveries"><h2>Latest Scientific Discoveries</h2><p id="scienceCount" role="status"></p><div id="scienceGrid"></div><button type="button" id="scienceMore" hidden>Show more stories</button></section>
+<dialog id="scienceReader" aria-labelledby="title"><div class="reader-bar"><button type="button" id="scienceClose">Close ×</button><button type="button" id="sciencePrint">Print summary</button><a id="scienceOriginal" target="_blank" rel="noopener noreferrer">Original source ↗</a></div><p class="reader-disclosure">Publisher summary · not independent verification or a full research paper.</p><div class="card" id="newsCard">
     <div id="scienceMedia" class="science-media" hidden></div><h2 class="title" id="title">Loading headlines…</h2>
     <p class="desc" id="desc"></p>
     <div class="meta" id="meta"></div>
@@ -338,7 +365,8 @@ body.science-desk.light{background:#dce4ed;--text:#292929;--muted:#424e60}
     </div>
   </div>
 
-  <div class="panel" id="favoritesPanel"></div>
+  </dialog>
+<div class="panel" id="favoritesPanel"></div>
   <div class="panel" id="settingsPanel"></div>
   <div class="panel" id="trendsPanel"></div>
 </main>
@@ -623,6 +651,7 @@ function applyAllFilters(){
     filtered = filtered.filter(a => normalizeText(a.title + " " + a.descText).includes(q));
   }
 
+  discoveryLimit=12;
   articles = filtered;
   if(index >= articles.length) index = 0;
 
@@ -640,7 +669,28 @@ function showFallback(){
 /* =========================
    RENDER
    ========================= */
+let discoveryLimit=12;
+const reader=document.getElementById("scienceReader");
+function renderDiscovery(){
+ const section=document.getElementById("scienceDiscovery"),grid=document.getElementById("scienceGrid");
+ section.hidden=currentTopic==="trends"||["favoritesPanel","settingsPanel"].some(id=>document.getElementById(id).style.display==="block");
+ grid.replaceChildren();
+ document.getElementById("scienceCount").textContent=articles.length?articles.length+" matching stories":"No matching stories. Try another discipline or refresh.";
+ articles.slice(0,discoveryLimit).forEach((a,i)=>{
+  const card=document.createElement("article");card.className="discovery-card";
+  const url=window.VerifierSafety?.safeURL(a.image||"");
+  if(url){const img=document.createElement("img");img.alt="";img.loading="lazy";img.referrerPolicy="no-referrer";img.onerror=()=>img.remove();img.src=url;card.append(img)}
+  const body=document.createElement("div");body.className="discovery-body";
+  for(const [tag,value] of [["p",VerifierScienceTopics.labels[a.topic]||"Science Context"],["h3",a.title],["p",[a.outlet,a.ts?new Date(a.ts).toLocaleDateString():"Date unavailable"].join(" · ")],["p",a.descText||""]]){const el=document.createElement(tag);el.textContent=value;body.append(el)}
+  const open=document.createElement("button");open.type="button";open.textContent="Read summary";open.onclick=()=>{index=i;showArticle();if(!reader.open)reader.showModal()};body.append(open);card.append(body);grid.append(card);
+ });
+ document.getElementById("scienceMore").hidden=articles.length<=discoveryLimit;
+}
+document.getElementById("scienceMore").onclick=()=>{discoveryLimit+=12;renderDiscovery()};
+document.getElementById("scienceClose").onclick=()=>reader.close();
+document.getElementById("sciencePrint").onclick=()=>{document.body.classList.add("science-print");try{window.print()}finally{document.body.classList.remove("science-print")}};
 function showArticle(direction=1){
+ renderDiscovery();
   const card = document.getElementById("newsCard");
   const titleEl = document.getElementById("title");
   const descEl = document.getElementById("desc");
@@ -652,6 +702,7 @@ function showArticle(direction=1){
     document.getElementById("favoritesPanel").style.display = "none";
     document.getElementById("settingsPanel").style.display = "none";
     card.style.display = "none";
+  document.getElementById("scienceDiscovery").hidden=true;
     return;
   }else{
     document.getElementById("trendsPanel").style.display = "none";
@@ -666,6 +717,7 @@ function showArticle(direction=1){
     const media=document.getElementById("scienceMedia");media.replaceChildren();media.hidden=false;
     const fallback=()=>{media.textContent="Science News · Image unavailable"};
     const url=window.VerifierSafety?.safeURL(a.image||"");if(url&&url.startsWith("https:")){const img=document.createElement("img");img.alt="";img.loading="lazy";img.referrerPolicy="no-referrer";img.onerror=fallback;media.append(img);img.src=url}else fallback();
+    const original=document.getElementById("scienceOriginal");window.VerifierSafety?.externalLink(original,a.link);
     titleEl.textContent = a.title;
     descEl.textContent = a.descText || "";
 
@@ -709,6 +761,7 @@ function toggleFavorites(){
   if(p.style.display === "block"){
     p.style.display = "none";
     card.style.display = "block";
+    renderDiscovery();
     return;
   }
 
@@ -726,6 +779,7 @@ function toggleFavorites(){
   );
   p.style.display = "block";
   card.style.display = "none";
+  document.getElementById("scienceDiscovery").hidden=true;
 }
 
 /* =========================
@@ -750,6 +804,7 @@ function toggleSettings(){
   if(s.style.display === "block"){
     s.style.display = "none";
     card.style.display = "block";
+    renderDiscovery();
     return;
   }
 
@@ -813,6 +868,7 @@ ${(settings.sources||DEFAULT_SOURCES).map(s => `${s.outlet} | ${s.url}`).join("\
 
   s.style.display = "block";
   card.style.display = "none";
+  document.getElementById("scienceDiscovery").hidden=true;
 
   s.querySelector("#permBtn").onclick = requestNotifyPerm;
   s.querySelector("#cancelSet").onclick = toggleSettings;
@@ -903,15 +959,6 @@ document.getElementById("prevBtn").onclick = prev;
 document.getElementById("readBtn").onclick = readAloud;
 document.getElementById("saveBtn").onclick = saveFavorite;
 
-document.getElementById("newsCard").addEventListener("click", ()=>{
-  if(currentTopic === "trends") return;
-  if(!articles.length) return;
-  const a = articles[index];
-  const safeLink=window.VerifierSafety?.safeURL(a.link||"")||"";
-  if(safeLink) window.open(safeLink, "_blank", "noopener,noreferrer");
-});
-
-document.getElementById("newsCard").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();e.currentTarget.click()}});
 document.getElementById("refreshNow").onclick = loadNews;
 
 document.getElementById("q").addEventListener("input", ()=>{
@@ -943,6 +990,7 @@ document.addEventListener("touchstart", e=>{
 document.addEventListener("touchend", e=>{
   if(!e.changedTouches.length) return;
   const dx = e.changedTouches[0].clientX - startX;
+  if(!reader.open)return;
   if(dx > 40) prev();
   if(dx < -40) next();
 },{passive:true});
@@ -952,6 +1000,7 @@ document.querySelectorAll(".tab[data-topic]").forEach(tab=>{
   tab.addEventListener("click", ()=>{
     document.querySelectorAll(".tab[data-topic]").forEach(t=>t.classList.remove("active"));
     tab.classList.add("active");
+    document.querySelectorAll(".tab[data-topic]").forEach(t=>t.setAttribute("aria-pressed",String(t===tab)));
     currentTopic = tab.dataset.topic;
     // hide panels when switching
     document.getElementById("favoritesPanel").style.display = "none";
