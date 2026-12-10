@@ -191,6 +191,7 @@ body:has(#directoryGroups) .hero-actions .btn,body:has(#directoryGroups) .filter
 body:has(#directoryGroups) .filter-btn[aria-pressed=true]{outline:2px solid #c7a978;outline-offset:2px}
 }
 </style>
+<style>body:has(#directoryGroups) .news-card .card-badge{font:400 16px/1.35 Nunito,Arial,sans-serif;max-width:100%;white-space:normal;text-align:center;background:#efe7d6;color:#534b3c;border:1px solid #d9cfb7;border-radius:7px;padding:5px 9px;letter-spacing:.02em}</style>
 </head>
 <body>
 <a class="skip-link" href="#directory">Skip to Verifier Directory</a>
@@ -294,11 +295,14 @@ body:has(#directoryGroups) .filter-btn[aria-pressed=true]{outline:2px solid #c7a
   const state={entries:[],filter:"all",query:""};
   const $=id=>document.getElementById(id);
 
+const FUNCTION_LABELS=Object.freeze({"ultimate-news":"Directory","world-wire":"Global News Desk","live-news":"Live News Desk","interactive-live-dashboard":"Compatibility Link","interactive-news":"Edition Explorer","news-feed":"Research Feed","news-ticker":"News Ticker","live-research":"News Briefing","modern-engine":"News Engine","plera-search":"Search Tool","portfolio":"App Directory","daily-top-30":"Daily News Edition","global-digest":"Source Directory","ecopulse":"Environmental News","science-news":"Science News Desk","science-daily":"Science Briefing","violence-data":"Public Data Explorer","education-news":"Education News Desk","kids-news":"Youth Newsroom","daily-news-quiz":"News Quiz","vintage-news":"News Archive","vintage-digest":"Historical Digest"});
+const functionalLabel=entry=>Object.hasOwn(FUNCTION_LABELS,entry.id)?FUNCTION_LABELS[entry.id]:(entry.badge||"Resource");
+
   function makeCard(entry){
     const article=document.createElement("article");
     article.className="news-card";
     article.dataset.category=entry.category||"";
-    article.dataset.search=[entry.title,entry.badge,entry.description,entry.tags].join(" ").toLowerCase();
+    article.dataset.search=[entry.title,entry.badge,functionalLabel(entry),entry.description,entry.tags].join(" ").toLowerCase();
 
     const top=document.createElement("div");
     top.className="card-top";
@@ -308,7 +312,7 @@ body:has(#directoryGroups) .filter-btn[aria-pressed=true]{outline:2px solid #c7a
     icon.textContent=entry.icon||"V";
     const badge=document.createElement("span");
     badge.className="card-badge";
-    badge.textContent=entry.badge||entry.type||"Desk";
+    badge.textContent=functionalLabel(entry);
     top.append(icon,badge);
 
     const h3=document.createElement("h3");
@@ -336,7 +340,7 @@ body:has(#directoryGroups) .filter-btn[aria-pressed=true]{outline:2px solid #c7a
         if(entry.file==="ultimate_news_index.html") return false;
         if(entry.category!==key) return false;
         if(state.query){
-          const hay=[entry.title,entry.badge,entry.description,entry.tags].join(" ").toLowerCase();
+          const hay=[entry.title,entry.badge,functionalLabel(entry),entry.description,entry.tags].join(" ").toLowerCase();
           if(!hay.includes(state.query)) return false;
         }
         return true;

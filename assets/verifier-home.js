@@ -236,17 +236,18 @@ function buildCategory(){
   $("categoryFilter").innerHTML=Object.entries(CATEGORIES).map(([key,value])=>`<option value="${escapeHTML(key)}">${escapeHTML(value.label)}</option>`).join("");
 }
 
+const FUNCTION_LABELS=Object.freeze({"ultimate-news":"Directory","world-wire":"Global News Desk","live-news":"Live News Desk","interactive-live-dashboard":"Compatibility Link","interactive-news":"Edition Explorer","news-feed":"Research Feed","news-ticker":"News Ticker","live-research":"News Briefing","modern-engine":"News Engine","plera-search":"Search Tool","portfolio":"App Directory","daily-top-30":"Daily News Edition","global-digest":"Source Directory","ecopulse":"Environmental News","science-news":"Science News Desk","science-daily":"Science Briefing","violence-data":"Public Data Explorer","education-news":"Education News Desk","kids-news":"Youth Newsroom","daily-news-quiz":"News Quiz","vintage-news":"News Archive","vintage-digest":"Historical Digest"});
+const functionalLabel=entry=>Object.hasOwn(FUNCTION_LABELS,entry.id)?FUNCTION_LABELS[entry.id]:(entry.badge||"Resource");
+
 function renderApps(){
   const ordered=Object.keys(CATEGORIES).filter(key=>key!=="all");
   $("appGroups").innerHTML=ordered.map(category=>{
     const items=APPS.filter(app=>app.category===category);
     const columns=items.length===6?3:items.length===4?4:items.length===3?3:items.length===2?2:Math.min(items.length,4);return `<section class="app-group" data-group="${escapeHTML(category)}"><h3 class="group-heading">${escapeHTML(CATEGORIES[category].icon)} ${escapeHTML(CATEGORIES[category].label)}</h3><div class="app-grid app-grid-${columns}">${items.map(app=>{
       const health=app.health||"ready";
-      return `<article class="card app-card ${escapeHTML(health)}" data-id="${escapeHTML(app.id)}" data-category="${escapeHTML(app.category)}" data-search="${escapeHTML((app.title+" "+app.description+" "+app.tags+" "+app.file+" "+categoryLabel(app.category)).toLowerCase())}">
+      return `<article class="card app-card ${escapeHTML(health)}" data-id="${escapeHTML(app.id)}" data-category="${escapeHTML(app.category)}" data-search="${escapeHTML((app.title+" "+app.description+" "+app.tags+" "+app.file+" "+categoryLabel(app.category)+" "+functionalLabel(app)).toLowerCase())}">
         <div class="card-top"><span class="app-icon" aria-hidden="true">${escapeHTML(app.icon)}</span><button class="favorite" type="button" data-favorite="${escapeHTML(app.id)}" aria-label="${favorites.has(app.id)?"Remove":"Save"} ${escapeHTML(app.title)} ${favorites.has(app.id)?"from":"to"} saved resources" aria-pressed="${favorites.has(app.id)}">${favorites.has(app.id)?"♥":"♡"}</button></div>
-        <span class="card-badge">${escapeHTML(app.badge)}</span>
-        <span class="app-type">${escapeHTML(typeLabel(app.type))}</span>
-        <span class="app-health ${escapeHTML(health)}">${escapeHTML(healthLabel(health))}</span>
+        <span class="card-badge">${escapeHTML(functionalLabel(app))}</span>
         <h3>${formatTitle(app.title)}</h3>
         <p>${escapeHTML(app.description)}</p>
         <div class="card-actions"><a class="open ${health==="needs-content"?"development":""}" href="${appUrl(app)}" aria-label="${escapeHTML(actionLabel(app))}: ${escapeHTML(app.title)}">${escapeHTML(actionLabel(app))}</a></div>
