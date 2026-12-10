@@ -168,22 +168,10 @@
       });
   }
 
-  function addDailyTop30Shortcut() {
-    const actions = document.querySelector(".hero .actions");
-    if (!actions || actions.querySelector("[data-verifier-daily-top30]")) return;
-    const link = document.createElement("a");
-    link.href = "apps/daily_digest_index.html";
-    link.className = "btn primary";
-    link.textContent = "Open Daily Top 30";
-    link.setAttribute("data-verifier-daily-top30", "true");
-    actions.prepend(link);
-  }
-
   function apply() {
     try {
       showFeedHealth();
       renderBriefing();
-      addDailyTop30Shortcut();
     } catch (error) {
       console.warn("Verifier homepage editorial extension could not apply", error);
     }
