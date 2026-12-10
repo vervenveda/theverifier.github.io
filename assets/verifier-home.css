@@ -1466,3 +1466,20 @@ body.verifier-home {
 
 /* VER-FA02C — one descriptive function badge per newsroom card. */
 .verifier-home #apps .app-card .card-badge{font:400 16px/1.35 Nunito,Arial,sans-serif;max-width:100%;width:auto;white-space:normal;text-align:center;background:#efe7d6;color:#534b3c;border:1px solid #d9cfb7;border-radius:7px;padding:5px 9px;margin:12px auto 10px!important;letter-spacing:.02em;text-transform:none}
+
+/* VER-FA02H.3 — balanced rows without filler or duplicate resources.
+   Desktop: 2/4 cards use two columns, 3/6 use three, 5 uses 3+2.
+   Tablet: pairs with a centered last card. Mobile: single column. */
+@media screen and (min-width:901px){
+.verifier-home #apps .app-grid[data-visible-count="1"],
+.verifier-home #apps .app-grid[data-visible-count="2"],
+.verifier-home #apps .app-grid[data-visible-count="4"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.verifier-home #apps .app-grid[data-visible-count="1"] .app-last-single{grid-column:1/-1;width:calc((100% - 14px)/2);justify-self:center}
+.verifier-home #apps .app-grid[data-visible-count="5"]{grid-template-columns:repeat(6,minmax(0,1fr))!important}
+.verifier-home #apps .app-grid[data-visible-count="5"] .app-card:not([hidden]){grid-column:span 2}
+.verifier-home #apps .app-grid[data-visible-count="5"] .app-card:nth-last-child(2 of :not([hidden])){grid-column:2/span 2}
+.verifier-home #apps .app-grid[data-visible-count="5"] .app-last-single{grid-column:4/span 2}
+}
+@media screen and (min-width:621px) and (max-width:900px){
+.verifier-home #apps .app-grid:is([data-visible-count="1"],[data-visible-count="3"],[data-visible-count="5"]) .app-last-single{grid-column:1/-1;width:calc((100% - 14px)/2);justify-self:center}
+}

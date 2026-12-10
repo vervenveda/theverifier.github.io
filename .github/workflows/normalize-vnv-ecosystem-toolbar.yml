@@ -67,11 +67,25 @@ jobs:
 
           failures = []
           coverage = []
-          legacy_strip_allowance = {
-          }
+          legacy_strip_allowance = set()
           observed_legacy_strips = set()
+          redirect_routes = {'apps/ultimate_news_index.html': '../index.html#apps', 'apps/Interactive_Live_ News_ Dashboard_index.html': 'interactive_news_index.html'}
+          adapter = (root / 'assets/verifier-newsroom-shell.js').read_text(encoding='utf-8')
+          for token in ['vnv-header-autopopulate.js', 'VNV_HEADER.mount(', 'vnv-333-ticker.js', 'vnv-ticker-autopopulate.js', 'vnv-language.js', 'vnv-class-tools-toolbar.js']:
+              assert token in adapter, f'Newsroom adapter missing {token}'
           for rel, text in pages:
+              if rel in redirect_routes:
+                  target = redirect_routes[rel]
+                  assert f'href="{target}"' in text and f'location.replace("{target}")' in text, f'{rel}: invalid compatibility redirect'
+                  assert not re.search(r'VerifierLocalCloud|verifier-newsroom-shell\.js', text), f'{rel}: redirect must not mount application'
+                  continue
               counts = {name: len(rx.findall(text)) for name, rx in patterns.items()}
+              shared = len(re.findall(r'<script\b[^>]*src=["\'][^"\']*verifier-newsroom-shell\.js(?:\?[^"\']*)?["\']', text, re.I))
+              if shared:
+                  if shared != 1 or any(counts[k] for k in ('header_script','header_mount','ticker_333','ticker_auto')):
+                      failures.append(f'{rel}: duplicate shared/direct shell ownership')
+                  for k in ('header_script','header_mount','ticker_333','ticker_auto'):
+                      counts[k] += shared
               h1 = len(re.findall(r'<h1\b', text, re.I))
               footer = len(re.findall(r'<footer\b', text, re.I))
 
@@ -106,7 +120,8 @@ jobs:
               })
 
           # Pages already promoted to the canonical shell must never regress.
-          promoted = {'index.html', 'apps/world_wire_index.html', 'apps/Live_Research_News_index.html', 'apps/ultimate_news_index.html', 'apps/Modern_News_Engine_index.html', 'apps/global_news_digest_index.html', 'apps/kids_news_network_index.html', 'apps/science_news_index.html'}
+          promoted = {'index.html', 'apps/world_wire_index.html', 'apps/Live_Research_News_index.html', 'apps/Modern_News_Engine_index.html', 'apps/global_news_digest_index.html', 'apps/kids_news_network_index.html', 'apps/science_news_index.html'}
+          promoted.add('apps/interactive_news_index.html')
           by_page = {item['page']: item for item in coverage}
           for rel in promoted:
               item = by_page.get(rel)

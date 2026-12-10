@@ -273,9 +273,20 @@ function toggleFavorite(id,button){
 }
 
 function updateFavoriteCount(){
-  $("favoriteCount").textContent=favorites.size;
+  $("favoriteCount").textContent=APPS.filter(app=>favorites.has(app.id)).length;
   $("favoritesButton").setAttribute("aria-pressed",String(favoritesOnly));
   $("favoritesButton").setAttribute("aria-label",favoritesOnly?"Show all Verifier resources":"Show saved resources only");
+}
+
+function balanceAppGrid(group){
+  const grid=group.querySelector(".app-grid");
+  if(!grid)return;
+  const count=grid.querySelectorAll(".app-card:not([hidden])").length;
+  grid.dataset.visibleCount=String(count);
+  const cards=[...grid.querySelectorAll(".app-card:not([hidden])")];
+  cards.forEach((card,index)=>{
+    card.classList.toggle("app-last-single",index===count-1);
+  });
 }
 
 function filterApps(){
@@ -293,6 +304,7 @@ function filterApps(){
 
   document.querySelectorAll(".app-group").forEach(group=>{
     group.hidden=![...group.querySelectorAll(".app-card")].some(card=>!card.hidden);
+    balanceAppGrid(group);
   });
 
   $("results").textContent=`${count} of ${APPS.length} Verifier resources shown${favoritesOnly?" · saved only":""}.`;
