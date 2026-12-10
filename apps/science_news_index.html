@@ -411,8 +411,9 @@ const DEFAULT_SETTINGS = {
   sources: DEFAULT_SOURCES
 };
 
-let settings = loadJSON(LS.settings, DEFAULT_SETTINGS);
-let allArticles = loadJSON(LS.cache, []).filter(a=>inferTopic((a.title||"")+" "+(a.descText||"")));
+const storedSettings = loadJSON(LS.settings, {});
+let settings = {...DEFAULT_SETTINGS,...(storedSettings && typeof storedSettings==="object" && !Array.isArray(storedSettings)?storedSettings:{})};
+let allArticles = [];
 let articles = allArticles.slice();
 let index = 0;
 let currentTopic = "all";
@@ -531,7 +532,7 @@ async function fetchRSS(source){
   return data.stories.filter(item=>{
     const label = String(item.source || "").toLowerCase();
     const configured = String(source.outlet || "").split("(")[0].trim().toLowerCase();
-    const topic = inferTopic([item.title || "", ...(item.topics || [])].join(" "));
+    const topic = inferTopic([item.title || "", item.description || "", ...(item.topics || [])].join(" "));
     return Boolean(topic) && ((configured && label.includes(configured)) || topic === source.topicHint);
   }).slice(0, settings.maxItemsPerFeed).map(item=>{
     const title = String(item.title || "Untitled report");
@@ -563,6 +564,7 @@ async function loadNews(){
   }
 
   if(!temp.length){
+    document.getElementById("last").textContent = allArticles.length ? "Saved edition · refresh unavailable" : "Edition unavailable · retry";
     if(!allArticles.length) showFallback();
     return;
   }
@@ -708,14 +710,11 @@ function showArticle(direction=1){
     card.style.display = "block";
   }
 
-  if(!articles.length){ document.getElementById("scienceMedia").hidden=true; showFallback(); card.style.opacity=1; card.style.transform="none"; return; }
+  if(!articles.length){ document.getElementById("scienceMedia").hidden=true; showFallback(); if(allArticles.length){titleEl.textContent="No matching scientific articles";descEl.textContent="Try All topics or clear the search and watchlist filters.";} card.style.opacity=1; card.style.transform="none"; return; }
 
-  card.style.opacity = 0;
-  card.style.transform = `translateX(${direction*34}px)`;
-
-  setTimeout(()=>{
+  {
     const a = articles[index];
-    if(!a)return;
+    if(!a){showFallback();return;}
     const media=document.getElementById("scienceMedia");media.replaceChildren();media.hidden=false;
     const fallback=()=>{media.textContent="Science News · Image unavailable"};
     const url=window.VerifierSafety?.safeURL(a.image||"");if(url&&url.startsWith("https:")){const img=document.createElement("img");img.alt="";img.loading="lazy";img.referrerPolicy="no-referrer";img.onerror=fallback;media.append(img);img.src=url}else fallback();
@@ -731,7 +730,7 @@ function showArticle(direction=1){
     metaEl.replaceChildren();for(const value of [a.outlet||"Source",topicLabel,a.pubDate?new Date(a.ts).toLocaleDateString():"",watch.match?watch.hits.slice(0,3).join(", "):""]){if(!value)continue;const chip=document.createElement("span");chip.className="chip";chip.textContent=value;metaEl.append(chip)}
     card.style.opacity = 1;
     card.style.transform = "translateX(0)";
-  }, 220);
+  }
 }
 
 /* =========================
@@ -946,7 +945,7 @@ function startAutoRefresh(){
 function maybeInitialRefresh(){
   const last = loadJSON(LS.lastFetch, 0);
   const ms = Math.max(5, settings.refreshMinutes) * 60 * 1000;
-  const stale = !last || (Date.now() - last) > ms;
+  const stale = !allArticles.length || !last || (Date.now() - last) > ms;
   if(stale) loadNews();
   document.getElementById("last").textContent = last ? fmtTime(last) : "—";
 }
@@ -1035,6 +1034,8 @@ document.addEventListener("visibilitychange", ()=>{
 /* =========================
    BOOT
    ========================= */
+const cachedArticles = loadJSON(LS.cache, []);
+allArticles = Array.isArray(cachedArticles) ? cachedArticles.filter(a=>a && typeof a.title==="string" && inferTopic(a.title+" "+(a.descText||"")+" "+(a.topic||""))) : [];
 applyAllFilters();
 showArticle(+1);
 startAutoRefresh();
