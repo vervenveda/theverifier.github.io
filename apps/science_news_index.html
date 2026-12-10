@@ -241,18 +241,53 @@ button:not(.secondary){background:#202724;color:#fff8e9;border:1px solid rgba(21
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 @media print{.tabs,.row,.controls,.skip-link,.toast{display:none!important}}
 </style>
+<style id="science-observatory">
+@media screen{
+body.science-desk{--bg:#48566b;--text:#fffefa;--muted:#e3e7ee;--card:#fffefa;--card2:#fffefa;--accent:#526c9b;--border:#000;--shadow:none;--maxw:1180px;background:#48566b;font:400 18px/1.6 Nunito,Arial,sans-serif}
+body.science-desk.light{background:#dce4ed;--text:#292929;--muted:#424e60}
+.science-desk .science-hero{background:#48566b;box-shadow:none;text-align:center;letter-spacing:0}
+.science-desk .science-hero .eyebrow{font:400 33px/1.2 Cinzel,Georgia,serif;color:#fffefa;text-align:center;margin:0 auto 12px}
+.science-desk .science-hero h1{font:400 clamp(38px,6vw,66px)/1.15 Cinzel,Georgia,serif}
+.science-desk .science-hero .deck,.science-desk .science-hero .sub{color:#fffefa;font:400 24px/1.5 Nunito,Arial,sans-serif}
+.science-desk #scienceNewsMain{box-sizing:border-box;width:calc(100% - 28px);max-width:1180px;background:#14243d;color:#fffefa;border:1px solid #000;border-radius:7px;padding:clamp(14px,3vw,33px)}
+.science-desk #scienceNewsMain :is(.card,.panel,.pill,.research-library){background:#fffefa;color:#292929;border:1px solid #000;border-radius:7px;box-shadow:none}
+.science-desk #scienceNewsMain :is(.desc,.note,.title,.chip,.pill input,.panel label){color:#292929;font-weight:400}
+.science-desk #scienceNewsMain .tabs{justify-content:center;flex-wrap:wrap;overflow:visible}
+.science-desk #scienceNewsMain :is(button,.tab,.library-grid a){background:#292929;color:#fffefa;border:1px solid #000;border-radius:7px;font:400 16px/1.4 Nunito,Arial,sans-serif;box-shadow:none;padding:10px 14px;text-decoration:none}
+.science-desk #scienceNewsMain .tab.active{background:#526c9b;outline:2px solid #c5d7f1}
+.science-desk #scienceNewsMain .row{justify-content:center}
+.science-desk #scienceNewsMain .card{padding:20px;overflow:hidden}
+.science-desk .science-media{aspect-ratio:16/9;max-height:420px;display:grid;place-items:center;background:#243c5d;color:#fffefa;border-radius:7px;margin-bottom:18px;overflow:hidden}
+.science-desk .science-media[hidden]{display:none}
+.science-desk .science-media img{width:100%;height:100%;object-fit:contain}
+.science-desk .research-library{padding:18px;margin-bottom:18px}
+.science-desk .research-library summary{cursor:pointer;font:400 24px/1.3 Cinzel,Georgia,serif}
+.science-desk .library-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.science-desk .library-grid article{display:flex;flex-direction:column;align-items:flex-start;padding:16px;background:#edf1f7;border:1px solid #000;border-radius:7px}
+.science-desk .library-grid h2{font:400 24px/1.3 Cinzel,Georgia,serif;margin:0}
+.science-desk .library-grid a{margin-top:auto}
+.science-desk #scienceNewsMain :is(select,textarea){box-sizing:border-box;background:#fffefa;color:#292929;font:400 16px Nunito,Arial,sans-serif}
+.science-desk #scienceNewsMain .panel a{color:#244c79}
+.science-desk #scienceNewsMain .chip{background:#e4eaf4;border-radius:7px}
+.science-desk #scienceNewsMain :is(button,a,input,summary,.card):focus-visible{outline:3px solid #c7a978;outline-offset:2px}
+.science-desk #vnvHeaderAutoPopulate :is(.vnv-header-home,.vnv-header-copy,.vnv-header-title){color:#fffefa!important}
+.science-desk:has(#vnvHeaderAutoPopulate .vnv-header-menu-button) #vnvEcosystemMenuButton{display:none!important}
+@media(max-width:720px){.science-desk .library-grid{grid-template-columns:1fr}.science-desk .science-hero .deck,.science-desk .science-hero .sub{font-size:18px}}
+}
+</style>
 </head>
-<body>
+<body class="science-desk">
 <a class="skip-link" href="#scienceNewsMain">Skip to Science News</a>
 <header class="science-hero">
   <p class="eyebrow">Verve N Veda</p>
   <h1>Science News</h1>
   <p class="deck">Science · Technology · AI Innovation</p>
-  <span class="sub">Current first-party Verifier headlines, watchlist signals, saved stories, trends, and read-aloud tools.</span>
+  <span class="sub">Explore scientific discoveries, open research, space exploration and emerging technologies.</span>
 </header>
 
 <main class="wrap" id="scienceNewsMain">
-  <div class="tabs" id="tabs">
+  <details class="research-library"><summary>Open Science Library · 8 resources</summary><p>Read research and reporting at the original source. Preprints are not necessarily peer reviewed; news summaries are not independent verification.</p><div class="library-grid"><article><h2>PLOS ONE</h2><p>Open-access journal</p><a href="https://journals.plos.org/plosone/" target="_blank" rel="noopener noreferrer">Explore source ↗</a></article><article><h2>PLOS Biology</h2><p>Open-access journal</p><a href="https://journals.plos.org/plosbiology/" target="_blank" rel="noopener noreferrer">Explore source ↗</a></article><article><h2>PubMed Central</h2><p>Free full-text archive</p><a href="https://pmc.ncbi.nlm.nih.gov/" target="_blank" rel="noopener noreferrer">Explore source ↗</a></article><article><h2>DOAJ</h2><p>Open-access journal index</p><a href="https://doaj.org/" target="_blank" rel="noopener noreferrer">Explore source ↗</a></article><article><h2>arXiv</h2><p>Preprints · not necessarily peer reviewed</p><a href="https://arxiv.org/" target="_blank" rel="noopener noreferrer">Explore source ↗</a></article><article><h2>NASA Science</h2><p>Mission and research news</p><a href="https://science.nasa.gov/science-news/" target="_blank" rel="noopener noreferrer">Explore source ↗</a></article><article><h2>ScienceDaily</h2><p>Research news</p><a href="https://www.sciencedaily.com/" target="_blank" rel="noopener noreferrer">Explore source ↗</a></article><article><h2>BBC Science & Environment</h2><p>Science journalism</p><a href="https://www.bbc.com/news/science_and_environment" target="_blank" rel="noopener noreferrer">Explore source ↗</a></article></div></details>
+<div class="tabs" id="tabs">
     <div class="tab active" data-topic="all">All</div>
     <div class="tab" data-topic="ai">AI</div>
     <div class="tab" data-topic="tech">Tech</div>
@@ -278,8 +313,8 @@ button:not(.secondary){background:#202724;color:#fff8e9;border:1px solid rgba(21
     </div>
   </div>
 
-  <div class="card" id="newsCard" role="button" aria-label="Open article">
-    <h2 class="title" id="title">Loading headlines…</h2>
+  <div class="card" id="newsCard" role="button" tabindex="0" aria-label="Open article">
+    <div id="scienceMedia" class="science-media" hidden></div><h2 class="title" id="title">Loading headlines…</h2>
     <p class="desc" id="desc"></p>
     <div class="meta" id="meta"></div>
   </div>
@@ -377,7 +412,7 @@ const DEFAULT_SETTINGS = {
 };
 
 let settings = loadJSON(LS.settings, DEFAULT_SETTINGS);
-let allArticles = loadJSON(LS.cache, []);
+let allArticles = loadJSON(LS.cache, []).filter(a=>inferTopic((a.title||"")+" "+(a.descText||"")));
 let articles = allArticles.slice();
 let index = 0;
 let currentTopic = "all";
@@ -435,11 +470,11 @@ const TOPIC_KEYWORDS = {
 function inferTopic(text){
   const t = normalizeText(text);
   // strong space first
-  for(const k of TOPIC_KEYWORDS.space){ if(t.includes(k)) return "space"; }
-  for(const k of TOPIC_KEYWORDS.ai){ if(t.includes(k)) return "ai"; }
-  for(const k of TOPIC_KEYWORDS.tech){ if(t.includes(k)) return "tech"; }
-  for(const k of TOPIC_KEYWORDS.science){ if(t.includes(k)) return "science"; }
-  return "science";
+  for(const k of TOPIC_KEYWORDS.space){ if(new RegExp("\\b"+k+"\\b","i").test(t)) return "space"; }
+  for(const k of TOPIC_KEYWORDS.ai){ if(new RegExp("\\b"+k+"\\b","i").test(t)) return "ai"; }
+  for(const k of TOPIC_KEYWORDS.tech){ if(new RegExp("\\b"+k+"\\b","i").test(t)) return "tech"; }
+  for(const k of TOPIC_KEYWORDS.science){ if(new RegExp("\\b"+k+"\\b","i").test(t)) return "science"; }
+  return "";
 }
 
 /* =========================
@@ -497,7 +532,7 @@ async function fetchRSS(source){
     const label = String(item.source || "").toLowerCase();
     const configured = String(source.outlet || "").split("(")[0].trim().toLowerCase();
     const topic = inferTopic([item.title || "", ...(item.topics || [])].join(" "));
-    return (configured && label.includes(configured)) || topic === source.topicHint;
+    return Boolean(topic) && ((configured && label.includes(configured)) || topic === source.topicHint);
   }).slice(0, settings.maxItemsPerFeed).map(item=>{
     const title = String(item.title || "Untitled report");
     const descText = String(item.description || "").slice(0,520);
@@ -507,12 +542,14 @@ async function fetchRSS(source){
       link: item.link || "", pubDate,
       ts: Number(item.pubMs) || Date.parse(pubDate) || Date.now(),
       outlet: item.source || source.outlet || "Published edition",
-      topic: inferTopic(title + " " + descText)
+      image: item.image || "",
+      topic: inferTopic(title + " " + descText + " " + (item.topics||[]).join(" "))
     };
   });
 }
 
 async function loadNews(){
+  sharedEditionRequest = null;
   const sources = (settings.sources && settings.sources.length) ? settings.sources : DEFAULT_SOURCES;
 
   const temp = [];
@@ -671,13 +708,17 @@ function showArticle(direction=1){
     card.style.display = "block";
   }
 
-  if(!articles.length){ showFallback(); return; }
+  if(!articles.length){ document.getElementById("scienceMedia").hidden=true; showFallback(); card.style.opacity=1; card.style.transform="none"; return; }
 
   card.style.opacity = 0;
   card.style.transform = `translateX(${direction*34}px)`;
 
   setTimeout(()=>{
     const a = articles[index];
+    if(!a)return;
+    const media=document.getElementById("scienceMedia");media.replaceChildren();media.hidden=false;
+    const fallback=()=>{media.textContent="Science News · Image unavailable"};
+    const url=window.VerifierSafety?.safeURL(a.image||"");if(url&&url.startsWith("https:")){const img=document.createElement("img");img.alt="";img.loading="lazy";img.referrerPolicy="no-referrer";img.onerror=fallback;media.append(img);img.src=url}else fallback();
     titleEl.textContent = a.title;
     descEl.textContent = a.descText || "";
 
@@ -687,13 +728,7 @@ function showArticle(direction=1){
       a.topic === "tech" ? "Tech" :
       a.topic === "space" ? "Space" : "Science";
 
-    metaEl.innerHTML = `
-      <span class="chip">${a.outlet || "Source"}</span>
-      <span class="chip dim">${topicLabel}</span>
-      ${a.pubDate ? `<span class="chip dim">${new Date(a.ts).toLocaleDateString([], {month:"short", day:"2-digit"})}</span>` : ""}
-      ${watch.match ? `<span class="chip">🔥 ${watch.hits.slice(0,3).join(", ")}</span>` : ""}
-    `;
-
+    metaEl.replaceChildren();for(const value of [a.outlet||"Source",topicLabel,a.pubDate?new Date(a.ts).toLocaleDateString():"",watch.match?watch.hits.slice(0,3).join(", "):""]){if(!value)continue;const chip=document.createElement("span");chip.className="chip";chip.textContent=value;metaEl.append(chip)}
     card.style.opacity = 1;
     card.style.transform = "translateX(0)";
   }, 220);
@@ -932,6 +967,7 @@ document.getElementById("newsCard").addEventListener("click", ()=>{
   if(safeLink) window.open(safeLink, "_blank", "noopener,noreferrer");
 });
 
+document.getElementById("newsCard").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();e.currentTarget.click()}});
 document.getElementById("refreshNow").onclick = loadNews;
 
 document.getElementById("q").addEventListener("input", ()=>{
@@ -1006,5 +1042,29 @@ maybeInitialRefresh();
 </script>
 <script src="../assets/verifier-newsroom-shell.js?v=1" defer data-newsroom-title="Science News"></script>
 <script src="https://vervenveda.com/assets/vnv-ecosystem-toolbar.js"></script>
+<script>
+/* Ensure the existing language selector is embedded, even with a cached header engine. */
+(()=>{
+  let scheduled=false;
+  function reconcile(){
+    scheduled=false;
+    const header=document.getElementById("vnvHeaderAutoPopulate");
+    const inner=header?.querySelector(".vnv-header-inner");
+    const menu=inner?.querySelector(".vnv-header-menu-button");
+    if(!inner||!menu)return;
+    let slot=inner.querySelector("[data-vnv-language-slot]");
+    let changed=false;
+    if(!slot){slot=document.createElement("div");slot.className="vnv-header-language";slot.setAttribute("data-vnv-language-slot","");slot.setAttribute("data-i18n-ignore","");slot.setAttribute("role","group");slot.setAttribute("aria-label","Page translation tools");inner.insertBefore(slot,menu);changed=true;}
+    if(!slot.hasAttribute("data-vnv-compact-translation")){slot.setAttribute("data-vnv-compact-translation","");changed=true;}
+    const control=document.getElementById("vnv-language-switch");
+    if(control&&control.parentElement!==slot){const old=control.parentElement;slot.append(control);if(old?.id==="vnv-language-rail"&&!old.children.length)old.remove();changed=true;}
+    if(changed)document.dispatchEvent(new Event("vnv:header-ready"));
+  }
+  const schedule=()=>{if(!scheduled){scheduled=true;requestAnimationFrame(reconcile);}};
+  const observer=new MutationObserver(records=>{if(records.some(r=>[...r.addedNodes].some(n=>n.nodeType===1&&(n.matches?.("#vnvHeaderAutoPopulate,#vnv-language-switch,[data-vnv-language-slot]")||n.querySelector?.("#vnvHeaderAutoPopulate,#vnv-language-switch,[data-vnv-language-slot]")))))schedule();});
+  observer.observe(document.body,{childList:true,subtree:true});schedule();
+  window.addEventListener("pagehide",()=>observer.disconnect(),{once:true});
+})();
+</script>
 </body>
 </html>
