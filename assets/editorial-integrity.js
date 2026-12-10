@@ -259,3 +259,16 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", apply, { once: true });
   else apply();
 })();
+
+/* VER-FA02A: editorial-only shell bootstrap; independent of evidence processing. */
+(()=>{
+  const boot=()=>{
+    if(!document.querySelector("#app #commentList")||!document.getElementById("articleModal"))return;
+    if(document.querySelector("script[data-verifier-editorial-shell]"))return;
+    const script=document.createElement("script");
+    script.dataset.verifierEditorialShell="1";
+    script.src=new URL("../assets/verifier-editorial-shell.js?v=1",location.href).href;
+    document.head.append(script);
+  };
+  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",boot,{once:true});else boot();
+})();
