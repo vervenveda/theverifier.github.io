@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T15:34:35.642034Z",
+  "generatedAt": "2026-12-10T16:43:42.563964Z",
   "method": "Dedicated education publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
-    "edweek",
+    "ala",
     "bbc-education",
-    "inside-higher-ed",
+    "edweek",
     "guardian-education",
-    "ala"
+    "inside-higher-ed"
   ],
   "storyCount": 83,
   "stories": [
@@ -1399,6 +1399,28 @@
       "verificationStatus": "discovered"
     },
     {
+      "id": "ala:https://www.ala.org/news/2026/12/ala-releases-free-stem-program-guide-early-learners-and-selects-25-libraries-year-stem",
+      "title": "ALA releases free STEM program guide for early learners and selects 25 libraries for A Year of STEM kits",
+      "description": "",
+      "link": "https://www.ala.org/news/2026/12/ala-releases-free-stem-program-guide-early-learners-and-selects-25-libraries-year-stem",
+      "image": "",
+      "pubDate": "December 10, 2026",
+      "pubMs": 0,
+      "sourceId": "ala",
+      "source": "American Library Association",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.ala.org/",
+      "verificationStatus": "discovered"
+    },
+    {
       "id": "ala:https://www.ala.org/news/2026/12/updated-introduction-field-knowledge-organization",
       "title": "An updated introduction to the field of Knowledge Organization",
       "description": "",
@@ -1815,28 +1837,6 @@
       "sourceType": "research institution",
       "sourceHomepage": "https://www.ala.org/",
       "verificationStatus": "discovered"
-    },
-    {
-      "id": "ala:https://www.ala.org/news/2026/11/aasl-commends-talk-about-books-tab",
-      "title": "AASL Commends Talk About Books (TAB)",
-      "description": "",
-      "link": "https://www.ala.org/news/2026/11/aasl-commends-talk-about-books-tab",
-      "image": "",
-      "pubDate": "",
-      "pubMs": 0,
-      "sourceId": "ala",
-      "source": "American Library Association",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "research institution",
-      "sourceHomepage": "https://www.ala.org/",
-      "verificationStatus": "discovered"
     }
   ],
   "sourceHealth": [
@@ -1847,8 +1847,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T15:34:33.144046Z",
-      "elapsedMs": 218
+      "checkedAt": "2026-12-10T16:43:38.631553Z",
+      "elapsedMs": 600
     },
     {
       "id": "bbc-education",
@@ -1857,8 +1857,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T15:34:34.655120Z",
-      "elapsedMs": 232
+      "checkedAt": "2026-12-10T16:43:41.691497Z",
+      "elapsedMs": 316
     },
     {
       "id": "edweek",
@@ -1867,8 +1867,8 @@
       "ok": true,
       "count": 18,
       "error": "",
-      "checkedAt": "2026-12-10T15:34:34.887142Z",
-      "elapsedMs": 386
+      "checkedAt": "2026-12-10T16:43:42.007249Z",
+      "elapsedMs": 83
     },
     {
       "id": "inside-higher-ed",
@@ -1877,8 +1877,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-10T15:34:35.272777Z",
-      "elapsedMs": 70
+      "checkedAt": "2026-12-10T16:43:42.089825Z",
+      "elapsedMs": 66
     },
     {
       "id": "guardian-education",
@@ -1887,8 +1887,8 @@
       "ok": true,
       "count": 16,
       "error": "",
-      "checkedAt": "2026-12-10T15:34:35.342379Z",
-      "elapsedMs": 114
+      "checkedAt": "2026-12-10T16:43:42.155987Z",
+      "elapsedMs": 207
     }
   ]
 }

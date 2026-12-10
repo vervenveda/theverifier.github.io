@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T15:34:35.642034Z",
+  "generatedAt": "2026-12-10T16:43:42.563964Z",
   "method": "Dedicated specialist publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -11,6 +11,28 @@
   ],
   "storyCount": 67,
   "stories": [
+    {
+      "id": "nasa:https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
+      "title": "Replica Spacesuit at Embassy of Italy",
+      "description": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event, formalizing Italy’s role in supporting NASA’s Moon Base […]",
+      "link": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
+      "image": "",
+      "pubDate": "2026-12-10T16:12:40Z",
+      "pubMs": 1796919160000,
+      "sourceId": "nasa",
+      "source": "NASA",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.nasa.gov/",
+      "verificationStatus": "discovered"
+    },
     {
       "id": "nasa:https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
       "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
@@ -386,6 +408,28 @@
       "verificationStatus": "discovered"
     },
     {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-04041-8",
+      "title": "This ‘immortal’ jellyfish can escape death — now biologists know how",
+      "description": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04041-8 A tiny jellyfish that can return to a youthful state might offer clues about how to reverse ageing.",
+      "link": "https://www.nature.com/articles/d41586-026-04041-8",
+      "image": "",
+      "pubDate": "2026-12-10T00:00:00Z",
+      "pubMs": 1796860800000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
       "id": "nature-ai:https://www.nature.com/articles/d41586-026-03855-w",
       "title": "Know your Santa Claws from your ski jumps? Take Nature ’s festive science quiz",
       "description": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03855-w Test your knowledge of astronomical disguises, champion robots, knitting conundrums and more!",
@@ -412,6 +456,50 @@
       "title": "Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
       "description": "Nature, Published online: 10 December 2026; doi:10.1038/s41586-026-11471-x Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
       "link": "https://www.nature.com/articles/s41586-026-11471-x",
+      "image": "",
+      "pubDate": "2026-12-10T00:00:00Z",
+      "pubMs": 1796860800000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-04030-x",
+      "title": "What the world’s fastest growing bacteria are teaching biologists about evolution",
+      "description": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04030-x Bacteria growing continuously in specialized vessels have become remarkably fast at cell replication.",
+      "link": "https://www.nature.com/articles/d41586-026-04030-x",
+      "image": "",
+      "pubDate": "2026-12-10T00:00:00Z",
+      "pubMs": 1796860800000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-04042-7",
+      "title": "New AlphaFold model maps hidden chemical signals in cells",
+      "description": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04042-7 The tool predicts the activity of ‘kinase’ enzymes and could be a component of a future virtual cell.",
+      "link": "https://www.nature.com/articles/d41586-026-04042-7",
       "image": "",
       "pubDate": "2026-12-10T00:00:00Z",
       "pubMs": 1796860800000,
@@ -569,28 +657,6 @@
       "image": "",
       "pubDate": "2026-12-09T19:26:45Z",
       "pubMs": 1796844405000,
-      "sourceId": "nasa",
-      "source": "NASA",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "research institution",
-      "sourceHomepage": "https://www.nasa.gov/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nasa:https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
-      "title": "A Colorful View from the International Space Station",
-      "description": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet changes over time. In combination with NASA-developed technologies, these observations provide the foundation needed […]",
-      "link": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
-      "image": "",
-      "pubDate": "2026-12-09T18:50:48Z",
-      "pubMs": 1796842248000,
       "sourceId": "nasa",
       "source": "NASA",
       "region": "Global / Specialized",
@@ -1112,72 +1178,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "nature-ai:https://www.nature.com/articles/d41586-026-04004-z",
-      "title": "Sperm ‘scissors’ help explain why mitochondria don’t have dad’s DNA",
-      "description": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-04004-z A newfound enzyme snips open the mitochondrial genome in fruit-fly sperm, paving the way for dominance of maternal DNA.",
-      "link": "https://www.nature.com/articles/d41586-026-04004-z",
-      "image": "",
-      "pubDate": "2026-12-09T00:00:00Z",
-      "pubMs": 1796774400000,
-      "sourceId": "nature-ai",
-      "source": "Nature Research",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.nature.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nature-ai:https://www.nature.com/articles/d41586-026-03688-7",
-      "title": "Breakthrough in self-assembly process could usher in next-generation displays",
-      "description": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03688-7 The record has been broken for the smallest LEDs that can be assembled to form an electronic display using an approach called solder-driven fluidic self-assembly.",
-      "link": "https://www.nature.com/articles/d41586-026-03688-7",
-      "image": "",
-      "pubDate": "2026-12-09T00:00:00Z",
-      "pubMs": 1796774400000,
-      "sourceId": "nature-ai",
-      "source": "Nature Research",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.nature.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nature-ai:https://www.nature.com/articles/d41586-026-03997-x",
-      "title": "The Milky Way is blowing ‘superbubbles’ — vast map pinpoints dozens of them",
-      "description": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03997-x Massive cavities play a part in shaping our galaxy and dictating where stars form.",
-      "link": "https://www.nature.com/articles/d41586-026-03997-x",
-      "image": "",
-      "pubDate": "2026-12-09T00:00:00Z",
-      "pubMs": 1796774400000,
-      "sourceId": "nature-ai",
-      "source": "Nature Research",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.nature.com/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "bbc-science:https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
       "title": "Why are data centres such a big deal in Scotland?",
       "description": "At least 21 huge data centres are planned in Scotland, causing significant concern for campaigners.",
@@ -1494,8 +1494,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-10T15:34:33.687965Z",
-      "elapsedMs": 95
+      "checkedAt": "2026-12-10T16:43:39.349477Z",
+      "elapsedMs": 112
     },
     {
       "id": "nature-ai",
@@ -1504,8 +1504,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T15:34:33.782539Z",
-      "elapsedMs": 83
+      "checkedAt": "2026-12-10T16:43:39.462072Z",
+      "elapsedMs": 1526
     },
     {
       "id": "bbc-science",
@@ -1514,8 +1514,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T15:34:33.865704Z",
-      "elapsedMs": 151
+      "checkedAt": "2026-12-10T16:43:40.988486Z",
+      "elapsedMs": 174
     },
     {
       "id": "sciencedaily",
@@ -1524,8 +1524,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T15:34:35.456632Z",
-      "elapsedMs": 184
+      "checkedAt": "2026-12-10T16:43:42.363206Z",
+      "elapsedMs": 199
     }
   ]
 }
