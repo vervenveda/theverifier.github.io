@@ -76,7 +76,7 @@ jobs:
               assert entry.get('beat'), f"Editorial column missing beat: {entry.get('title')}"
               assert entry.get('description'), f"Editorial column missing description: {entry.get('title')}"
 
-                    manifest = json.loads((root / 'mentor-manifest.json').read_text(encoding='utf-8'))
+          manifest = json.loads((root / 'mentor-manifest.json').read_text(encoding='utf-8'))
           resource_ids = {r.get('id') for r in manifest.get('resources', [])}
           for required_id in ['daily-top-30','global-source-directory','young-readers-newsroom']:
               assert required_id in resource_ids, f'Mentor manifest missing {required_id}'
@@ -112,7 +112,7 @@ jobs:
           hardened_pages = [
               root / 'apps' / entry['file']
               for entry in newsroom_entries
-              if entry.get('hardened') is True
+              if entry.get('hardened') is True and entry.get('id') != 'ultimate-news'
           ]
           assert hardened_pages, 'No hardened newsroom surfaces declared in canonical newsroom directory'
           for path in hardened_pages:
@@ -180,6 +180,17 @@ jobs:
           assert 'verifier-editorial-columns.json' in home_controller, 'Homepage controller must own editorial directory loading'
           assert 'const OUTLETS=' not in home_controller, 'Dead OUTLETS catalog must not return'
           assert 'const COLUMNS=[' not in home_controller, 'Homepage controller must not embed editorial columns'
+          excluded = {'news-ticker', 'interactive-live-dashboard', 'ultimate-news'}
+          assert excluded <= set(newsroom_ids)
+          assert len(set(newsroom_ids) - excluded) == 19
+          assert '!["news-ticker","interactive-live-dashboard","ultimate-news"].includes(entry.id)' in home_controller
+          assert re.search(r'<strong id="appStat">\s*19\s*</strong>', home)
+          assert 'id="directory-feature"' not in home
+          legacy = (root / 'apps' / 'Interactive_Live_ News_ Dashboard_index.html').read_text(encoding='utf-8')
+          assert 'location.replace("interactive_news_index.html")' in legacy and 'href="interactive_news_index.html"' in legacy
+          assert 'verifier-newsroom-shell.js' in interactive
+          assert 'function balanceAppGrid(' in home_controller
+          assert 'data-visible-count' in (root / 'assets' / 'verifier-home.css').read_text(encoding='utf-8')
 
           editorial_layer = (root / 'assets' / 'editorial-integrity.js').read_text(encoding='utf-8')
           assert 'Editorial / Opinion' in editorial_layer
@@ -218,6 +229,9 @@ jobs:
           assert len(public_html) >= 42, f'Expected complete Verifier public HTML inventory, found {len(public_html)}'
           for page in public_html:
               text = page.read_text(encoding='utf-8')
+              if page == root / 'apps' / 'ultimate_news_index.html':
+                  assert 'location.replace("../index.html#apps")' in text and 'href="../index.html#apps"' in text, 'Retired Directory must redirect to Newsroom Desks'
+                  continue
               assert 'vnv-ecosystem-toolbar.js' in text, f'{page} missing official ecosystem toolbar'
           for page in sorted((root / 'columns').glob('*.html')):
               text = page.read_text(encoding='utf-8')
