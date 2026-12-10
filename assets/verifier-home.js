@@ -49,7 +49,7 @@ async function loadNewsroomDirectory(){
   const entries=Array.isArray(directory.entries)?directory.entries:[];
   const seenIds=new Set(),seenFiles=new Set();
   APPS=entries
-    .filter(entry=>entry&&entry.id&&entry.file&&!["news-ticker","interactive-live-dashboard","ultimate-news"].includes(entry.id))
+    .filter(entry=>entry&&entry.id&&entry.file&&!["news-ticker","interactive-live-dashboard","ultimate-news","plera-search","portfolio"].includes(entry.id))
     .sort((a,b)=>(Number(a.order)||999)-(Number(b.order)||999))
     .filter(entry=>{
       if(seenIds.has(entry.id)||seenFiles.has(entry.file))return false;

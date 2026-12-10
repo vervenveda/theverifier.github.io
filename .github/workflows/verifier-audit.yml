@@ -180,11 +180,11 @@ jobs:
           assert 'verifier-editorial-columns.json' in home_controller, 'Homepage controller must own editorial directory loading'
           assert 'const OUTLETS=' not in home_controller, 'Dead OUTLETS catalog must not return'
           assert 'const COLUMNS=[' not in home_controller, 'Homepage controller must not embed editorial columns'
-          excluded = {'news-ticker', 'interactive-live-dashboard', 'ultimate-news'}
+          excluded = {'news-ticker', 'interactive-live-dashboard', 'ultimate-news', 'plera-search', 'portfolio'}
           assert excluded <= set(newsroom_ids)
-          assert len(set(newsroom_ids) - excluded) == 19
-          assert '!["news-ticker","interactive-live-dashboard","ultimate-news"].includes(entry.id)' in home_controller
-          assert re.search(r'<strong id="appStat">\s*19\s*</strong>', home)
+          assert len(set(newsroom_ids) - excluded) == 17
+          assert '!["news-ticker","interactive-live-dashboard","ultimate-news","plera-search","portfolio"].includes(entry.id)' in home_controller
+          assert re.search(r'<strong id="appStat">\s*17\s*</strong>', home)
           assert 'id="directory-feature"' not in home
           legacy = (root / 'apps' / 'Interactive_Live_ News_ Dashboard_index.html').read_text(encoding='utf-8')
           assert 'location.replace("interactive_news_index.html")' in legacy and 'href="interactive_news_index.html"' in legacy
