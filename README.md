@@ -191,6 +191,11 @@ Public documentation is intentionally limited to information appropriate for vis
 
 Responsible reports concerning accessibility, accuracy, broken links, source problems, or security should use the issue or contact process designated by the project owner.
 
+## Development workflow records
+
+- [December 10, 2026 — Verifier modernization checkpoint](docs/workflows/VER-20261210-MODERNIZATION.md): design standards, component ownership, application progress, merge ledger and outstanding acceptance checks.
+- [December 2, 2026 — Translator workflow checkpoint](docs/workflows/TR-03D5C-20261202.md): earlier translation integration record.
+
 ## Automated Integrity Checks
 
 The repository includes an integrity workflow that checks, among other things:
