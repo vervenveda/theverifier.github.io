@@ -111,3 +111,39 @@ body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#arti
 body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) #articleModal .verifier-evidence-addendum :is(.evidence-status,.evidence-dates,.source-note,.editorial-note){font-size:16px}
 @media(max-width:555px){body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) #app{padding:14px}body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) #commentList li{padding:14px}body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) #articleModal{padding:18px}}
 @media print{body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal){background:#fff;color:#292929}body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) #app{background:#fff;color:#292929;border:0}body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) #articleModal{background:#fff;color:#292929;box-shadow:none}}
+
+/* VER-FA01F — first newsroom landing-page palette cohort; screen-only, scoped to existing page contracts. */
+@media screen{
+body:has(#directoryGroups):has(#directoryFilters){background:#60606f;color:#fffefa}
+body:has(#directoryGroups):has(#directoryFilters) > .hero{background:#60606f;color:#fffefa}
+body:has(#directoryGroups):has(#directoryFilters) > .hero :is(.eyebrow,.deck,.visual-note){color:#fffefa}
+body:has(#directoryGroups):has(#directoryFilters) .main{background:#0c1d35;border:1px solid #000;border-radius:7px;padding:clamp(18px,4vw,44px);margin-block:24px}
+body:has(#directoryGroups):has(#directoryFilters) :is(.directory-head p,.group-title p,.status,.kicker){color:#fffefa}
+body:has(#directoryGroups):has(#directoryFilters) :is(.news-card,.philosophy-card,.search-box){background:#fffefa;color:#292929;border:1px solid #000;border-radius:7px;box-shadow:none}
+body:has(#directoryGroups):has(#directoryFilters) :is(.news-card p,.philosophy-card span,.search-box input){color:#292929}
+body:has(#directoryGroups):has(#directoryFilters) :is(.btn,.filter-btn,.card-actions a,.editorial-door a){background:#292929;color:#fffefa;border:1px solid #000;border-radius:7px}
+body:has(#directoryGroups):has(#directoryFilters) .filter-btn[aria-pressed=true]{outline:2px solid #c7a978;outline-offset:2px}
+body:has(#directoryGroups):has(#directoryFilters) :is(.editorial-door,footer){background:#0c1d35;color:#fffefa}
+body:has(#worldWireMain):has(#healthPanel){background:#60606f;color:#fffefa;color-scheme:light}
+body:has(#worldWireMain):has(#healthPanel) .wrap{background:#0c1d35;border:1px solid #000;border-radius:7px;margin-block:24px}
+body:has(#worldWireMain):has(#healthPanel) .mast{background:#60606f;border-radius:7px;padding-inline:14px}
+body:has(#worldWireMain):has(#healthPanel) .mast :is(h1,.eyebrow,.sub,.date){color:#fffefa}
+body:has(#worldWireMain):has(#healthPanel) :is(.article,.toolbar,.health,.health-card,.notice,.footer,.empty){background:#fffefa;color:#292929;border:1px solid #000;border-radius:7px;box-shadow:none}
+body:has(#worldWireMain):has(#healthPanel) :is(.article h2,.article p,.source,.meta,.toolbar label,.toolbar .toggle,.health summary,.health-name,.health-meta,.footer summary){color:#292929}
+body:has(#worldWireMain):has(#healthPanel) :is(.controls input,.controls select){background:#fffefa;color:#292929;border:1px solid #000}
+body:has(#worldWireMain):has(#healthPanel) :is(.controls button,.utility button,.actions button,.actions a){background:#292929;color:#fffefa;border:1px solid #000;border-radius:7px;font-weight:400}
+body:has(#worldWireMain):has(#healthPanel) .actions button[aria-pressed=true]{outline:2px solid #b99352;outline-offset:2px}
+body:has(#worldWireMain):has(#healthPanel) :is(.status,.status strong){color:#fffefa}
+body:has(iframe[title="The Verifier Home"]):has(.app-container){background:#60606f;color:#fffefa;font:400 18px/1.6 Nunito,Arial,sans-serif}
+body:has(iframe[title="The Verifier Home"]):has(.app-container) > header h1{font:400 clamp(33px,5vw,55px)/1.2 Cinzel,Georgia,serif;color:#fffefa}
+body:has(iframe[title="The Verifier Home"]):has(.app-container) .app-container{background:#0c1d35;border:1px solid #000;border-radius:7px;padding:7px;box-sizing:border-box}
+body:has(main.wrap > .card):has(header .actions):not(:has(#commentList)){background:#60606f;color:#fffefa;font:400 18px/1.65 Nunito,Arial,sans-serif}
+body:has(main.wrap > .card):has(header .actions):not(:has(#commentList)) > header{background:#60606f;color:#fffefa}
+body:has(main.wrap > .card):has(header .actions):not(:has(#commentList)) > header :is(h1,p,.kicker){color:#fffefa}
+body:has(main.wrap > .card):has(header .actions):not(:has(#commentList)) > header h1{font:400 clamp(33px,5vw,66px)/1.15 Cinzel,Georgia,serif}
+body:has(main.wrap > .card):has(header .actions):not(:has(#commentList)) > main.wrap{background:#0c1d35;border:1px solid #000;border-radius:7px;padding:clamp(16px,3vw,33px);box-sizing:border-box}
+body:has(main.wrap > .card):has(header .actions):not(:has(#commentList)) main .card{background:#fffefa;color:#292929;border:1px solid #000;border-radius:7px;box-shadow:none}
+body:has(main.wrap > .card):has(header .actions):not(:has(#commentList)) main .card :is(h2,h3){font:400 24px/1.35 Cinzel,Georgia,serif;color:#292929}
+body:has(main.wrap > .card):has(header .actions):not(:has(#commentList)) :is(.btn){background:#292929;color:#fffefa;border:1px solid #000;border-radius:7px;font-weight:400}
+body:has(main.wrap > .card):has(header .actions):not(:has(#commentList)) :is(main > .small,footer){color:#fffefa;font-size:16px}
+}
