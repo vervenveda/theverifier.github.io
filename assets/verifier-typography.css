@@ -12,7 +12,7 @@
 }
 
 .verifier-home{
-  font-family:"Brandon Grotesque","Nunito","Avenir Next",Avenir,Arial,sans-serif;
+  font-family:"Nunito","Brandon Grotesque","Avenir Next",Avenir,Arial,sans-serif;
   font-size:var(--verifier-body-size);
   font-weight:400;
 }
@@ -81,3 +81,5 @@
   .verifier-home .heading h2{font-size:33px}
   .verifier-home .hero .lead{font-size:24px}
 }
+
+.verifier-home main :is(h1,h2,h3,.eyebrow,.kicker,.group-heading) {font-family:Cinzel,Georgia,serif;font-weight:444}
