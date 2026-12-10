@@ -12,38 +12,107 @@
 <script src="../assets/verifier-local-cloud.js"></script>
 <link rel="stylesheet" href="../assets/verifier-typography.css" data-verifier-typography="55-33-24">
 <script src="../assets/verifier-news-data.js"></script>
+<style id="education-editorial-design">
+@media screen{
+body.education-desk{--bg:#65585b;--card:#fffefa;--ink:#292929;--muted:#4f4848;--line:#000;--chip:#eee4d8;--radius:7px;background:var(--bg);color:#fffefa;font-family:Nunito,Arial,sans-serif}
+body.education-desk[data-theme="dark"]{--bg:#352a30;--card:#fffefa;--ink:#292929;--muted:#4f4848;--line:#000;--chip:#eee4d8}
+.education-desk .education-hero{background:var(--bg);text-align:center;padding:44px 18px}
+.education-desk .education-hero .head{display:block;text-align:center}
+.education-desk .education-hero .eyebrow{font:400 33px/1.2 Cinzel,Georgia,serif;color:#fffefa}
+.education-desk .education-hero h1{font:400 clamp(38px,6vw,66px)/1.15 Cinzel,Georgia,serif}
+.education-desk .education-hero p{font:400 24px/1.5 Nunito,Arial,sans-serif;color:#fffefa;margin:12px auto;max-width:800px}
+.education-desk .wrap{box-sizing:border-box;width:calc(100% - 28px);max-width:1180px;background:#462e3b;border:1px solid #000;border-radius:7px;padding:clamp(14px,3vw,33px)}
+.education-desk .head-actions,.education-desk .status{justify-content:center}
+.education-desk .wrap .btn{background:#292929;color:#fffefa;border:1px solid #000;border-radius:7px;padding:9px 14px;font:400 16px/1.4 Nunito,Arial,sans-serif;text-decoration:none}
+.education-desk .notice,.education-desk .chip{background:#fffefa;color:#292929;border:1px solid #000;border-radius:7px;font-size:16px}
+.education-desk .toolbar :is(input,select){min-width:0;border-radius:7px;font-size:16px}
+.education-desk .edu-section-title{text-align:center;color:#fffefa;font:400 33px/1.3 Cinzel,Georgia,serif}
+.education-desk #eduGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.education-desk .edu-card{display:flex;flex-direction:column;min-width:0;border:1px solid #000;border-radius:7px;background:#fffefa;color:#292929;overflow:hidden}
+.education-desk .edu-card:last-child:nth-child(odd){grid-column:1/-1;width:calc((100% - 16px)/2);justify-self:center}
+.education-desk .edu-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.education-desk .edu-card-body{display:flex;flex:1;flex-direction:column;align-items:flex-start;gap:12px;padding:20px;overflow-wrap:anywhere}
+.education-desk .edu-card-body h3{font:400 24px/1.3 Cinzel,Georgia,serif;margin:0}
+.education-desk .edu-card-body p{font-size:16px;margin:0}
+.education-desk .edu-card-body button{margin-top:auto}
+.education-desk #eduMore{margin:18px auto}
+.education-desk .edu-empty{grid-column:1/-1;text-align:center}
+.education-desk #eduDialog{width:min(1080px,calc(100% - 28px));max-height:90vh;overflow:auto;background:#fffefa;color:#292929;border:1px solid #000;border-radius:7px;padding:24px}
+.education-desk #eduDialog::backdrop{background:#151019bb}
+.education-desk .reader{min-height:0;box-shadow:none;color:#292929}
+.education-desk .reader .actions :is(a,button),.education-desk .row b,.education-desk .row small,.education-desk .empty{font-size:16px}
+.education-desk .panels{grid-template-columns:1fr}
+.education-desk .panel{color:#292929;border-radius:7px}
+.education-desk .panel summary{font:400 24px/1.4 Cinzel,Georgia,serif;cursor:pointer}
+.education-desk .panel textarea{background:#fffefa;color:#292929;margin-top:12px}
+@media(max-width:720px){.education-desk #eduGrid{grid-template-columns:1fr}.education-desk .edu-card:last-child:nth-child(odd){width:100%}.education-desk .education-hero p{font-size:18px}}
+}
+@media print{body.edu-print *{visibility:hidden!important}body.edu-print #eduDialog,body.edu-print #reader,body.edu-print #reader *,body.edu-print .edu-disclosure{visibility:visible!important}body.edu-print #eduDialog{position:absolute;inset:0;width:100%;max-height:none;overflow:visible;background:white;color:black;border:0}body.edu-print #eduDialog .nav{display:none}}
+</style>
 </head>
-<body>
-<header><div class="head"><div><h1>Education News</h1><p>Schools · higher education · policy · research</p></div><div class="head-actions"><button class="btn primary" id="refresh" type="button">Refresh</button><button class="btn" id="theme" type="button">Dark</button><button class="btn" id="fontDown" type="button">A−</button><button class="btn" id="fontUp" type="button">A+</button></div></div></header>
+<body class="education-desk">
+<header class="education-hero"><div class="head"><div><p class="eyebrow">Verve N Veda</p><h1>Education News</h1><p>Schools · higher education · policy · research</p><p class="edu-deck">Explore learning, educational discovery, public policy and the future of teaching.</p></div><div class="head-actions"><button class="btn primary" id="refresh" type="button">Refresh</button><button class="btn" id="theme" type="button">Dark</button><button class="btn" id="fontDown" type="button">A−</button><button class="btn" id="fontUp" type="button">A+</button></div></div></header>
 <main class="wrap">
 <div class="notice"><strong>Source rule:</strong> article text and URLs arrive from external feeds and are treated as untrusted data. Headlines are discovery material, not automatic verification.</div>
-<section class="toolbar"><input id="search" type="search" placeholder="Search education reporting…" aria-label="Search education reporting"><select id="category"><option value="all">All education</option><option value="schools">Schools</option><option value="higher">Higher education</option><option value="policy">Policy</option><option value="general">General</option></select><select id="keywordMode" aria-label="Keyword filter mode"><option value="highlight">Highlight watchlist</option><option value="only">Watchlist matches only</option></select></section>
+<section class="toolbar"><input id="search" type="search" placeholder="Search education reporting…" aria-label="Search education reporting"><select id="category"><option value="all">All education</option><option value="schools">Schools</option><option value="higher">Higher education</option><option value="policy">Policy</option><option value="general">General</option><option value="events">Future-dated items</option></select><select id="keywordMode" aria-label="Keyword filter mode"><option value="highlight">Highlight watchlist</option><option value="only">Watchlist matches only</option></select></section>
 <div class="status"><span class="chip" id="feedStatus">Feeds: starting</span><span class="chip" id="count">0 stories</span><span class="chip" id="position">0 / 0</span></div>
-<section class="reader" id="reader" aria-live="polite"><h2>Loading education news…</h2><p>Checking configured source feeds.</p></section>
+<section aria-label="Education headlines"><h2 class="edu-section-title">Latest Education Reporting</h2><div id="eduGrid"></div><button type="button" class="btn" id="eduMore" hidden>Show more stories</button></section><dialog id="eduDialog" aria-label="Education article summary"><div class="nav"><button class="btn" id="eduClose" type="button">Close ×</button><button class="btn" id="eduPrint" type="button">Print summary</button></div><p class="edu-disclosure">Publisher summary · not a full article or independent verification.</p><section class="reader" id="reader" aria-live="polite"><h2>Loading education news…</h2><p>Checking configured source feeds.</p></section>
 <div class="nav"><button class="btn" id="prev" type="button">← Previous</button><button class="btn" id="read" type="button">Read Aloud</button><button class="btn" id="save" type="button">Save Locally</button><button class="btn" id="next" type="button">Next →</button></div>
-<section class="panels"><div class="panel"><h2>Watchlist</h2><textarea id="keywords" placeholder="teacher pay, curriculum, student debt, school safety, AI tutoring"></textarea><div class="nav"><button class="btn" id="saveKeywords" type="button">Save Watchlist</button><label><input id="notify" type="checkbox"> Desktop alerts while open</label></div><div class="list" id="alerts"></div></div><div class="panel"><h2>Education Favorites</h2><div class="list" id="favorites"></div></div></section>
+</dialog><section class="panels"><details class="panel"><summary>Watchlist</summary><textarea id="keywords" placeholder="teacher pay, curriculum, student debt, school safety, AI tutoring"></textarea><div class="nav"><button class="btn" id="saveKeywords" type="button">Save Watchlist</button><label><input id="notify" type="checkbox"> Desktop alerts while open</label></div><div class="list" id="alerts"></div></details><details class="panel"><summary>Education Favorites</summary><div class="list" id="favorites"></div></details></section>
 </main>
 <script>
 (() => {
 "use strict";
-const editionReader=window.VerifierNewsData.createSourceReader();let editionStamp="";
-const S=window.VerifierSafety,C=window.VerifierLocalCloud;if(!S||!C)return;const $=id=>document.getElementById(id);const cache=S.safeStorage("verifier-education-v3");
-const SOURCES=[
- {id:"bbc-education",name:"BBC Education",url:"https://feeds.bbci.co.uk/news/education/rss.xml"},
- {id:"edweek",name:"Education Week",url:"https://www.edweek.org/index.rss"},
- {id:"inside-higher-ed",name:"Inside Higher Ed",url:"https://www.insidehighered.com/rss.xml"},
- {id:"guardian-education",name:"The Guardian Education",url:"https://www.theguardian.com/education/rss"}
-];
+let editionStamp="",request=0,limit=12;
+const S=window.VerifierSafety,C=window.VerifierLocalCloud;if(!S||!C)return;const $=id=>document.getElementById(id);const cache=S.safeStorage("verifier-education-v4");
+const SOURCE_IDS=new Set(["edweek","bbc-education","inside-higher-ed","guardian-education","ala"]);
 const DEFAULT_KEYWORDS=["teacher","curriculum","school safety","student debt","artificial intelligence","special education"];
 let all=[],filtered=[],index=0,settings={theme:"light",font:17,keywords:DEFAULT_KEYWORDS,keywordMode:"highlight",notify:false};
 function categorize(text){const t=String(text||"").toLowerCase();const has=a=>a.some(x=>t.includes(x));if(has(["university","college","campus","tuition","faculty","higher education","student debt"]))return"higher";if(has(["department of education","legislation","bill","policy","supreme court","voucher","regulation","funding","standards"]))return"policy";if(has(["school","teacher","classroom","district","principal","student","kindergarten","high school","school board"]))return"schools";return"general"}
 function matches(a){const text=`${a.title} ${a.description} ${a.source}`.toLowerCase();return(settings.keywords||[]).filter(k=>text.includes(String(k).toLowerCase()))}
-async function fetchSource(src){try{const edition=await editionReader.read(src);editionStamp=edition.generatedAt;return edition.stories.slice(0,15).map(x=>{const a=S.normalizeArticle(x,{name:x.source,category:"Education"});return{...a,id:x.id,sourceId:x.sourceId,educationCategory:categorize(`${a.title} ${a.description}`)}})}catch(error){console.warn("Education source unavailable",src.name,error.message);return[]}}
-function dateMs(a){const n=Date.parse(a.pubDate||"");return Number.isFinite(n)?n:0}
-function applyFilters(){const q=$("search").value.trim().toLowerCase(),cat=$("category").value,mode=$("keywordMode").value;filtered=all.filter(a=>(cat==="all"||a.educationCategory===cat)&&(!q||`${a.title} ${a.description} ${a.source}`.toLowerCase().includes(q))&&(mode!=="only"||matches(a).length));filtered.sort((a,b)=>dateMs(b)-dateMs(a));if(index>=filtered.length)index=0;renderReader();$("count").textContent=`${filtered.length} stories`;renderAlerts()}
+function dateMs(a){const n=Date.parse(a.pubDate||"");return Number.isFinite(n)&&n<=Date.now()?n:0}
+function applyFilters(){const q=$("search").value.trim().toLowerCase(),cat=$("category").value,mode=$("keywordMode").value;filtered=all.filter(a=>(cat==="events"?a.futureDate:!a.futureDate&&(cat==="all"||a.educationCategory===cat))&&(!q||`${a.title} ${a.description} ${a.source}`.toLowerCase().includes(q))&&(mode!=="only"||matches(a).length));filtered.sort((a,b)=>dateMs(b)-dateMs(a));index=0;limit=12;renderGrid();renderReader();$("count").textContent=`${filtered.length} stories`;renderAlerts()}
 function external(label,url){const a=document.createElement("a");a.className="btn";a.textContent=label;return S.externalLink(a,url)?a:null}
 function renderReader(){const root=$("reader");root.replaceChildren();if(!filtered.length){const h=document.createElement("h2");h.textContent="No stories match the current view.";const p=document.createElement("p");p.textContent="Clear filters or refresh the feeds.";root.append(h,p);$("position").textContent="0 / 0";return}const a=filtered[index];const meta=document.createElement("div");meta.className="status";[a.educationCategory,a.source,a.pubDate?new Date(a.pubDate).toLocaleString():"Undated"].forEach(v=>{const c=document.createElement("span");c.className="chip";c.textContent=v;meta.append(c)});matches(a).slice(0,5).forEach(v=>{const c=document.createElement("span");c.className="chip";c.textContent=`Watch: ${v}`;meta.append(c)});const h=document.createElement("h2");h.textContent=a.title;const p=document.createElement("p");p.textContent=(a.description||"No source summary supplied.").slice(0,800);const actions=document.createElement("div");actions.className="actions";const open=external("Open Original ↗",a.link);if(open)actions.append(open);const compare=external("Compare Coverage ↗",`https://news.google.com/search?q=${encodeURIComponent(`"${a.title}"`)}`);if(compare)actions.append(compare);root.append(meta,h,p,actions);$("position").textContent=`${index+1} / ${filtered.length}`}
-async function refresh(force=true){$("feedStatus").textContent="Feeds: loading";const saved=cache.get("cache",null);if(saved?.items?.length&&!force){all=saved.items;applyFilters()}editionReader.reset();const res=await Promise.allSettled(SOURCES.map(fetchSource));const fresh=res.flatMap(r=>r.status==="fulfilled"?r.value:[]);if(fresh.length){const seen=new Set();all=fresh.filter(a=>{const k=`${a.link}::${a.title}`;if(seen.has(k))return false;seen.add(k);return true});cache.set("cache",{savedAt:Date.now(),items:all});$("feedStatus").textContent=`Published edition · ${new Date(editionStamp).toLocaleString()} · ${res.filter(r=>r.status==="fulfilled"&&r.value.length).length}/${SOURCES.length} sources`;applyFilters();notifyNewMatches()}else if(saved?.items?.length){all=saved.items;$("feedStatus").textContent="Feeds: cache fallback";applyFilters()}else{$("feedStatus").textContent="Feeds: unavailable";all=[];applyFilters()}}
+function normalizeEdition(items,stamp){
+ const seen=new Set(),cutoff=Date.parse(stamp)||Date.now();
+ return (Array.isArray(items)?items:[]).flatMap(x=>{
+  if(!x||!SOURCE_IDS.has(x.sourceId)||!x.title)return [];
+  const a=S.normalizeArticle(x,{name:x.source,category:"Education"});
+  if(!a.link||seen.has(a.link))return [];seen.add(a.link);
+  return [{...a,id:x.id,sourceId:x.sourceId,educationCategory:categorize(a.title+" "+a.description),futureDate:Date.parse(a.pubDate)>cutoff}];
+ });
+}
+async function refresh(force=true){
+ const id=++request; $("feedStatus").textContent="Loading education edition…";
+ const saved=cache.get("cache",null);
+ if(!force&&saved?.items?.length){all=normalizeEdition(saved.items,saved.stamp);applyFilters()}
+ try{
+  const response=await fetch("../data/generated/education.json",{cache:"no-store"});
+  if(!response.ok)throw Error("Edition unavailable");
+  const data=await response.json();if(data.schemaVersion!==1||!Array.isArray(data.stories))throw Error("Invalid edition");
+  const fresh=normalizeEdition(data.stories,data.generatedAt);
+  if(id!==request)return;if(!fresh.length)throw Error("Empty education edition");
+  all=fresh;editionStamp=data.generatedAt;cache.set("cache",{items:all,stamp:editionStamp});
+  $("feedStatus").textContent="Published edition · "+new Date(editionStamp).toLocaleString()+" · "+new Set(all.map(a=>a.sourceId)).size+" publishers";
+  applyFilters();try{notifyNewMatches()}catch(e){console.warn("Notifications unavailable",e)}
+ }catch(error){if(id!==request)return;if(!all.length&&saved?.items?.length)all=normalizeEdition(saved.items,saved.stamp);$("feedStatus").textContent=all.length?"Saved education edition · refresh unavailable":"Edition unavailable · retry";applyFilters()}
+}
+function renderGrid(){
+ const root=$("eduGrid");root.replaceChildren();
+ for(const [i,a] of filtered.slice(0,limit).entries()){
+  const card=document.createElement("article");card.className="edu-card";
+  const url=S.safeURL(a.image||"");if(url){const img=document.createElement("img");img.alt="";img.loading="lazy";img.referrerPolicy="no-referrer";img.onerror=()=>img.remove();img.src=url;card.append(img)}
+  const body=document.createElement("div");body.className="edu-card-body";
+  for(const [tag,value] of [["p",a.futureDate?"Future-dated item":a.educationCategory],["h3",a.title],["p",[a.source,a.pubDate?new Date(a.pubDate).toLocaleDateString():"Undated"].join(" · ")],["p",a.description||"No source summary supplied."]]){const el=document.createElement(tag);el.textContent=value;body.append(el)}
+  const open=document.createElement("button");open.className="btn";open.type="button";open.textContent="Read summary";open.onclick=()=>{index=i;renderReader();$("eduDialog").showModal()};body.append(open);card.append(body);root.append(card)
+ }
+ if(!filtered.length){const p=document.createElement("p");p.className="edu-empty";p.textContent="No stories match this view. Clear filters or refresh.";root.append(p)}
+ $("eduMore").hidden=filtered.length<=limit;
+}
+$("eduMore").onclick=()=>{limit+=12;renderGrid()};
+$("eduClose").onclick=()=>$("eduDialog").close();
+$("eduPrint").onclick=()=>{document.body.classList.add("edu-print");try{window.print()}finally{document.body.classList.remove("edu-print")}};
 async function renderFavorites(){const rows=(await C.listSaved()).filter(a=>a.category==="Education"||a.educationCategory);const box=$("favorites");box.replaceChildren();if(!rows.length){const d=document.createElement("div");d.className="empty";d.textContent="No education favorites saved yet.";box.append(d);return}rows.slice(0,40).forEach(a=>{const row=document.createElement("div");row.className="row";const b=document.createElement("b");b.textContent=a.title;const s=document.createElement("small");s.textContent=a.source||"Source";const acts=document.createElement("div");acts.className="actions";const open=external("Open ↗",a.link);if(open)acts.append(open);row.append(b,s,acts);box.append(row)})}
 function current(){return filtered[index]||null}
 async function saveCurrent(){const a=current();if(!a)return;await C.saveStory({...a,category:"Education"});$("save").textContent="Saved";setTimeout(()=>$("save").textContent="Save Locally",1200);renderFavorites()}
@@ -51,8 +120,8 @@ function renderAlerts(){const box=$("alerts");box.replaceChildren();const hits=a
 function notifyNewMatches(){if(!settings.notify||!("Notification"in window)||Notification.permission!=="granted")return;const hits=all.filter(a=>matches(a).length);if(hits.length)new Notification("The Verifier · Education Watchlist",{body:`${hits.length} current stories match your education watchlist.`})}
 async function saveSettings(){settings.keywords=$("keywords").value.split(/[\n,]+/).map(x=>x.trim().toLowerCase()).filter(Boolean).slice(0,60);settings.keywordMode=$("keywordMode").value;settings.notify=$("notify").checked;await C.setPreference("educationSettings",settings);if(settings.notify&&("Notification"in window)&&Notification.permission==="default")Notification.requestPermission().catch(()=>{});applyFilters()}
 async function loadSettings(){const stored=await C.getPreference("educationSettings",null);if(stored&&typeof stored==="object")settings={...settings,...stored};$("keywords").value=(settings.keywords||[]).join(", ");$("keywordMode").value=settings.keywordMode||"highlight";$("notify").checked=!!settings.notify;applyAppearance()}
-function applyAppearance(){document.body.dataset.theme=settings.theme||"light";document.documentElement.style.setProperty("--fs",`${Math.max(14,Math.min(24,Number(settings.font)||17))}px`);$("theme").textContent=settings.theme==="dark"?"Light":"Dark"}
-$("prev").addEventListener("click",()=>{if(filtered.length){index=(index-1+filtered.length)%filtered.length;renderReader()}});$("next").addEventListener("click",()=>{if(filtered.length){index=(index+1)%filtered.length;renderReader()}});$("read").addEventListener("click",()=>{const a=current();if(!a||!("speechSynthesis"in window))return;speechSynthesis.cancel();speechSynthesis.speak(new SpeechSynthesisUtterance(`${a.title}. ${a.description||""}`))});$("save").addEventListener("click",saveCurrent);$("refresh").addEventListener("click",()=>refresh(true));$("search").addEventListener("input",applyFilters);$("category").addEventListener("change",applyFilters);$("keywordMode").addEventListener("change",()=>{settings.keywordMode=$("keywordMode").value;applyFilters()});$("saveKeywords").addEventListener("click",saveSettings);$("theme").addEventListener("click",async()=>{settings.theme=settings.theme==="dark"?"light":"dark";await C.setPreference("educationSettings",settings);applyAppearance()});$("fontDown").addEventListener("click",async()=>{settings.font=Math.max(14,(Number(settings.font)||17)-1);await C.setPreference("educationSettings",settings);applyAppearance()});$("fontUp").addEventListener("click",async()=>{settings.font=Math.min(24,(Number(settings.font)||17)+1);await C.setPreference("educationSettings",settings);applyAppearance()});(async()=>{await loadSettings();await renderFavorites();await refresh(false)})();
+function applyAppearance(){document.body.dataset.theme=settings.theme||"light";document.documentElement.style.setProperty("--fs",`${Math.max(16,Math.min(24,Number(settings.font)||17))}px`);$("theme").textContent=settings.theme==="dark"?"Light":"Dark"}
+$("prev").addEventListener("click",()=>{if(filtered.length){index=(index-1+filtered.length)%filtered.length;renderReader()}});$("next").addEventListener("click",()=>{if(filtered.length){index=(index+1)%filtered.length;renderReader()}});$("read").addEventListener("click",()=>{const a=current();if(!a||!("speechSynthesis"in window))return;speechSynthesis.cancel();speechSynthesis.speak(new SpeechSynthesisUtterance(`${a.title}. ${a.description||""}`))});$("save").addEventListener("click",saveCurrent);$("refresh").addEventListener("click",()=>refresh(true));$("search").addEventListener("input",applyFilters);$("category").addEventListener("change",applyFilters);$("keywordMode").addEventListener("change",()=>{settings.keywordMode=$("keywordMode").value;applyFilters()});$("saveKeywords").addEventListener("click",saveSettings);$("theme").addEventListener("click",async()=>{settings.theme=settings.theme==="dark"?"light":"dark";await C.setPreference("educationSettings",settings);applyAppearance()});$("fontDown").addEventListener("click",async()=>{settings.font=Math.max(16,(Number(settings.font)||17)-1);await C.setPreference("educationSettings",settings);applyAppearance()});$("fontUp").addEventListener("click",async()=>{settings.font=Math.min(24,(Number(settings.font)||17)+1);await C.setPreference("educationSettings",settings);applyAppearance()});(async()=>{await loadSettings();await renderFavorites();await refresh(false)})();
 })();
 </script>
 

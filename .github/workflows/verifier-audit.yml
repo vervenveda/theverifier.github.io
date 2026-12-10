@@ -262,6 +262,9 @@ jobs:
           python -m unittest discover -s scripts -p 'test_science_edition.py' -v
           node --test scripts/test_science_topics.cjs
 
+      - name: Education edition regression tests
+        run: python -m unittest discover -s scripts -p 'test_education_edition.py' -v
+
       - name: Syntax-check Python feed builder
         run: python -m py_compile scripts/build_news_feed.py
 
