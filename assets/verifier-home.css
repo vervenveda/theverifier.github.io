@@ -1483,3 +1483,23 @@ body.verifier-home {
 @media screen and (min-width:621px) and (max-width:900px){
 .verifier-home #apps .app-grid:is([data-visible-count="1"],[data-visible-count="3"],[data-visible-count="5"]) .app-last-single{grid-column:1/-1;width:calc((100% - 14px)/2);justify-self:center}
 }
+
+/* VER-FA04A — signature quotation gallery and editorial principles. */
+.verifier-home main > #quotes{background:#292929;color:#fffefa;border-block:1px solid #bca77c;padding:clamp(44px,7vw,88px) 0}
+.verifier-home #quotes .quote-gallery-shell{max-width:1180px;text-align:center}
+.verifier-home #quotes .quote-gallery-kicker{color:#d8c59e;font:400 24px/1.4 Cinzel,Georgia,serif;letter-spacing:.08em;text-transform:none;margin:0 auto 24px}
+.verifier-home #quotes .quote-stage{display:grid;place-items:center;min-height:300px;padding:24px 12px;box-sizing:border-box}
+.verifier-home #quotes .quote-stage blockquote{font:400 clamp(30px,4vw,44px)/1.45 Cinzel,Georgia,serif;color:#fffefa;max-width:1000px;margin:0 auto;overflow-wrap:anywhere}
+.verifier-home #quotes #quoteText{display:block}
+.verifier-home #quotes .quote-stage cite{display:block;color:#d8c59e;font:400 22px/1.5 Nunito,Arial,sans-serif;margin:24px auto 4px;font-style:normal}
+.verifier-home #quotes .quote-source{display:block;color:#fffefa;font:400 16px/1.55 Nunito,Arial,sans-serif}
+.verifier-home #quotes .quote-controls{justify-content:center;gap:10px;flex-wrap:wrap;margin:22px auto 0}
+.verifier-home #quotes .quote-control{background:#fffefa;color:#292929;border:1px solid #292929;border-radius:7px;min-width:44px;min-height:44px;padding:8px 14px;font:400 16px Nunito,Arial,sans-serif}
+.verifier-home #quotes .quote-control:is(:hover,:focus-visible){background:#e8dcc4;color:#292929;outline:2px solid #d8c59e;outline-offset:2px}
+.verifier-home #quotes .quote-count{color:#fffefa;font-size:16px}
+.verifier-home main > #standards{background:#60606f;color:#fffefa;padding-block:clamp(44px,6vw,77px)}
+.verifier-home #standards .principles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;max-width:1180px;margin:0 auto;align-items:stretch}
+.verifier-home #standards .principles article{box-sizing:border-box;display:flex;flex-direction:column;gap:14px;text-align:center;background:#fffefa;color:#292929;border:1px solid #292929;border-radius:7px;padding:26px 22px;box-shadow:none}
+.verifier-home #standards .principles strong{font:400 24px/1.35 Cinzel,Georgia,serif;color:#292929}
+.verifier-home #standards .principles p{font:400 18px/1.65 Nunito,Arial,sans-serif;color:#292929;margin:0}
+@media(max-width:820px){.verifier-home #standards .principles{grid-template-columns:1fr}.verifier-home #quotes .quote-stage{min-height:260px}.verifier-home #quotes .quote-stage blockquote{font-size:clamp(26px,6vw,33px)}}
