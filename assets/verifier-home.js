@@ -220,11 +220,16 @@ function syncCounts(){
 }
 
 function renderTrail(){
-  $("networkTrail").innerHTML=orderedSites().map(site=>{
-    const current=site.repo===CURRENT_SITE;
-    const building=site.status==="building";
-    return `<a class="trail-link ${current?"active":""} ${building?"building":""}" href="${escapeHTML(site.url)}" ${current?'aria-current="page"':'target="_blank" rel="noopener noreferrer"'} aria-label="${escapeHTML(site.title)}${building?", still developing":""}">${escapeHTML(site.title)}</a>`;
-  }).join("");
+  const host=$("networkTrail");
+  host.replaceChildren();
+  for(const app of APPS){
+    if(!app.title||!app.file||!/^[-\w .]+\.html$/i.test(app.file))continue;
+    const link=document.createElement("a");
+    link.className="trail-link";
+    link.href=appUrl(app);
+    link.textContent=app.title;
+    host.append(link);
+  }
 }
 
 function buildCategory(){
@@ -416,10 +421,10 @@ async function initialize(){
   updateClock();
   setInterval(updateClock,1000);
   await loadNewsroomDirectory();
+  renderTrail();
   await loadEditorialColumns();
   await loadCanonicalSites();
   syncCounts();
-  renderTrail();
   buildCategory();
   renderApps();
   renderColumns();
