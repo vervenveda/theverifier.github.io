@@ -13,7 +13,7 @@ const rules=[
 const labels=Object.freeze(Object.fromEntries([...rules.map(([id,label])=>[id,label]),["science","General Science"],["context","Science Context"]]));
 function classify(title,description){
  title=String(title||"");description=String(description||"");
- if(/\b(author correction|publisher correction|retraction|editorial|quiz|opinion|invites media|awards?\s+.{0,60}contract|education|kindergarten|reopen|tax rebates?|call off talks|training program|career)\b/i.test(title))return "context";
+ if(/\b(author correction|publisher correction|retraction|editorial|quiz|opinion|invites media|awards?\s+.{0,60}contract|education|digital learning|kindergarten|reopen|tax rebates?|call off talks|training program|career)\b/i.test(title))return "context";
  for(const [id,,re] of rules)if(re.test(title))return id;
  for(const [id,,re] of rules)if(re.test(description))return id;
  return /\b(scientists?|scientific|research|discovery|experiment|study|studies)\b/i.test(title)?"science":"context";
