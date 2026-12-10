@@ -1378,3 +1378,22 @@ body.verifier-home {
   .verifier-home main > .section .heading :is(h2,p,.kicker) {color:#111}
   .verifier-home .hero:after {display:none}
 }
+
+/* VER-FA01B: local presentation, canonical shared engines remain unchanged. */
+.verifier-home {--sans:Nunito,"Brandon Grotesque",Arial,sans-serif;--serif:Cinzel,Georgia,serif;--verifier-button:#292929}
+.verifier-home > .header-time {padding:12px 12px 10px;gap:5px}
+.verifier-home .breadcrumb-shell .breadcrumb {grid-template-columns:minmax(0,1fr)}
+.verifier-home .breadcrumb-shell .network-trail {width:100%;padding:8px 0;gap:7px;overflow-x:auto;justify-content:flex-start}
+.verifier-home .network-trail .trail-link {background:#292929;color:#fffefa;border:1px solid #000;border-radius:7px;font-weight:400;min-height:36px}
+.verifier-home :is(main,footer,.drawer-overlay) :is(button,.btn,.open,.copy,.directory-feature-link,.top-button,.menu-link,.category,.briefing-card a) {background:#292929!important;color:#fffefa!important;border:1px solid #000!important;border-radius:7px!important}
+.verifier-home :is(main,footer,.drawer-overlay) :is(button,.btn,.open,.copy,.directory-feature-link,.top-button,.menu-link,.category,.briefing-card a):hover {background:#414141!important;color:#fffefa!important}
+.verifier-home :is(main,footer,.drawer-overlay) :is(button,.btn,.open,.copy,.directory-feature-link,.top-button,.menu-link,.category,.briefing-card a):focus-visible {outline:3px solid #c7a978;outline-offset:2px}
+.verifier-home .section#columns .category :is(strong,span,small),.verifier-home .section#columns .category:after {color:#fffefa}
+.verifier-home :is(.site-card.current,.directory-feature,.drawer,.section#columns .category-grid,.hero .stat) {border:1px solid #000}
+.verifier-home #vnvHeaderAutoPopulate .vnv-header-actions:empty {display:none!important}
+.verifier-home #vnvHeaderAutoPopulate {background:#0c1d35!important;color:#fffefa!important}
+.verifier-home #vnvHeaderAutoPopulate .vnv-header-home {color:#fffefa!important}
+.verifier-home #vnvHeaderAutoPopulate .vnv-header-logo {background:#292929;color:#fffefa}
+.verifier-home #vnvHeaderAutoPopulate .vnv-header-menu-button {background:#292929!important;color:#fffefa!important}
+.verifier-home #vnvEnrichedMenuOverlay[data-open="true"] {z-index:2147483000!important}
+.verifier-home #vnvEcosystemUtilityDock > :is(a,button),.verifier-home #vnvEcosystemDockToggle {background:#292929!important;color:#fffefa!important;border:1px solid #000!important}
