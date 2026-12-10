@@ -26,5 +26,17 @@ class HomepageStartupTests(unittest.TestCase):
         self.assertIn(f'1 / {len(json.loads("[" + bank.group(1) + "]"))}', self.html)
         self.assertLess(self.html.index('id="quotes"'), self.html.index('id="standards"'))
 
+    def test_first_paint_chrome(self):
+        self.assertLess(self.html.index('data-verifier-chrome-first-paint'), self.html.index('</head>'))
+        self.assertLess(self.html.index('verifier-chrome-v3.js?v='), self.html.index('vnv-language.js?v='))
+        chrome = (ROOT / "assets/verifier-chrome-v3.js").read_text(encoding="utf-8")
+        self.assertIn("link[data-verifier-chrome-first-paint]", chrome)
+        css = (ROOT / "assets/verifier-chrome-first-paint.css").read_text(encoding="utf-8")
+        import json
+        block = re.search(r'style\.textContent=\n(.*?);\ndocument\.head\.append', chrome, re.S)
+        self.assertIsNotNone(block)
+        for line in block.group(1).splitlines():
+            self.assertIn(json.loads(line.strip().removesuffix("+")), css)
+
 if __name__ == "__main__":
     unittest.main()

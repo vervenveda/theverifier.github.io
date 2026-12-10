@@ -3,6 +3,7 @@
 "use strict";
 if(window.self!==window.top||window.__verifierChromeV3)return;
 window.__verifierChromeV3=true;
+if(!document.querySelector('link[data-verifier-chrome-first-paint]')){
 const style=document.createElement("style");
 style.id="verifier-chrome-v3";
 style.textContent=
@@ -15,6 +16,7 @@ style.textContent=
 "body:has(#vnvHeaderAutoPopulate .vnv-header-menu-button) #vnvEcosystemMenuButton{display:none!important}"+
 "@media(max-width:1000px){#vnvHeaderAutoPopulate .vnv-header-inner{grid-template-columns:33px minmax(0,1fr) 33px!important;padding-inline:7px!important}#vnvHeaderAutoPopulate .vnv-header-copy{display:none!important}}";
 document.head.append(style);
+}
 function isSupport(el){
  const label=(el.textContent||"").trim().replace(/\s+/g," ").toLowerCase();
  const href=el.getAttribute("href")||"";
@@ -42,6 +44,7 @@ function reconcile(){
 const schedule=()=>{if(!queued){queued=true;requestAnimationFrame(reconcile)}};
 const observer=new MutationObserver(records=>{if(records.some(r=>r.target.closest?.("#vnvHeaderAutoPopulate")||[...r.addedNodes].some(n=>n.nodeType===1&&(n.matches?.("#vnvHeaderAutoPopulate,#vnv-language-switch")||n.querySelector?.("#vnvHeaderAutoPopulate,#vnv-language-switch")))))schedule()});
 observer.observe(document.body,{childList:true,subtree:true});
-schedule();
-window.addEventListener("pagehide",()=>observer.disconnect(),{once:true});
+reconcile();
+window.addEventListener("pagehide",()=>observer.disconnect());
+window.addEventListener("pageshow",event=>{if(event.persisted){observer.observe(document.body,{childList:true,subtree:true});reconcile()}});
 })();

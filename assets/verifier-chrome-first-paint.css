@@ -1,0 +1,9 @@
+/* Exact canonical Verifier reconciliation rules, available before first paint. */
+#vnvHeaderAutoPopulate .vnv-header-inner{display:grid!important;grid-template-columns:minmax(33px,1fr) minmax(0,max-content) minmax(33px,1fr)!important;grid-template-rows:auto!important;align-items:center!important;gap:7px!important;min-height:43px!important;padding:5px 11px!important}
+#vnvHeaderAutoPopulate .vnv-header-home{grid-column:1!important;grid-row:1!important;justify-self:start!important;color:#fffefa!important}
+#vnvHeaderAutoPopulate :is(.vnv-header-copy,.vnv-header-title){color:#fffefa!important;-webkit-text-fill-color:#fffefa!important}
+#vnvHeaderAutoPopulate [data-vnv-language-slot]{grid-column:2!important;grid-row:1!important;justify-self:center!important;min-width:0!important;max-width:100%!important}
+#vnvHeaderAutoPopulate .vnv-header-menu-button{grid-column:3!important;grid-row:1!important;justify-self:end!important}
+#vnvHeaderAutoPopulate .vnv-header-actions:empty,#vnvHeaderAutoPopulate [data-verifier-header-support]{display:none!important}
+body:has(#vnvHeaderAutoPopulate .vnv-header-menu-button) #vnvEcosystemMenuButton{display:none!important}
+@media(max-width:1000px){#vnvHeaderAutoPopulate .vnv-header-inner{grid-template-columns:33px minmax(0,1fr) 33px!important;padding-inline:7px!important}#vnvHeaderAutoPopulate .vnv-header-copy{display:none!important}}
