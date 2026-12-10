@@ -2,7 +2,7 @@
    Caches same-origin application code and stable directory data.
    Generated news JSON is deliberately network-first and is NOT cache-first here;
    user editions/history live in IndexedDB through the Local Browser Cloud. */
-const CACHE_NAME = "the-verifier-shell-v5";
+const CACHE_NAME = "the-verifier-shell-v6";
 const NEWSROOM_DIRECTORY = "./data/verifier-newsroom-directory.json";
 const SHELL = [
   "./",
@@ -14,7 +14,10 @@ const SHELL = [
   "./assets/verifier-local-cloud.js",
   "./assets/verifier-news-data.js",
   "./data/sources.json",
-  NEWSROOM_DIRECTORY
+  NEWSROOM_DIRECTORY,
+  "./data/verifier-editorial-columns.json",
+  "./assets/verifier-home.js?v=ver-fa01d",
+  "./assets/verifier-home.css?v=ver-fa01d"
 ];
 
 async function newsroomOfflineShell() {
