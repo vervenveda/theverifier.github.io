@@ -83,3 +83,31 @@
 }
 
 .verifier-home main :is(h1,h2,h3,.eyebrow,.kicker,.group-heading) {font-family:Cinzel,Georgia,serif;font-weight:444}
+
+/* VER-FA01E — editorial-only reading surfaces. All 18 columns already load this stylesheet.
+   Match the editorial integrity script and existing app/list/modal structure; no article or JS changes. */
+body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal){background:#60606f;color:#fffefa;margin:0;padding:clamp(14px,3vw,33px);min-height:100vh;font:400 18px/1.65 Nunito,Arial,sans-serif}
+body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) > h1{font:400 clamp(33px,5vw,55px)/1.15 Cinzel,Georgia,serif;color:#fffefa;margin:14px auto 7px}
+body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) > .subtitle{color:#fffefa;font:400 18px/1.5 Nunito,Arial,sans-serif;margin:0 auto 24px}
+body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) #app{box-sizing:border-box;width:100%;max-width:960px;margin:0 auto 33px;background:#0c1d35;color:#fffefa;border:1px solid #000;border-radius:7px;padding:clamp(14px,3vw,33px);box-shadow:none}
+body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) #app :is(label,.search-row){color:#fffefa;font:400 16px/1.5 Nunito,Arial,sans-serif}
+body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) #app :is(input,select){box-sizing:border-box;max-width:100%;min-height:40px;background:#fffefa;color:#292929;border:1px solid #000;border-radius:7px;padding:7px 11px;font:400 16px/1.4 Nunito,Arial,sans-serif;color-scheme:light}
+body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) #commentList{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:11px}
+body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) #commentList li{background:#fffefa;color:#292929;border:1px solid #000;border-radius:7px;margin:0;padding:18px 20px;box-shadow:none;overflow-wrap:anywhere}
+body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) #commentList li:hover{background:#f0eee8;box-shadow:none;border-color:#c7a978}
+body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) #commentList .comment-title{color:#292929;font:400 24px/1.3 Cinzel,Georgia,serif}
+body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) #commentList :is(.comment-meta,.comment-body){color:#292929;font:400 16px/1.6 Nunito,Arial,sans-serif}
+body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) #articleModal{box-sizing:border-box;background:#fffefa;color:#292929;border:1px solid #000;border-radius:7px}
+body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) #articleModal .modal-title{color:#292929;font:400 24px/1.3 Cinzel,Georgia,serif}
+body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) #articleModal .modal-meta{color:#292929;font:400 16px/1.5 Nunito,Arial,sans-serif}
+body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) #articleModal .modal-body{color:#292929;font:400 18px/1.75 Nunito,Arial,sans-serif;overflow-wrap:anywhere}
+body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) :is(#app,#articleModal) :is(button,.open-link-btn){background:#292929;color:#fffefa;border:1px solid #000;border-radius:7px;font:400 16px/1.4 Nunito,Arial,sans-serif}
+body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) :is(#app,#articleModal) :is(button,.open-link-btn):hover{background:#414141;color:#fffefa}
+body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) #articleModal .modal-close-btn{min-width:33px;min-height:33px;padding:0}
+body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) :is(#app,#articleModal) :is(a,button,input,select,li):focus-visible{outline:3px solid #c7a978;outline-offset:2px}
+body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) .verifier-editorial-integrity{box-sizing:border-box;max-width:960px;margin:0 auto 18px;background:#fffefa;color:#292929;border:1px solid #c7a978;border-radius:7px;font:400 16px/1.55 Nunito,Arial,sans-serif}
+body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) .verifier-editorial-integrity :is(strong,small,a){color:#292929;font-size:16px;font-weight:400}
+body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) #articleModal :is(.verifier-editorial-modal-note,.verifier-evidence-addendum){font-size:16px;line-height:1.55}
+body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) #articleModal .verifier-evidence-addendum :is(.evidence-status,.evidence-dates,.source-note,.editorial-note){font-size:16px}
+@media(max-width:555px){body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) #app{padding:14px}body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) #commentList li{padding:14px}body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) #articleModal{padding:18px}}
+@media print{body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal){background:#fff;color:#292929}body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) #app{background:#fff;color:#292929;border:0}body:has(script[src*="editorial-integrity.js"]):has(#app #commentList):has(#articleModal) #articleModal{background:#fff;color:#292929;box-shadow:none}}
