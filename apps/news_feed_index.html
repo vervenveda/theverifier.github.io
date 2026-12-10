@@ -43,6 +43,12 @@ body.verifier-research-feed #vnvHeaderAutoPopulate .vnv-header-language{grid-col
 body.verifier-research-feed #vnvHeaderAutoPopulate .vnv-header-menu-button{grid-column:3;grid-row:1;justify-self:end}
 @media(max-width:650px){.research-feed-hero .research-eyebrow{font-size:24px}.research-feed-hero p:not(.research-eyebrow){font-size:18px}body.verifier-research-feed #vnvHeaderAutoPopulate .vnv-header-inner{grid-template-columns:33px minmax(0,1fr) 33px}}
 }
+
+/* VER-FA02G — suppress only the legacy menu when its canonical replacement exists. */
+body.verifier-research-feed > .research-feed-hero .research-eyebrow{display:block;width:100%;max-width:none;margin:0 auto 12px;text-align:center!important}
+body.verifier-research-feed:has(#vnvHeaderAutoPopulate .vnv-header-menu-button) #vnvEcosystemMenuButton{display:none!important}
+body.verifier-research-feed:has(#vnvHeaderAutoPopulate .vnv-header-menu-button) #vnvEcosystemMenuOverlay:not([data-open="true"]){display:none!important}
+body.verifier-research-feed #vnvHeaderAutoPopulate :is(.vnv-header-title,.vnv-header-copy,.vnv-header-home){color:#fffefa!important}
 </style>
 </head>
 <body class="verifier-research-feed">
