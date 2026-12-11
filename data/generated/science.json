@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T16:43:42.563964Z",
+  "generatedAt": "2026-12-11T05:55:42.592429Z",
   "method": "Dedicated specialist publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -9,8 +9,52 @@
     "nature-ai",
     "sciencedaily"
   ],
-  "storyCount": 67,
+  "storyCount": 68,
   "stories": [
+    {
+      "id": "nasa:https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
+      "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
+      "description": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors! These volunteers made incredible contributions like: And all of them saw their passion and […]",
+      "link": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
+      "image": "",
+      "pubDate": "2026-12-10T22:55:00Z",
+      "pubMs": 1796943300000,
+      "sourceId": "nasa",
+      "source": "NASA",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.nasa.gov/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nasa:https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+      "description": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities future explorers will […]",
+      "link": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss-demo-tesserae-tiles-trimmed-1.mp4",
+      "pubDate": "2026-12-10T16:30:00Z",
+      "pubMs": 1796920200000,
+      "sourceId": "nasa",
+      "source": "NASA",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.nasa.gov/",
+      "verificationStatus": "discovered"
+    },
     {
       "id": "nasa:https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
       "title": "Replica Spacesuit at Embassy of Italy",
@@ -170,7 +214,7 @@
       "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
       "description": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
       "link": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2583/live/a9dacd80-f486-11f1-82ed-d7a9ea026b70.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d2f/live/6a0eb340-f4f1-11f1-a11e-7d1d67700488.jpg",
       "pubDate": "2026-12-10T11:22:42Z",
       "pubMs": 1796901762000,
       "sourceId": "bbc-science",
@@ -195,6 +239,28 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502c/live/91803f30-f478-11f1-a84a-317f12e8f123.jpg",
       "pubDate": "2026-12-10T11:10:54Z",
       "pubMs": 1796901054000,
+      "sourceId": "bbc-science",
+      "source": "BBC Science & Environment",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-science:https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
+      "title": "Elephants join search for Indian tiger on the loose for six days",
+      "description": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
+      "link": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a39/live/5746a950-f46c-11f1-a84a-317f12e8f123.jpg",
+      "pubDate": "2026-12-10T09:53:36Z",
+      "pubMs": 1796896416000,
       "sourceId": "bbc-science",
       "source": "BBC Science & Environment",
       "region": "Global / Specialized",
@@ -430,6 +496,28 @@
       "verificationStatus": "discovered"
     },
     {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-03850-1",
+      "title": "What’s a Nobel prize really worth?",
+      "description": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03850-1 Inflation, taxation and adjustments by the Nobel Foundation mean that science’s most famous prize is not always as valuable as it seems.",
+      "link": "https://www.nature.com/articles/d41586-026-03850-1",
+      "image": "",
+      "pubDate": "2026-12-10T00:00:00Z",
+      "pubMs": 1796860800000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
       "id": "nature-ai:https://www.nature.com/articles/d41586-026-03855-w",
       "title": "Know your Santa Claws from your ski jumps? Take Nature ’s festive science quiz",
       "description": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03855-w Test your knowledge of astronomical disguises, champion robots, knitting conundrums and more!",
@@ -452,10 +540,54 @@
       "verificationStatus": "discovered"
     },
     {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-04063-2",
+      "title": "AI researchers’ big fear: being responsible for a technology they do not control",
+      "description": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04063-2 At the NeurIPS AI conference, scientists are grappling with the feeling that they are losing grip on the most powerful forms of the technology they helped to create.",
+      "link": "https://www.nature.com/articles/d41586-026-04063-2",
+      "image": "",
+      "pubDate": "2026-12-10T00:00:00Z",
+      "pubMs": 1796860800000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
       "id": "nature-ai:https://www.nature.com/articles/s41586-026-11471-x",
       "title": "Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
       "description": "Nature, Published online: 10 December 2026; doi:10.1038/s41586-026-11471-x Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
       "link": "https://www.nature.com/articles/s41586-026-11471-x",
+      "image": "",
+      "pubDate": "2026-12-10T00:00:00Z",
+      "pubMs": 1796860800000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-04009-8",
+      "title": "Brains co-opted by cancer can unleash damage across the body",
+      "description": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04009-8 A single mutation sparks tumour–brain communication that helps cancer to grow.",
+      "link": "https://www.nature.com/articles/d41586-026-04009-8",
       "image": "",
       "pubDate": "2026-12-10T00:00:00Z",
       "pubMs": 1796860800000,
@@ -613,50 +745,6 @@
       "image": "",
       "pubDate": "2026-12-09T19:47:42Z",
       "pubMs": 1796845662000,
-      "sourceId": "nasa",
-      "source": "NASA",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "research institution",
-      "sourceHomepage": "https://www.nasa.gov/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nasa:https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
-      "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
-      "description": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe […]",
-      "link": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
-      "image": "",
-      "pubDate": "2026-12-09T19:46:11Z",
-      "pubMs": 1796845571000,
-      "sourceId": "nasa",
-      "source": "NASA",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "research institution",
-      "sourceHomepage": "https://www.nasa.gov/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nasa:https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
-      "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
-      "description": "The future of space exploration is taking shape in Houston. The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight. The institute is the first building at Exploration Park, a 240-acre development outside Johnson’s gates designed […]",
-      "link": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
-      "image": "",
-      "pubDate": "2026-12-09T19:26:45Z",
-      "pubMs": 1796844405000,
       "sourceId": "nasa",
       "source": "NASA",
       "region": "Global / Specialized",
@@ -1112,72 +1200,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "nature-ai:https://www.nature.com/articles/s41586-026-11492-6",
-      "title": "Author Correction: Domain-alteration chimeras rewire oncogenic complexes in prostate cancer",
-      "description": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11492-6 Author Correction: Domain-alteration chimeras rewire oncogenic complexes in prostate cancer",
-      "link": "https://www.nature.com/articles/s41586-026-11492-6",
-      "image": "",
-      "pubDate": "2026-12-09T00:00:00Z",
-      "pubMs": 1796774400000,
-      "sourceId": "nature-ai",
-      "source": "Nature Research",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.nature.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nature-ai:https://www.nature.com/articles/d41586-026-03617-8",
-      "title": "Global warming will weaken ocean currents — could this make Europe colder?",
-      "description": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03617-8 An ocean circulation system that causes much of Europe to have mild winters is weakening, but its cooling effect will probably be outweighed by global warming.",
-      "link": "https://www.nature.com/articles/d41586-026-03617-8",
-      "image": "",
-      "pubDate": "2026-12-09T00:00:00Z",
-      "pubMs": 1796774400000,
-      "sourceId": "nature-ai",
-      "source": "Nature Research",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.nature.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nature-ai:https://www.nature.com/articles/d41586-026-03457-6",
-      "title": "Peak crisis for Cuban science as power cuts bite",
-      "description": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03457-6 US-imposed sanctions against the island nation are having a major impact on its science sector.",
-      "link": "https://www.nature.com/articles/d41586-026-03457-6",
-      "image": "",
-      "pubDate": "2026-12-09T00:00:00Z",
-      "pubMs": 1796774400000,
-      "sourceId": "nature-ai",
-      "source": "Nature Research",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.nature.com/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "bbc-science:https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
       "title": "Why are data centres such a big deal in Scotland?",
       "description": "At least 21 huge data centres are planned in Scotland, causing significant concern for campaigners.",
@@ -1494,8 +1516,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-10T16:43:39.349477Z",
-      "elapsedMs": 112
+      "checkedAt": "2026-12-11T05:55:39.551167Z",
+      "elapsedMs": 367
     },
     {
       "id": "nature-ai",
@@ -1504,8 +1526,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T16:43:39.462072Z",
-      "elapsedMs": 1526
+      "checkedAt": "2026-12-11T05:55:39.918440Z",
+      "elapsedMs": 65
     },
     {
       "id": "bbc-science",
@@ -1514,8 +1536,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T16:43:40.988486Z",
-      "elapsedMs": 174
+      "checkedAt": "2026-12-11T05:55:39.983662Z",
+      "elapsedMs": 154
     },
     {
       "id": "sciencedaily",
@@ -1524,8 +1546,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T16:43:42.363206Z",
-      "elapsedMs": 199
+      "checkedAt": "2026-12-11T05:55:42.287276Z",
+      "elapsedMs": 303
     }
   ]
 }

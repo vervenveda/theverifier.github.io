@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T16:43:42.563964Z",
+  "generatedAt": "2026-12-11T05:55:42.592429Z",
   "method": "Dedicated education publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -101,6 +101,94 @@
       "verificationStatus": "discovered"
     },
     {
+      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/11/fossil-fuel-industry-recruitment-fairs-uk-universities",
+      "title": "Fossil fuel industry banned from recruitment fairs at one in eight UK universities",
+      "description": "‘Incredible wins’ for student campaigns as survey finds most institutions have committed to divest from big oil A growing number of UK universities have cut ties with fossil fuel companies in the past 12 months, banning them from recruitment fairs and refusing to advertise roles in the industry, according to student campaigners. Nineteen of 147 universities have now severed recruitment links with the fossil fuel industry as concern grows among students about its profiteering and devastating role in the climate crisis. In addition, 93 have committed to divest any financial interests from big oil. Continue reading...",
+      "link": "https://www.theguardian.com/education/2026/dec/11/fossil-fuel-industry-recruitment-fairs-uk-universities",
+      "image": "https://i.guim.co.uk/img/media/7229393ae6efff85bfec6ad2bb20c56e8dcc384a/183_0_4859_3888/master/4859.jpg?width=140&quality=85&auto=format&fit=max&s=5f4d4d2ebf635ad981115c08f7e120db",
+      "pubDate": "2026-12-11T05:00:50Z",
+      "pubMs": 1796965250000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/technology/google-ai-policy-has-eroded-trust-with-k-12-schools-more-than-50-education-groups-argue/2026/12",
+      "title": "Google AI Policy Has 'Eroded Trust' With K-12 Schools, More Than 50 Education Groups Argue",
+      "description": "The organization asked the tech giant to take steps to decouple its search and AI tools.",
+      "link": "https://www.edweek.org/technology/google-ai-policy-has-eroded-trust-with-k-12-schools-more-than-50-education-groups-argue/2026/12",
+      "image": "",
+      "pubDate": "2026-12-11T00:18:49Z",
+      "pubMs": 1796948329000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/teaching-learning/final-head-start-rule-strips-key-standards-leaving-programs-to-fill-gaps/2026/12",
+      "title": "Final Head Start Rule Strips Key Standards, Leaving Programs to Fill Gaps",
+      "description": "A citizenship check for children enrolling in Head Start programs could be next.",
+      "link": "https://www.edweek.org/teaching-learning/final-head-start-rule-strips-key-standards-leaving-programs-to-fill-gaps/2026/12",
+      "image": "",
+      "pubDate": "2026-12-10T22:43:47Z",
+      "pubMs": 1796942627000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/education/opinion-the-education-perspectives-that-captured-your-attention-this-year/2026/12",
+      "title": "The Education Perspectives That Captured Your Attention This Year (Opinion)",
+      "description": "Reading, math, accountability and more: Here are the buzziest takes from 2026.",
+      "link": "https://www.edweek.org/education/opinion-the-education-perspectives-that-captured-your-attention-this-year/2026/12",
+      "image": "",
+      "pubDate": "2026-12-10T20:26:11Z",
+      "pubMs": 1796934371000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
       "id": "edweek:https://www.edweek.org/events/k-12-essentials-forum/preparing-teachers-for-an-ai-heavy-world",
       "title": "Preparing Teachers for an AI-Heavy World",
       "description": "Join this free virtual event tackling critical questions about how to prepare teachers to use AI responsibly and effectively.",
@@ -120,6 +208,72 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/ck205ypgqlv5o?at_medium=RSS&at_campaign=rss",
+      "title": "Bangor University to get £9m in emergency funding",
+      "description": "It will receive the money from the Welsh government after concerns about its future.",
+      "link": "https://www.bbc.co.uk/news/articles/ck205ypgqlv5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3046/live/56efc860-f4bc-11f1-a11e-7d1d67700488.jpg",
+      "pubDate": "2026-12-10T18:45:41Z",
+      "pubMs": 1796928341000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/commentisfree/2026/dec/10/the-guardian-view-on-vocational-gcses-new-qualifications-must-lead-to-good-jobs",
+      "title": "The Guardian view on vocational GCSEs: new qualifications must lead to good jobs | Editorial",
+      "description": "Lucy Powell will need to learn from the past to make her technical education plans for England work Kemi Badenoch’s response to the education reforms announced last week by Labour’s education secretary, Lucy Powell, was intemperate and insulting. Since neither the Conservatives nor any other party advocates higher education for all, there ought to be common ground on the need for schools to cater for a range of abilities and aspirations. The aim of most teenagers leaving school in England is to find a job. It is widely accepted that disengagement from education is linked to later difficulties in finding employment. This was a key theme of Alan Milburn’s recent report on young people and work. When the status quo isn’t working, change makes sense. The ditching of the so-called Ebacc, which adds a humanities and a foreign language option to compulsory English, maths and science GCSEs, was recommended in the curriculum review led by Prof Becky Francis. So were changes to the rules about maths and English retakes, which have left too many young people trapped in a demoralising cycle. In future, teenagers will have more choice, and this increased range is a reason to celebrate. GCSEs in",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/10/the-guardian-view-on-vocational-gcses-new-qualifications-must-lead-to-good-jobs",
+      "image": "https://i.guim.co.uk/img/media/49fb016a9760e8c372995be41df96ca1c0f1e3a5/740_0_4204_3363/master/4204.jpg?width=140&quality=85&auto=format&fit=max&s=1aff820a8264a88572dff0aa118e2cba",
+      "pubDate": "2026-12-10T18:25:34Z",
+      "pubMs": 1796927134000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cxnv4974dp8eo?at_medium=RSS&at_campaign=rss",
+      "title": "Former top civil servant claims he was subjected to 'sectarian harassment' by Paul Givan",
+      "description": "The claims about Paul Givan come in a letter from Mark Browne to the chair and vice-chair of Stormont's Education Committee.",
+      "link": "https://www.bbc.co.uk/news/articles/cxnv4974dp8eo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a103/live/0acf2ff0-f4be-11f1-a177-cdd300155b36.png",
+      "pubDate": "2026-12-10T18:13:14Z",
+      "pubMs": 1796926394000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
       "verificationStatus": "discovered"
     },
     {
@@ -871,72 +1025,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "edweek:https://www.edweek.org/teaching-learning/an-interactive-guide-to-spot-adhd-symptoms-in-girls-vs-boys/2026/12",
-      "title": "An Interactive Guide to Spot ADHD Symptoms in Girls vs. Boys",
-      "description": "Boys’ symptoms are typically disruptive compared with girls’ internalized manifestations.",
-      "link": "https://www.edweek.org/teaching-learning/an-interactive-guide-to-spot-adhd-symptoms-in-girls-vs-boys/2026/12",
-      "image": "",
-      "pubDate": "2026-12-08T08:00:00Z",
-      "pubMs": 1796716800000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/policy-politics/opinion-the-best-and-worst-of-2026s-education-news/2026/12",
-      "title": "The Best and Worst of 2026’s Education News (Opinion)",
-      "description": "American education hit some troubling lows in 2026, but there are glimmers of hope on the horizon.",
-      "link": "https://www.edweek.org/policy-politics/opinion-the-best-and-worst-of-2026s-education-news/2026/12",
-      "image": "",
-      "pubDate": "2026-12-08T06:00:00Z",
-      "pubMs": 1796709600000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/teaching-learning/social-studies-demands-lots-of-reading-can-teachers-help-teens-who-struggle/2026/12",
-      "title": "Social Studies Demands Lots of Reading. Can Teachers Help Teens Who Struggle?",
-      "description": "At an annual social studies conference, two educators explain how to integrate literacy support.",
-      "link": "https://www.edweek.org/teaching-learning/social-studies-demands-lots-of-reading-can-teachers-help-teens-who-struggle/2026/12",
-      "image": "",
-      "pubDate": "2026-12-07T23:41:11Z",
-      "pubMs": 1796686871000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "guardian-education:https://www.theguardian.com/education/2026/dec/07/ofsted-school-inspections-during-sats-week-before-christmas-lucy-powell-headteachers",
       "title": "Ofsted to pause school inspections during Sats and in week before Christmas",
       "description": "Exclusive: Lucy Powell, the education secretary, is expected to set out reforms on Tuesday that will ease pressure on England’s headteachers and rebuild trust School inspections will be banned during Sats tests and in the week before Christmas as part of reforms aimed at easing pressure on England’s headteachers and rebuilding their trust in the system, the Guardian understands. The change is one of a package of measures expected to be outlined on Tuesday by the education secretary, Lucy Powell, after complaints from headteachers that Ofsted’s latest school inspection system is stressful and damaging to their mental health. Continue reading...",
@@ -1003,28 +1091,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/07/uk-parents-teachers-are-you-affected-bypotential-closure-of-state-school",
-      "title": "UK parents and teachers: are you affected by a potential closure of a state school in your area?",
-      "description": "We would like hear from parents, teachers and others who may be affected by a potential state school closure where they live Some state schools across rural and urban areas in the UK are currently threatened with closure. In London, a decline in pupil numbers, driven by falling birth rates, expensive housing and families moving out of the capital, are the reasons behind several primary and secondary schools closing over the last few years. Continue reading...",
-      "link": "https://www.theguardian.com/education/2026/dec/07/uk-parents-teachers-are-you-affected-bypotential-closure-of-state-school",
-      "image": "https://i.guim.co.uk/img/media/3d2900a5e9fe0fe3ff645b738b551dee5500c7c0/269_0_4672_3737/master/4672.jpg?width=140&quality=85&auto=format&fit=max&s=3dd01224b687a4a0e9122c0fd52ed6d3",
-      "pubDate": "2026-12-07T16:34:37Z",
-      "pubMs": 1796661277000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "guardian-education:https://www.theguardian.com/commentisfree/2026/dec/07/labour-education-plan-england-children-teacher-schools-exam",
       "title": "What will Labour’s education plan mean for England’s left-behind children? This headteacher told me | Polly Toynbee",
       "description": "The era of schools as miserable exam factories has failed many. I found out how a broader idea of learning will serve our young people “How to disagree agreeably” is part of oracy teaching in the draft national curriculum for England, but Kemi Badenoch would fail given her preposterous response to Labour’s reforms. “This policy will destroy educational outcomes for a generation. I choose my words very carefully: this is not just malign, this is evil,” claimed the Tory leader at PMQs last week . She risks running out of vocab: what words are left in her lexicon for genocidal dictators? (Ironically, in her stout defence of grammar tests for year 6 pupils, she couldn’t actually define a fronted adverbial .) Beyond Westminster’s ideological fixations, the plans are widely celebrated for releasing children from the straitjacket of narrow academic subjects. Humanities, made optional with the scrapping of the Ebacc, are joined by a wide array of vocational GCSEs including engineering and robotics, business and finance, construction, creative industries and media, design, healthcare, ceramics and more. “Equality of esteem” between vocational and academic GCSEs is the aim: this time, can it",
@@ -1054,72 +1120,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0001/live/8c621660-f250-11f1-99a1-253766e7ad8b.png",
       "pubDate": "2026-12-07T15:57:22Z",
       "pubMs": 1796659042000,
-      "sourceId": "bbc-education",
-      "source": "BBC Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "guardian-education:https://www.theguardian.com/business/2026/dec/06/universities-are-part-of-the-bedrock-of-uk-plc-but-they-are-being-left-to-sink-or-swim",
-      "title": "Universities are part of the bedrock of UK plc but theyare being left to sink or swim | Heather Stewart",
-      "description": "Speed and scale of migration crackdown heaps more pressure on an important sector already starved of adequate funding and now cutting jobs When the Chinese owners of British Steel in Scunthorpe threatened to walk away last year, shutting down its historic blast furnaces, Labour dragged MPs to Westminster on a Saturday to legislate, so that ministers could take control . A year later, after negotiations foundered, British Steel was nationalised and the government whacked up tariffs on steel imports, in the hope of giving domestic production a chance. “Strong nations in a world like this need to make steel,” Keir Starmer said at the time. Continue reading...",
-      "link": "https://www.theguardian.com/business/2026/dec/06/universities-are-part-of-the-bedrock-of-uk-plc-but-they-are-being-left-to-sink-or-swim",
-      "image": "https://i.guim.co.uk/img/media/bb21cd1b1299563869e56f85a39d62ef63524f73/284_0_5143_4115/master/5143.jpg?width=140&quality=85&auto=format&fit=max&s=d05804e5efe117acf3a373cc8c753310",
-      "pubDate": "2026-12-06T11:10:30Z",
-      "pubMs": 1796555430000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cqx2ex1g7345o?at_medium=RSS&at_campaign=rss",
-      "title": "Should you kiss a baby? How conflicting advice is leaving new parents anxious",
-      "description": "An incident with a stranger led Alicia McDonald to look into the risks that very young children face when it comes to contact with others.",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2ex1g7345o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af49/live/71294bb0-ed7e-11f1-b51d-fbf7c298adc7.jpg",
-      "pubDate": "2026-12-05T08:42:31Z",
-      "pubMs": 1796460151000,
-      "sourceId": "bbc-education",
-      "source": "BBC Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-education:https://www.bbc.co.uk/news/articles/c39w97nz42kwo?at_medium=RSS&at_campaign=rss",
-      "title": "Desk lunches and leaky pipes: The squeeze on ageing school buildings",
-      "description": "Education authorities in NI are facing a schools maintenance backlog of approximately £800m.",
-      "link": "https://www.bbc.co.uk/news/articles/c39w97nz42kwo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a99/live/217fae60-f003-11f1-8e99-17a57ee02872.jpg",
-      "pubDate": "2026-12-05T00:00:15Z",
-      "pubMs": 1796428815000,
       "sourceId": "bbc-education",
       "source": "BBC Education",
       "region": "Global / Specialized",
@@ -1847,8 +1847,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T16:43:38.631553Z",
-      "elapsedMs": 600
+      "checkedAt": "2026-12-11T05:55:39.014616Z",
+      "elapsedMs": 83
     },
     {
       "id": "bbc-education",
@@ -1857,8 +1857,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-10T16:43:41.691497Z",
-      "elapsedMs": 316
+      "checkedAt": "2026-12-11T05:55:41.061255Z",
+      "elapsedMs": 290
     },
     {
       "id": "edweek",
@@ -1867,8 +1867,8 @@
       "ok": true,
       "count": 18,
       "error": "",
-      "checkedAt": "2026-12-10T16:43:42.007249Z",
-      "elapsedMs": 83
+      "checkedAt": "2026-12-11T05:55:41.351683Z",
+      "elapsedMs": 653
     },
     {
       "id": "inside-higher-ed",
@@ -1877,8 +1877,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-10T16:43:42.089825Z",
-      "elapsedMs": 66
+      "checkedAt": "2026-12-11T05:55:42.004773Z",
+      "elapsedMs": 101
     },
     {
       "id": "guardian-education",
@@ -1887,8 +1887,8 @@
       "ok": true,
       "count": 16,
       "error": "",
-      "checkedAt": "2026-12-10T16:43:42.155987Z",
-      "elapsedMs": 207
+      "checkedAt": "2026-12-11T05:55:42.105990Z",
+      "elapsedMs": 181
     }
   ]
 }
