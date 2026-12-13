@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T05:54:51.178963Z",
+  "generatedAt": "2026-12-13T04:33:29.681883Z",
   "method": "Dedicated specialist publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -11,6 +11,204 @@
   ],
   "storyCount": 69,
   "stories": [
+    {
+      "id": "bbc-science:https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+      "title": "Escaped tiger recaptured alive in India after a week on loose",
+      "description": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
+      "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/632f/live/8acd1ec0-f693-11f1-8f90-d52a49eac251.jpg",
+      "pubDate": "2026-12-13T02:25:54Z",
+      "pubMs": 1797128754000,
+      "sourceId": "bbc-science",
+      "source": "BBC Science & Environment",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-science:https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro?at_medium=RSS&at_campaign=rss",
+      "title": "Investigation after hundreds of fish found dead",
+      "description": "The Environment Agency says there has been recent third party repair work to the watercourse.",
+      "link": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fee/live/3e584d70-f635-11f1-bbc1-63997c6f5d9c.jpg",
+      "pubDate": "2026-12-12T15:02:22Z",
+      "pubMs": 1797087742000,
+      "sourceId": "bbc-science",
+      "source": "BBC Science & Environment",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+      "title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
+      "description": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass. The findings reinforce the Standard Model of particle physics and bring scientists closer to confirming a long-sought prediction.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+      "image": "",
+      "pubDate": "2026-12-12T13:45:03Z",
+      "pubMs": 1797083103000,
+      "sourceId": "sciencedaily",
+      "source": "ScienceDaily",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.sciencedaily.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261210215202.htm",
+      "title": "Shark-mounted cameras reveal the secret lives of the world’s largest fish",
+      "description": "Shark-mounted cameras have revealed that whale sharks are surprisingly versatile feeders, casually snacking at depths previously overlooked by researchers. Their diverse feeding strategies may explain how the world's largest fish thrives in oceans where food is often scarce.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm",
+      "image": "",
+      "pubDate": "2026-12-12T13:36:16Z",
+      "pubMs": 1797082576000,
+      "sourceId": "sciencedaily",
+      "source": "ScienceDaily",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.sciencedaily.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+      "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+      "description": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just nine hours, the unprecedented image allows astronomers to reconstruct billions of years of cosmic history.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+      "image": "",
+      "pubDate": "2026-12-12T13:10:49Z",
+      "pubMs": 1797081049000,
+      "sourceId": "sciencedaily",
+      "source": "ScienceDaily",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.sciencedaily.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
+      "title": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
+      "description": "NASA’s Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing more than 2 million stars in unprecedented cosmic detail. Accomplished in just nine hours, the remarkable feat offers a glimpse of how Roman could revolutionize our understanding of the lives and deaths of stars.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
+      "image": "",
+      "pubDate": "2026-12-12T12:54:50Z",
+      "pubMs": 1797080090000,
+      "sourceId": "sciencedaily",
+      "source": "ScienceDaily",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.sciencedaily.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-science:https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
+      "title": "Rare bats get £260,000 home renovation to protect species",
+      "description": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6955/live/b624a880-f49b-11f1-8195-9b194497d3ab.png",
+      "pubDate": "2026-12-12T07:12:44Z",
+      "pubMs": 1797059564000,
+      "sourceId": "bbc-science",
+      "source": "BBC Science & Environment",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nasa:https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+      "description": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: […]",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+      "image": "",
+      "pubDate": "2026-12-12T05:05:00Z",
+      "pubMs": 1797051900000,
+      "sourceId": "nasa",
+      "source": "NASA",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.nasa.gov/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261209060238.htm",
+      "title": "Venus’ scorching surface may be hiding evidence of a lost watery world",
+      "description": "Venus may be a scorching, inhospitable world today, but its rocks could hold hidden clues to a much wetter past. Using a sophisticated NASA simulation chamber, researchers recreated the planet’s extreme surface conditions and discovered that its atmosphere can transform water-bearing minerals into new minerals capable of surviving intense heat and pressure. These minerals could preserve evidence of a time when Venus had more abundant water, potentially even on its surface.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209060238.htm",
+      "image": "",
+      "pubDate": "2026-12-12T00:41:38Z",
+      "pubMs": 1797036098000,
+      "sourceId": "sciencedaily",
+      "source": "ScienceDaily",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.sciencedaily.com/",
+      "verificationStatus": "discovered"
+    },
     {
       "id": "nature-ai:https://www.nature.com/articles/d41586-026-04068-x",
       "title": "US lawmakers block controversial White House science overhaul",
@@ -31,28 +229,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.nature.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-science:https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
-      "title": "Rare bats get £260k home renovation to protect species",
-      "description": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6955/live/b624a880-f49b-11f1-8195-9b194497d3ab.png",
-      "pubDate": "2026-12-11T23:01:13Z",
-      "pubMs": 1797030073000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
       "verificationStatus": "discovered"
     },
     {
@@ -261,28 +437,6 @@
       "image": "",
       "pubDate": "2026-12-11T17:01:46Z",
       "pubMs": 1797008506000,
-      "sourceId": "nasa",
-      "source": "NASA",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "research institution",
-      "sourceHomepage": "https://www.nasa.gov/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nasa:https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/",
-      "title": "Winglets",
-      "description": "BEGINNER’S GUIDE TO AERONAUTICS Winglets Factors of Aerodynamic Drag There are many factors which influence the amount of aerodynamic drag which a body generates. Drag depends on the shape, size, and inclination, of the object, and on flow conditions of the air passing the object. For a three dimensional wing, there is an additional component of drag, called induced drag, or drag due to lift. Induced drag […]",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/",
-      "image": "",
-      "pubDate": "2026-12-11T17:01:11Z",
-      "pubMs": 1797008471000,
       "sourceId": "nasa",
       "source": "NASA",
       "region": "Global / Specialized",
@@ -1200,50 +1354,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
-      "title": "Mysterious snake collected in 1965 turns out to be an entirely new species",
-      "description": "A mysterious snake specimen collected in 1965 has turned out to be an entirely new species of garter snake. A university student’s keen observation launched a multiyear investigation involving expeditions to Mexico, detailed physical measurements, and DNA analysis. The newly identified species inhabits Mexico’s cloud forests, where it may already be threatened by habitat loss and climate change.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
-      "image": "",
-      "pubDate": "2026-12-09T11:23:12Z",
-      "pubMs": 1796815392000,
-      "sourceId": "sciencedaily",
-      "source": "ScienceDaily",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.sciencedaily.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261207182456.htm",
-      "title": "James Webb reveals the surprisingly rocky past of giant gas planets",
-      "description": "James Webb observations reveal that seven giant exoplanets likely acquired most of their heavier elements by devouring asteroid-like objects. Their atmospheres preserve chemical clues to their formation and dramatic journeys across distant planetary systems billions of years ago.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261207182456.htm",
-      "image": "",
-      "pubDate": "2026-12-09T11:01:58Z",
-      "pubMs": 1796814118000,
-      "sourceId": "sciencedaily",
-      "source": "ScienceDaily",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.sciencedaily.com/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "bbc-science:https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o?at_medium=RSS&at_campaign=rss",
       "title": "Scotland's climate risk outpacing preparedness, advisors warn",
       "description": "The Climate Change Committee says progress is being made but not quickly enough to meet the growing threat.",
@@ -1310,28 +1420,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "bbc-science:https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
-      "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
-      "description": "Water pollution tests carried out along the Thames show E.coli spikes over the last year.",
-      "link": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2759/live/ab6f01f0-f39d-11f1-99a1-253766e7ad8b.jpg",
-      "pubDate": "2026-12-09T01:21:51Z",
-      "pubMs": 1796779311000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "bbc-science:https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
       "title": "A resurgence for the soap that grows on trees",
       "description": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
@@ -1376,50 +1464,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "bbc-science:https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo?at_medium=RSS&at_campaign=rss",
-      "title": "Huge clouds of river foam 'occurred naturally'",
-      "description": "It comes after concerns were previously raised about pennywort in the same stretch of water.",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f88e/live/9fa977f0-f321-11f1-b94d-ad6c8e568ee6.jpg",
-      "pubDate": "2026-12-08T16:16:32Z",
-      "pubMs": 1796746592000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
-      "title": "Saturn’s icy moon may be making alien life easier to find",
-      "description": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that separates and concentrates chemical compounds into individual ice grains. If life exists beneath the moon’s icy crust, its molecular signatures could be concentrated in a small fraction of these particles.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
-      "image": "",
-      "pubDate": "2026-12-08T13:42:23Z",
-      "pubMs": 1796737343000,
-      "sourceId": "sciencedaily",
-      "source": "ScienceDaily",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.sciencedaily.com/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
       "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
       "description": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent forever chemicals. The system removed more than 90% of six tested PFAS compounds while chemically dismantling much of their extraordinarily durable structure.",
@@ -1427,50 +1471,6 @@
       "image": "",
       "pubDate": "2026-12-08T03:20:21Z",
       "pubMs": 1796700021000,
-      "sourceId": "sciencedaily",
-      "source": "ScienceDaily",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.sciencedaily.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
-      "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
-      "description": "MIT physicists have brought a surprisingly large object to the brink of the quantum world simply by measuring its movements. Using laser light and sophisticated data filtering, the researchers stripped away much of the ordinary vibrational noise in a mechanical beam about as long as the width of a human hair. The achievement pushes the boundaries of quantum physics and could help scientists finally determine whether gravity obeys quantum rules.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
-      "image": "",
-      "pubDate": "2026-12-08T00:42:14Z",
-      "pubMs": 1796690534000,
-      "sourceId": "sciencedaily",
-      "source": "ScienceDaily",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.sciencedaily.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
-      "title": "Four tiny molecular changes reveal a new way to rewire living cells",
-      "description": "Scientists have discovered that tiny modifications to an enzyme can dramatically rewire cellular signaling without compromising its catalytic ability. The breakthrough could pave the way for more precise control over cellular behavior and new strategies for treating cancer and other diseases.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
-      "image": "",
-      "pubDate": "2026-12-08T00:25:16Z",
-      "pubMs": 1796689516000,
       "sourceId": "sciencedaily",
       "source": "ScienceDaily",
       "region": "Global / Specialized",
@@ -1538,8 +1538,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-12T05:54:48.682370Z",
-      "elapsedMs": 47
+      "checkedAt": "2026-12-13T04:33:28.127252Z",
+      "elapsedMs": 50
     },
     {
       "id": "nature-ai",
@@ -1548,8 +1548,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-12T05:54:48.729454Z",
-      "elapsedMs": 934
+      "checkedAt": "2026-12-13T04:33:28.177085Z",
+      "elapsedMs": 46
     },
     {
       "id": "bbc-science",
@@ -1558,8 +1558,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-12T05:54:49.663971Z",
-      "elapsedMs": 165
+      "checkedAt": "2026-12-13T04:33:28.223126Z",
+      "elapsedMs": 30
     },
     {
       "id": "sciencedaily",
@@ -1568,8 +1568,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-12T05:54:51.004359Z",
-      "elapsedMs": 172
+      "checkedAt": "2026-12-13T04:33:29.568868Z",
+      "elapsedMs": 111
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T05:54:51.178963Z",
+  "generatedAt": "2026-12-13T04:33:29.681883Z",
   "method": "Dedicated education publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -98,6 +98,50 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cq9vw4nvgm3no?at_medium=RSS&at_campaign=rss",
+      "title": "Bangor University faced going bust without £9m bailout",
+      "description": "The university would not have been able to pay staff next month without the additional funding.",
+      "link": "https://www.bbc.co.uk/news/articles/cq9vw4nvgm3no?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d675/live/ab64ade0-f5af-11f1-8195-9b194497d3ab.jpg",
+      "pubDate": "2026-12-12T15:46:03Z",
+      "pubMs": 1797090363000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/12/teacher-depicted-rishi-sunak-suella-braverman-coconuts-cleared-misconduct",
+      "title": "Teacher who depicted Sunak and Braverman as coconuts cleared of misconduct",
+      "description": "Exclusive: Marieha Hussain, who held up placard at pro-Palestine rally, describes proceedings against her as cruel A teacher who depicted Rishi Sunak and Suella Braverman as coconuts on a placard at a pro-Palestine demonstration has been cleared of misconduct by the teaching regulator. Marieha Hussain was referred to the regulator after she carried the sign featuring the depictions of the then prime minister and home secretary at a pro-Palestine rally on 11 November 2023. Continue reading...",
+      "link": "https://www.theguardian.com/education/2026/dec/12/teacher-depicted-rishi-sunak-suella-braverman-coconuts-cleared-misconduct",
+      "image": "https://i.guim.co.uk/img/media/de95b4e30e44eebe789ed249040c54f6ccde4a27/1326_485_3182_2546/master/3182.jpg?width=140&quality=85&auto=format&fit=max&s=a3b47eb2c73d6e382d51bf0a3558da99",
+      "pubDate": "2026-12-12T07:00:28Z",
+      "pubMs": 1797058828000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
       "verificationStatus": "discovered"
     },
     {
@@ -1047,28 +1091,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/08/london-private-school-fined-taking-fees-children-putin-ally",
-      "title": "London private school fined £140,000 for taking fees for children of jailed Putin ally",
-      "description": "Royal Russell school in Croydon accepted tuition costs from relative of Dmitrii Ovsiannikov, who was guilty of breach of UK sanctions A private school in south London has been fined £140,000 for breaching UK sanctions after accepting tuition fees for educating the children of a jailed ally of Vladimir Putin. The Office of Financial Sanctions Implementation (OFSI) announced on Tuesday that it had fined the Royal Russell school in Croydon, whose former pupils include the actor Martin Clunes and the Conservative MP Mims Davies , for breaching the UK’s Russia sanctions after receiving 10 payments totalling £192,039.87 between 17 June 2020 and 24 April 2024. Continue reading...",
-      "link": "https://www.theguardian.com/education/2026/dec/08/london-private-school-fined-taking-fees-children-putin-ally",
-      "image": "https://i.guim.co.uk/img/media/489affae96c307f445409172e9902b35ef89b1bd/2569_7_1550_1240/master/1550.jpg?width=140&quality=85&auto=format&fit=max&s=6bca32f6020b95ee66910eb78d1bde9e",
-      "pubDate": "2026-12-08T17:06:17Z",
-      "pubMs": 1796749577000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "bbc-education:https://www.bbc.co.uk/news/articles/c3n0lpe572geo?at_medium=RSS&at_campaign=rss",
       "title": "Ofsted school inspections shaken up after union criticism",
       "description": "Education unions said they had no confidence in the system introduced in 2025.",
@@ -1076,28 +1098,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ce94/live/76a1b7b0-f302-11f1-b77b-4144a083dc41.jpg",
       "pubDate": "2026-12-08T13:20:37Z",
       "pubMs": 1796736037000,
-      "sourceId": "bbc-education",
-      "source": "BBC Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-education:https://www.bbc.co.uk/news/articles/crn80pj57xelo?at_medium=RSS&at_campaign=rss",
-      "title": "More than half of secondary pupils have additional support needs",
-      "description": "A record number of Scottish pupils are registered as having an additional support need.",
-      "link": "https://www.bbc.co.uk/news/articles/crn80pj57xelo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23bf/live/49397c20-f2e6-11f1-9540-23dedee026a3.jpg",
-      "pubDate": "2026-12-08T10:15:24Z",
-      "pubMs": 1796724924000,
       "sourceId": "bbc-education",
       "source": "BBC Education",
       "region": "Global / Specialized",
@@ -1891,8 +1891,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-12T05:54:47.803634Z",
-      "elapsedMs": 201
+      "checkedAt": "2026-12-13T04:33:27.321916Z",
+      "elapsedMs": 215
     },
     {
       "id": "bbc-education",
@@ -1901,8 +1901,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-12T05:54:50.258771Z",
-      "elapsedMs": 241
+      "checkedAt": "2026-12-13T04:33:29.049642Z",
+      "elapsedMs": 113
     },
     {
       "id": "edweek",
@@ -1911,8 +1911,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-12T05:54:50.499349Z",
-      "elapsedMs": 408
+      "checkedAt": "2026-12-13T04:33:29.162849Z",
+      "elapsedMs": 299
     },
     {
       "id": "inside-higher-ed",
@@ -1921,8 +1921,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-12T05:54:50.907549Z",
-      "elapsedMs": 80
+      "checkedAt": "2026-12-13T04:33:29.462360Z",
+      "elapsedMs": 88
     },
     {
       "id": "guardian-education",
@@ -1931,8 +1931,8 @@
       "ok": true,
       "count": 16,
       "error": "",
-      "checkedAt": "2026-12-12T05:54:50.987876Z",
-      "elapsedMs": 16
+      "checkedAt": "2026-12-13T04:33:29.550881Z",
+      "elapsedMs": 18
     }
   ]
 }
