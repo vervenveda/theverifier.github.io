@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T04:33:29.681883Z",
+  "generatedAt": "2026-12-14T03:48:45.920300Z",
   "method": "Dedicated education publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -98,6 +98,72 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/education/commentisfree/2026/dec/13/the-guardian-view-on-changes-to-gcse-set-texts-tinkering-with-dates-is-just-a-distraction",
+      "title": "The Guardian view on changes to GCSE set texts: tinkering with dates is just a distraction | Editorial",
+      "description": "A shake-up of English literature reading lists is overdue. But teachers need time and resources not recommendations So much has changed about being 16 from 40 years ago, but not what pupils must read at school. Some teenagers today are studying the same set texts as their parents did. An Inspector Calls has been on one exam board list since GCSEs were introduced in 1986. Not any more. As part of a broader curriculum review , “modern” fiction is now classified as after 1960 rather than 1914, which means that JB Priestley’s play, along with Animal Farm and Lord of the Flies, have been given the educational chop. Poor Piggy! Pupils are still required to study one Shakespeare play, a 19th-century novel and a selection of poetry. A shake-up of what has been called a “dry curriculum diet in GCSE English” is long overdue. According to recent studies, only 5% of pupils study a book by a woman, and less than 2 % one by a writer of colour. Not only are the texts likely to be written by a white man, but the stalwarts – Macbeth, The Strange Case of Dr Jekyll and Mr Hyde, Lord of the Flies – perpetuate stereotypes of masculinity and violence. Moving the cut-off year from 1914 isn’t the answer. ",
+      "link": "https://www.theguardian.com/education/commentisfree/2026/dec/13/the-guardian-view-on-changes-to-gcse-set-texts-tinkering-with-dates-is-just-a-distraction",
+      "image": "https://i.guim.co.uk/img/media/dfd8efa4cb48cf73b19096d350755cdb8ee8293c/187_0_2933_2347/master/2933.jpg?width=140&quality=85&auto=format&fit=max&s=220e5e38bc832eff632f5d8d502c330b",
+      "pubDate": "2026-12-13T17:25:09Z",
+      "pubMs": 1797182709000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/c6vg27gl0538o?at_medium=RSS&at_campaign=rss",
+      "title": "Employment scheme cuts would abandon a generation of young people, provider warns",
+      "description": "The Welsh government is planning to slash funding for youth employment and start-up schemes.",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg27gl0538o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1203/live/01c3ca20-f585-11f1-9aeb-93c1e64a38f2.jpg",
+      "pubDate": "2026-12-13T15:34:30Z",
+      "pubMs": 1797176070000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/world/2026/dec/13/uk-and-denmark-exploring-youth-mobility-scheme-to-get-round-exclusion-from-eu-deal",
+      "title": "UK and Denmark exploring youth mobility scheme to get round exclusion from EU deal",
+      "description": "Young Britons face restrictions on studying in Denmark unless separate agreement is reached Plans to allow British and Danish young people to travel, work or study in each other’s countries are to be discussed at talks between the UK and Denmark after the Scandinavian state was omitted from Andy Burnham’s recent reset with the EU . Under the current deal young Danes cannot come to the UK when the new youth experience scheme (YES) comes into force because of a special opt-out obtained by Denmark after the Maastricht treaty in 1992. Continue reading...",
+      "link": "https://www.theguardian.com/world/2026/dec/13/uk-and-denmark-exploring-youth-mobility-scheme-to-get-round-exclusion-from-eu-deal",
+      "image": "https://i.guim.co.uk/img/media/176146f4d443c492b86e041067380be588dd0528/1025_41_4816_3853/master/4816.jpg?width=140&quality=85&auto=format&fit=max&s=abd57648c2fcee583ee5ee54678a404a",
+      "pubDate": "2026-12-13T08:40:09Z",
+      "pubMs": 1797151209000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
       "verificationStatus": "discovered"
     },
     {
@@ -1003,28 +1069,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "guardian-education:https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
-      "title": "MPs approve £3bn plan to begin restoration of Houses of Parliament – UK politics live",
-      "description": "Commons votes by majority of 212 to back seven years of preparatory work on crumbling Palace of Westminster Adults who have sex with children under the age of 16 will face prosecution for rape even if they have consent, under new laws to be introduced in England and Wales. Caroline Davies has the story. At her press conference, Kemi Badenoch also claimed that Andy Burnham had “something to hide” because he had not yet released full details of all the meetings he had with Manchester City when he was mayor of Greater Manchester. What is very suspicious about what’s happened with Manchester City is that the prime minister gave an interview where he said he only had one meeting. And now we know that there are multiple meetings that took place – I believe, up to 14. My view is that there’s only one reason why he would not have said that he had up to 14 meetings, and that is because there is something to hide. Continue reading...",
-      "link": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
-      "image": "https://i.guim.co.uk/img/media/d42eff086a6baee8f38afbe29477e10fe05703d9/697_0_6970_5576/master/6970.jpg?width=140&quality=85&auto=format&fit=max&s=fbd35936c344c7ad12a1bc4bb4c2b872",
-      "pubDate": "2026-12-08T19:56:15Z",
-      "pubMs": 1796759775000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "bbc-education:https://www.bbc.co.uk/news/videos/cmz742ven1j0o?at_medium=RSS&at_campaign=rss",
       "title": "Has Australia's social media ban actually worked?",
       "description": "BBC Verify looks into the effect of Australia's social media ban for under-16s, and if it is actually working.",
@@ -1032,28 +1076,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47ae/live/c1bcade0-f32a-11f1-a094-5fdc692f3e33.jpg",
       "pubDate": "2026-12-08T18:57:27Z",
       "pubMs": 1796756247000,
-      "sourceId": "bbc-education",
-      "source": "BBC Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-education:https://www.bbc.co.uk/news/videos/cmewvpke948yo?at_medium=RSS&at_campaign=rss",
-      "title": "Belfast students give their thoughts on the under-16 social media ban",
-      "description": "YouTube, TikTok, Snapchat, Instagram are among the platforms to be banned for under-16s",
-      "link": "https://www.bbc.co.uk/news/videos/cmewvpke948yo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3c1/live/cef92840-f329-11f1-be71-e7f20e05de79.jpg",
-      "pubDate": "2026-12-08T17:22:45Z",
-      "pubMs": 1796750565000,
       "sourceId": "bbc-education",
       "source": "BBC Education",
       "region": "Global / Specialized",
@@ -1154,28 +1176,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "guardian-education:https://www.theguardian.com/commentisfree/2026/dec/07/the-guardian-view-on-health-inequality-britain-cannot-grow-its-way-out-of-sickness",
-      "title": "The Guardian view on health inequality: Britain cannot grow its way out of sickness",
-      "description": "The country has become richer while its collective resources have dwindled. Reversing that trend could improve both public health and economic prosperity Conventional wisdom holds that economic growth comes first and better health follows. Sir Michael Marmot’s third report into the human cost of inequality suggests the opposite is true. His first review in 2010 argued that social injustice makes people ill. His second report a decade later showed how government policy, notably austerity, had exacerbated that unfairness. The third , launched on Monday, argues that the resulting ill health is an obstacle to economic recovery. England is becoming more unequal and sicker. In the decade to 2024, life expectancy rose in richer areas, but fell in deprived ones. In the poorer half of neighbourhoods, average healthy life expectancy is below pension age. In short: work all your life, take your pension and get sick. Tackling this, Sir Michael says, is a moral imperative. It is social and economic inequalities that produce health inequalities. Since 1980, the review shows Britain’s private wealth has more than quadrupled in real terms, while its net public wealth has turned negative. The count",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/07/the-guardian-view-on-health-inequality-britain-cannot-grow-its-way-out-of-sickness",
-      "image": "https://i.guim.co.uk/img/media/a12879c2fceba1909107259a972cddc517663e94/133_0_3372_2697/master/3372.jpg?width=140&quality=85&auto=format&fit=max&s=f7a613c8daf926df0aa39d4bf96c2928",
-      "pubDate": "2026-12-07T18:30:33Z",
-      "pubMs": 1796668233000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
       "verificationStatus": "discovered"
     },
     {
@@ -1891,8 +1891,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-13T04:33:27.321916Z",
-      "elapsedMs": 215
+      "checkedAt": "2026-12-14T03:48:42.233229Z",
+      "elapsedMs": 117
     },
     {
       "id": "bbc-education",
@@ -1901,8 +1901,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-13T04:33:29.049642Z",
-      "elapsedMs": 113
+      "checkedAt": "2026-12-14T03:48:44.731277Z",
+      "elapsedMs": 329
     },
     {
       "id": "edweek",
@@ -1911,8 +1911,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-13T04:33:29.162849Z",
-      "elapsedMs": 299
+      "checkedAt": "2026-12-14T03:48:45.060629Z",
+      "elapsedMs": 447
     },
     {
       "id": "inside-higher-ed",
@@ -1921,8 +1921,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-13T04:33:29.462360Z",
-      "elapsedMs": 88
+      "checkedAt": "2026-12-14T03:48:45.508014Z",
+      "elapsedMs": 69
     },
     {
       "id": "guardian-education",
@@ -1931,8 +1931,8 @@
       "ok": true,
       "count": 16,
       "error": "",
-      "checkedAt": "2026-12-13T04:33:29.550881Z",
-      "elapsedMs": 18
+      "checkedAt": "2026-12-14T03:48:45.577474Z",
+      "elapsedMs": 150
     }
   ]
 }
