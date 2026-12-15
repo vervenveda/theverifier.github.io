@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T03:48:45.920300Z",
+  "generatedAt": "2026-12-15T10:07:00.749888Z",
   "method": "Dedicated education publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -98,6 +98,468 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
+      "title": "Burnham plans to embed AI across UK public services and economy",
+      "description": "NHS, schools and councils would use technology more widely under 10-year plan that also seeks to ensure human oversight Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’ AI must be embedded in every part of the UK’s public services and economy, Andy Burnham’s 10-year plan will say, describing the technology as a “foundational” layer for the next decade. The document will say the NHS should use AI for cancer screening, schools could use it for tutoring, and councils could use it to make planning decisions and to assess the support needed for school pupils. Continue reading...",
+      "link": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
+      "image": "https://i.guim.co.uk/img/media/41e566c2989d63a34bb98f7ddc7a50d69bfc144c/479_0_4793_3834/master/4793.jpg?width=140&quality=85&auto=format&fit=max&s=ccb3c81d7e73de451f6889233b2c23a2",
+      "pubDate": "2026-12-15T07:33:37Z",
+      "pubMs": 1797320017000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/15/bristol-university-micro-qualification-graduates",
+      "title": "University’s first ‘micro-qualification’ graduates: ‘This sort of thing isn’t usually for us’",
+      "description": "Eleven women complete skills course taught in part of Bristol where few usually go on to higher education Mak Minall, a 36-year-old mother of two, admitted she was suffering from an attack of impostor syndrome as she waited for her graduation ceremony on Monday in one of the University of Bristol’s grandest buildings to begin. “I was a teenage mum and girls from our area just don’t get to do things like this,” Minall said. “People like us lead complicated lives with kids, bills, caring responsibilities – experiences that don’t appear on the normal university application. This sort of thing isn’t usually for us.” Continue reading...",
+      "link": "https://www.theguardian.com/education/2026/dec/15/bristol-university-micro-qualification-graduates",
+      "image": "https://i.guim.co.uk/img/media/8d2d10fd684d0e9bd04fd9bc21cad7bc2079c32a/560_0_6676_5340/master/6676.jpg?width=140&quality=85&auto=format&fit=max&s=19406121ed0bb0a2f55c3930b30348da",
+      "pubDate": "2026-12-15T07:00:15Z",
+      "pubMs": 1797318015000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/commentisfree/2026/dec/15/gen-z-maligned-generation-employers-britain",
+      "title": "Ignore the brickbats: gen Z is the most maligned generation – yet it offers the most hope for all our futures | Polly Toynbee",
+      "description": "Mocked by their elders, shunned by employers – the young are blamed for all the ills of a Britain they didn’t create. They deserve better Since the dawn of time, old (but not necessarily wise) people have believed that the next generation is taking civilisation to hell in a handcart. Young people are idle, frivolous and ignorant – but any other epithet will do. At the same time there is often an abiding belief in a lost golden age, usually located just over the horizon of living memory, somewhere in our grandparents’ mistily imagined youth and childhood. The depressing conviction that things are always getting worse is deeply ingrained in human nature. Maybe we should just laugh it off as miserabilism creeping up on old people. But research by Prof Bobby Duffy , of King’s College London, delivers a new, alarming finding: gen Z, aged 14-29, are exceptionally despised and denigrated. They are more emphatically and damagingly stereotyped than were their predecessors, millennials (now aged 30-45) or gen Xers (46-61). Polly Toynbee is a Guardian columnist Continue reading...",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/15/gen-z-maligned-generation-employers-britain",
+      "image": "https://i.guim.co.uk/img/media/f2d18ddefa5a51775fe5f8f0f5a9fd2c4bddbbdd/993_133_3443_2755/master/3443.jpg?width=140&quality=85&auto=format&fit=max&s=8c4e5aa1e5e7bcb7362494800a9b5002",
+      "pubDate": "2026-12-15T07:00:15Z",
+      "pubMs": 1797318015000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/commentisfree/2026/dec/15/the-end-of-primary-school-brings-home-the-hardest-lesson-of-parenting-you-dont-get-to-do-it-all-again",
+      "title": "The end of primary school brings home the hardest lesson of parenting: you don’t get to do it all again | Myke Bartlett",
+      "description": "As our 11-year-old dons her uniform for the last time, I won’t miss the WhatsApp groups and school lunches but I will miss the possibilities they brought This week, our 11-year-old will don her school uniform for the last time and run into the waves at Cottesloe Beach. It’s a rite of passage for Perth primary school kids who, mid-December, arrive in buses to get soaked and salty en masse, having already covered their leavers’ shirts with scrawled Texta messages. It’s a rite of passage for parents too. In our household, this surf run marks the last of the primary school lunches. The last of the sports carnival cake stalls. The last dad’s camp. The end of at least eight different WhatsApp groups. I don’t think I’ll miss any of those things, but I will miss the possibilities they brought. Sign up for the Breaking News Australia email Myke Bartlett is a writer and critic Continue reading...",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/15/the-end-of-primary-school-brings-home-the-hardest-lesson-of-parenting-you-dont-get-to-do-it-all-again",
+      "image": "https://i.guim.co.uk/img/media/f8abee00c502c9cb4441cc1ad396b881e8f27132/710_0_3787_3030/master/3787.jpg?width=140&quality=85&auto=format&fit=max&s=49438dd59c82d885d8a1b0934274f95d",
+      "pubDate": "2026-12-15T01:50:31Z",
+      "pubMs": 1797299431000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/technology/harvard-researchers-map-2-000-ai-studies-and-find-young-learners-left-out/2026/12",
+      "title": "Harvard Researchers Map 2,000 AI Studies and Find Young Learners Left Out",
+      "description": "The vast majority of studies about AI and learning tend to focus on college students.",
+      "link": "https://www.edweek.org/technology/harvard-researchers-map-2-000-ai-studies-and-find-young-learners-left-out/2026/12",
+      "image": "",
+      "pubDate": "2026-12-15T00:27:00Z",
+      "pubMs": 1797294420000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/policy-politics/the-debate-over-the-ten-commandments-in-classrooms-wont-be-resolved-in-the-near-term/2026/12",
+      "title": "The Debate Over the Ten Commandments in Classrooms Won't Be Resolved in the Near Term",
+      "description": "The Supreme Court declined to hear a case on state laws mandating Ten Commandments classroom displays.",
+      "link": "https://www.edweek.org/policy-politics/the-debate-over-the-ten-commandments-in-classrooms-wont-be-resolved-in-the-near-term/2026/12",
+      "image": "",
+      "pubDate": "2026-12-14T22:01:30Z",
+      "pubMs": 1797285690000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/teaching-learning/what-teachers-really-think-about-holiday-gifts-from-students-and-parents/2026/12",
+      "title": "What Teachers Really Think About Holiday Gifts From Students and Parents",
+      "description": "Only a few states set strict limits on teacher gifts, but educators have their own mores.",
+      "link": "https://www.edweek.org/teaching-learning/what-teachers-really-think-about-holiday-gifts-from-students-and-parents/2026/12",
+      "image": "",
+      "pubDate": "2026-12-14T21:54:37Z",
+      "pubMs": 1797285277000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/teaching-learning/how-special-education-leaders-plan-to-support-students-in-2027/2026/12",
+      "title": "How Special Education Leaders Plan to Support Students in 2027",
+      "description": "Special educators hope the new year will bring fresh opportunities to build students' independence",
+      "link": "https://www.edweek.org/teaching-learning/how-special-education-leaders-plan-to-support-students-in-2027/2026/12",
+      "image": "",
+      "pubDate": "2026-12-14T21:21:48Z",
+      "pubMs": 1797283308000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/teaching-learning/opinion-how-ai-threatens-productive-struggle-in-math/2026/12",
+      "title": "How AI Threatens Productive Struggle in Math (Opinion)",
+      "description": "When a machine can do the work, a human might be left wondering, Why bother?",
+      "link": "https://www.edweek.org/teaching-learning/opinion-how-ai-threatens-productive-struggle-in-math/2026/12",
+      "image": "",
+      "pubDate": "2026-12-14T21:04:54Z",
+      "pubMs": 1797282294000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cx62pmdmr5ndo?at_medium=RSS&at_campaign=rss",
+      "title": "Education committee holds special sitting about Givan's row with former top civil servant",
+      "description": "Stormont's education committee has agreed to seek further meetings with the head of the civil service over an ongoing row between the minister Paul Givan and a former top civil servant.",
+      "link": "https://www.bbc.co.uk/news/articles/cx62pmdmr5ndo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13d6/live/b44b5620-67d0-11f0-aedc-2b50f43b93da.png",
+      "pubDate": "2026-12-14T20:40:17Z",
+      "pubMs": 1797280817000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/teaching-learning/should-schools-retain-3rd-graders-who-are-behind-in-math-one-state-is-trying-it/2026/12",
+      "title": "Should Schools Retain 3rd Graders Who Are Behind in Math? One State Is Trying It",
+      "description": "West Virginia schools will retain 3rd grade students with low test scores in math or English/language arts.",
+      "link": "https://www.edweek.org/teaching-learning/should-schools-retain-3rd-graders-who-are-behind-in-math-one-state-is-trying-it/2026/12",
+      "image": "",
+      "pubDate": "2026-12-14T20:30:13Z",
+      "pubMs": 1797280213000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/opinion/views/2026/12/14/hey-how-can-i-make-800k-adjunct-opinion",
+      "title": "Hey, How Can I Make $800K as an Adjunct?",
+      "description": "Hey, How Can I Make $800K as an Adjunct? Elizabeth Redden Mon, 12/14/2026 - 09:35 AM I was outraged by the professor who made nearly $800,000. Then I wanted to know her secret. Byline(s) Jennifer Kady Stanton Hey, How Can I Make $800K as an Adjunct? Elizabeth Redden Mon, 12/14/2026 - 09:35 AM I was outraged by the professor who made nearly $800,000. Then I wanted to know her secret. Byline(s) Jennifer Kady Stanton",
+      "link": "https://www.insidehighered.com/opinion/views/2026/12/14/hey-how-can-i-make-800k-adjunct-opinion",
+      "image": "",
+      "pubDate": "2026-12-14T14:35:00Z",
+      "pubMs": 1797258900000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/quick-takes/2026/12/14/penn-state-sells-3-campuses-1-each",
+      "title": "Penn State Sells 3 Campuses for $1 Each",
+      "description": "Penn State Sells 3 Campuses for $1 Each Susan H. Greenberg Mon, 12/14/2026 - 03:00 AM Byline(s) Susan H. Greenberg Penn State Sells 3 Campuses for $1 Each Susan H. Greenberg Mon, 12/14/2026 - 03:00 AM Byline(s) Susan H. Greenberg",
+      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/14/penn-state-sells-3-campuses-1-each",
+      "image": "",
+      "pubDate": "2026-12-14T08:00:00Z",
+      "pubMs": 1797235200000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/opinion/columns/confessions-community-college-dean/2026/12/14/notes-middle-states-conference",
+      "title": "Notes on the Middle States Conference: Looking a Little Lost",
+      "description": "Notes on the Middle States Conference: Looking a Little Lost Sara Brady Mon, 12/14/2026 - 03:00 AM Accreditors are under fire from the current administration, and the way forward isn’t obvious. Byline(s) Matt Reed Notes on the Middle States Conference: Looking a Little Lost Sara Brady Mon, 12/14/2026 - 03:00 AM Accreditors are under fire from the current administration, and the way forward isn’t obvious. Byline(s) Matt Reed",
+      "link": "https://www.insidehighered.com/opinion/columns/confessions-community-college-dean/2026/12/14/notes-middle-states-conference",
+      "image": "",
+      "pubDate": "2026-12-14T08:00:00Z",
+      "pubMs": 1797235200000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/quick-takes/2026/12/14/congress-blocks-omb-grant-rule-again",
+      "title": "Congress Blocks OMB Grant Rule Again",
+      "description": "Congress Blocks OMB Grant Rule Again Katherine Knott Mon, 12/14/2026 - 03:00 AM Byline(s) Katherine Knott Congress Blocks OMB Grant Rule Again Katherine Knott Mon, 12/14/2026 - 03:00 AM Byline(s) Katherine Knott",
+      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/14/congress-blocks-omb-grant-rule-again",
+      "image": "",
+      "pubDate": "2026-12-14T08:00:00Z",
+      "pubMs": 1797235200000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/tech-innovation/administrative-tech/2026/12/14/2026-year-higher-ed-cyber-hack",
+      "title": "The Year of the Higher Ed Cyber Hack",
+      "description": "The Year of the Higher Ed Cyber Hack kathryn.palmer… Mon, 12/14/2026 - 03:00 AM Increasingly sophisticated artificial intelligence tools have lowered the skill level required to hack systems that support higher education. One expert calls it “the tip of the iceberg.” Byline(s) Kathryn Palmer The Year of the Higher Ed Cyber Hack kathryn.palmer… Mon, 12/14/2026 - 03:00 AM Increasingly sophisticated artificial intelligence tools have lowered the skill level required to hack systems that support higher education. One expert calls it “the tip of the iceberg.” Byline(s) Kathryn Palmer",
+      "link": "https://www.insidehighered.com/news/tech-innovation/administrative-tech/2026/12/14/2026-year-higher-ed-cyber-hack",
+      "image": "",
+      "pubDate": "2026-12-14T08:00:00Z",
+      "pubMs": 1797235200000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/student-success/health-wellness/2026/12/14/overlooked-work-suicide-postvention",
+      "title": "The Overlooked Work of Suicide Postvention",
+      "description": "The Overlooked Work of Suicide Postvention Joshua.Bay Mon, 12/14/2026 - 03:00 AM A partnership between the University of Tennessee System and The Jed Foundation aims to strengthen support across five campuses following suicide loss. Byline(s) Joshua Bay The Overlooked Work of Suicide Postvention Joshua.Bay Mon, 12/14/2026 - 03:00 AM A partnership between the University of Tennessee System and The Jed Foundation aims to strengthen support across five campuses following suicide loss. Byline(s) Joshua Bay",
+      "link": "https://www.insidehighered.com/news/student-success/health-wellness/2026/12/14/overlooked-work-suicide-postvention",
+      "image": "",
+      "pubDate": "2026-12-14T08:00:00Z",
+      "pubMs": 1797235200000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/government/student-aid-policy/2026/12/14/cost-ending-state-tuition-noncitizens",
+      "title": "Counting the Cost of Ending In-State Tuition for Undocumented Students",
+      "description": "Counting the Cost of Ending In-State Tuition for Undocumented Students Olivia.sanchez Mon, 12/14/2026 - 03:00 AM Advocates believe that pricing undocumented students out of public, four-year colleges will affect institutions’ enrollment, tuition revenue and campus morale. Byline(s) Olivia Sanchez Counting the Cost of Ending In-State Tuition for Undocumented Students Olivia.sanchez Mon, 12/14/2026 - 03:00 AM Advocates believe that pricing undocumented students out of public, four-year colleges will affect institutions’ enrollment, tuition revenue and campus morale. Byline(s) Olivia Sanchez",
+      "link": "https://www.insidehighered.com/news/government/student-aid-policy/2026/12/14/cost-ending-state-tuition-noncitizens",
+      "image": "",
+      "pubDate": "2026-12-14T08:00:00Z",
+      "pubMs": 1797235200000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/quick-takes/2026/12/14/ed-uses-ai-review-civil-rights-complaints",
+      "title": "Education Dept. Uses AI to Review Civil Rights Complaints",
+      "description": "Education Dept. Uses AI to Review Civil Rights Complaints jessica.blake@… Mon, 12/14/2026 - 03:00 AM Byline(s) Jessica Blake Education Dept. Uses AI to Review Civil Rights Complaints jessica.blake@… Mon, 12/14/2026 - 03:00 AM Byline(s) Jessica Blake",
+      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/14/ed-uses-ai-review-civil-rights-complaints",
+      "image": "",
+      "pubDate": "2026-12-14T08:00:00Z",
+      "pubMs": 1797235200000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/governance/trustees-regents/2026/12/14/university-minnesota-returns-land-local-tribe",
+      "title": "University of Minnesota Returns Land to Tribe",
+      "description": "University of Minnesota Returns Land to Tribe Sara Weissman Mon, 12/14/2026 - 03:00 AM The Fond du Lac Band says it’s the biggest land return made by any university nationwide. Byline(s) Sara Weissman University of Minnesota Returns Land to Tribe Sara Weissman Mon, 12/14/2026 - 03:00 AM The Fond du Lac Band says it’s the biggest land return made by any university nationwide. Byline(s) Sara Weissman",
+      "link": "https://www.insidehighered.com/news/governance/trustees-regents/2026/12/14/university-minnesota-returns-land-local-tribe",
+      "image": "",
+      "pubDate": "2026-12-14T08:00:00Z",
+      "pubMs": 1797235200000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/opinion/career-advice/carpe-careers/2026/12/14/advantages-low-stakes-networking-opinion",
+      "title": "The Advantages of Low-Stakes Networking",
+      "description": "The Advantages of Low-Stakes Networking Elizabeth Redden Mon, 12/14/2026 - 03:00 AM Don’t wait until the end of your graduate program to start building your networking skills. Byline(s) Karen Friedlander The Advantages of Low-Stakes Networking Elizabeth Redden Mon, 12/14/2026 - 03:00 AM Don’t wait until the end of your graduate program to start building your networking skills. Byline(s) Karen Friedlander",
+      "link": "https://www.insidehighered.com/opinion/career-advice/carpe-careers/2026/12/14/advantages-low-stakes-networking-opinion",
+      "image": "",
+      "pubDate": "2026-12-14T08:00:00Z",
+      "pubMs": 1797235200000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
       "verificationStatus": "discovered"
     },
     {
@@ -277,10 +739,10 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "edweek:https://www.edweek.org/technology/more-high-schools-offer-ai-and-computer-science-courses-but-few-students-enroll/2026/12",
+      "id": "edweek:https://www.edweek.org/teaching-learning/more-high-schools-offer-ai-and-computer-science-courses-but-few-students-enroll/2026/12",
       "title": "More High Schools Offer AI and Computer Science Courses, But Few Students Enroll",
       "description": "The challenge of teaching about AI is bumping up against concerns about the overuse of technology.",
-      "link": "https://www.edweek.org/technology/more-high-schools-offer-ai-and-computer-science-courses-but-few-students-enroll/2026/12",
+      "link": "https://www.edweek.org/teaching-learning/more-high-schools-offer-ai-and-computer-science-courses-but-few-students-enroll/2026/12",
       "image": "",
       "pubDate": "2026-12-11T20:42:40Z",
       "pubMs": 1797021760000,
@@ -409,226 +871,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "inside-higher-ed:https://www.insidehighered.com/news/governance/accreditation/2026/12/11/house-hearing-kent-defends-aba-accreditation-decision",
-      "title": "At House Hearing, Kent Defends ABA Accreditation Decision",
-      "description": "At House Hearing, Kent Defends ABA Accreditation Decision jessica.blake@… Fri, 12/11/2026 - 03:00 AM Several Democrats raised concerns about how ending federal recognition for the law school accreditor could impact student veterans and accused the Trump administration of weaponizing accreditation. Byline(s) Jessica Blake At House Hearing, Kent Defends ABA Accreditation Decision jessica.blake@… Fri, 12/11/2026 - 03:00 AM Several Democrats raised concerns about how ending federal recognition for the law school accreditor could impact student veterans and accused the Trump administration of weaponizing accreditation. Byline(s) Jessica Blake",
-      "link": "https://www.insidehighered.com/news/governance/accreditation/2026/12/11/house-hearing-kent-defends-aba-accreditation-decision",
-      "image": "",
-      "pubDate": "2026-12-11T08:00:00Z",
-      "pubMs": 1796976000000,
-      "sourceId": "inside-higher-ed",
-      "source": "Inside Higher Ed",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "inside-higher-ed:https://www.insidehighered.com/news/quick-takes/2026/12/11/uk-board-takes-power-pick-deans-after-controversial-hire",
-      "title": "Kentucky Board Reclaims Power to Pick Deans After Controversial Law School Hire",
-      "description": "Kentucky Board Reclaims Power to Pick Deans After Controversial Law School Hire Emma Whitford Fri, 12/11/2026 - 03:00 AM Byline(s) Emma Whitford Kentucky Board Reclaims Power to Pick Deans After Controversial Law School Hire Emma Whitford Fri, 12/11/2026 - 03:00 AM Byline(s) Emma Whitford",
-      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/11/uk-board-takes-power-pick-deans-after-controversial-hire",
-      "image": "",
-      "pubDate": "2026-12-11T08:00:00Z",
-      "pubMs": 1796976000000,
-      "sourceId": "inside-higher-ed",
-      "source": "Inside Higher Ed",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "inside-higher-ed:https://www.insidehighered.com/news/faculty/research/2026/12/11/survey-many-research-faculty-faced-grant-disruptions",
-      "title": "Large Share of Research Faculty Faced Grant Disruptions, Survey Finds",
-      "description": "Large Share of Research Faculty Faced Grant Disruptions, Survey Finds Ryan Quinn Fri, 12/11/2026 - 03:00 AM The newly released working paper also found more R-1 faculty disagreed than agreed with pro-Palestinian protesters’ methods on their campuses. Byline(s) Ryan Quinn Large Share of Research Faculty Faced Grant Disruptions, Survey Finds Ryan Quinn Fri, 12/11/2026 - 03:00 AM The newly released working paper also found more R-1 faculty disagreed than agreed with pro-Palestinian protesters’ methods on their campuses. Byline(s) Ryan Quinn",
-      "link": "https://www.insidehighered.com/news/faculty/research/2026/12/11/survey-many-research-faculty-faced-grant-disruptions",
-      "image": "",
-      "pubDate": "2026-12-11T08:00:00Z",
-      "pubMs": 1796976000000,
-      "sourceId": "inside-higher-ed",
-      "source": "Inside Higher Ed",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "inside-higher-ed:https://www.insidehighered.com/news/student-success/college-experience/2026/12/11/preparing-students-changing-world",
-      "title": "Preparing Students for a Changing World",
-      "description": "Preparing Students for a Changing World Joshua.Bay Fri, 12/11/2026 - 03:00 AM Four higher ed experts explore how institutions can support students’ academic, personal and career development. Byline(s) Joshua Bay Preparing Students for a Changing World Joshua.Bay Fri, 12/11/2026 - 03:00 AM Four higher ed experts explore how institutions can support students’ academic, personal and career development. Byline(s) Joshua Bay",
-      "link": "https://www.insidehighered.com/news/student-success/college-experience/2026/12/11/preparing-students-changing-world",
-      "image": "",
-      "pubDate": "2026-12-11T08:00:00Z",
-      "pubMs": 1796976000000,
-      "sourceId": "inside-higher-ed",
-      "source": "Inside Higher Ed",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "inside-higher-ed:https://www.insidehighered.com/opinion/columns/debatable-ideas/2026/12/11/right-and-wrong-fires-statement-academic-freedom",
-      "title": "What’s Right and Wrong with FIRE’s Statement on Academic Freedom",
-      "description": "What’s Right and Wrong with FIRE’s Statement on Academic Freedom Sara Brady Fri, 12/11/2026 - 03:00 AM My larger concerns are about FIRE’s willingness to embrace institutional and government control over higher education and undermine the faculty. Byline(s) John K. Wilson What’s Right and Wrong with FIRE’s Statement on Academic Freedom Sara Brady Fri, 12/11/2026 - 03:00 AM My larger concerns are about FIRE’s willingness to embrace institutional and government control over higher education and undermine the faculty. Byline(s) John K. Wilson",
-      "link": "https://www.insidehighered.com/opinion/columns/debatable-ideas/2026/12/11/right-and-wrong-fires-statement-academic-freedom",
-      "image": "",
-      "pubDate": "2026-12-11T08:00:00Z",
-      "pubMs": 1796976000000,
-      "sourceId": "inside-higher-ed",
-      "source": "Inside Higher Ed",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "inside-higher-ed:https://www.insidehighered.com/opinion/columns/confessions-community-college-dean/2026/12/11/yes-health-insurance-killing-us",
-      "title": "Yes, Health Insurance Is Killing Us",
-      "description": "Yes, Health Insurance Is Killing Us Sara Brady Fri, 12/11/2026 - 03:00 AM The rest of the world figured this out a long time ago. Byline(s) Matt Reed Yes, Health Insurance Is Killing Us Sara Brady Fri, 12/11/2026 - 03:00 AM The rest of the world figured this out a long time ago. Byline(s) Matt Reed",
-      "link": "https://www.insidehighered.com/opinion/columns/confessions-community-college-dean/2026/12/11/yes-health-insurance-killing-us",
-      "image": "",
-      "pubDate": "2026-12-11T08:00:00Z",
-      "pubMs": 1796976000000,
-      "sourceId": "inside-higher-ed",
-      "source": "Inside Higher Ed",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "inside-higher-ed:https://www.insidehighered.com/news/faculty/teaching/2026/12/11/suny-canton-professor-boosted-grades-money",
-      "title": "SUNY Canton ‘Failed’ to Stop Professor Who Improved Grades for Money",
-      "description": "SUNY Canton ‘Failed’ to Stop Professor Who Improved Grades for Money Emma Whitford Fri, 12/11/2026 - 03:00 AM Between 2018 and 2023, chemistry professor Rajiv Narula solicited more than $11,000 from students in exchange for extra credit. The New York inspector general says university officials knew about the schemes but did not report him. Byline(s) Emma Whitford SUNY Canton ‘Failed’ to Stop Professor Who Improved Grades for Money Emma Whitford Fri, 12/11/2026 - 03:00 AM Between 2018 and 2023, chemistry professor Rajiv Narula solicited more than $11,000 from students in exchange for extra credit. The New York inspector general says university officials knew about the schemes but did not report him. Byline(s) Emma Whitford",
-      "link": "https://www.insidehighered.com/news/faculty/teaching/2026/12/11/suny-canton-professor-boosted-grades-money",
-      "image": "",
-      "pubDate": "2026-12-11T08:00:00Z",
-      "pubMs": 1796976000000,
-      "sourceId": "inside-higher-ed",
-      "source": "Inside Higher Ed",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "inside-higher-ed:https://www.insidehighered.com/news/quick-takes/2026/12/11/openai-gives-gw-748m-maternal-infant-health-research",
-      "title": "OpenAI Gives GW $74.8M for Maternal, Infant Health Research",
-      "description": "OpenAI Gives GW $74.8M for Maternal, Infant Health Research kathryn.palmer… Fri, 12/11/2026 - 03:00 AM Byline(s) Kathryn Palmer OpenAI Gives GW $74.8M for Maternal, Infant Health Research kathryn.palmer… Fri, 12/11/2026 - 03:00 AM Byline(s) Kathryn Palmer",
-      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/11/openai-gives-gw-748m-maternal-infant-health-research",
-      "image": "",
-      "pubDate": "2026-12-11T08:00:00Z",
-      "pubMs": 1796976000000,
-      "sourceId": "inside-higher-ed",
-      "source": "Inside Higher Ed",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "inside-higher-ed:https://www.insidehighered.com/opinion/columns/everything-fine/2026/12/11/boundaries-arent-buzzword-theyre-skill",
-      "title": "Boundaries Aren’t a Buzzword. They’re a Skill.",
-      "description": "Boundaries Aren’t a Buzzword. They’re a Skill. sara.custer@in… Fri, 12/11/2026 - 03:00 AM How to practice saying no—even to your family—and other tips for rethinking what a break actually looks like this holiday season. Byline(s) Jessi Gold Boundaries Aren’t a Buzzword. They’re a Skill. sara.custer@in… Fri, 12/11/2026 - 03:00 AM How to practice saying no—even to your family—and other tips for rethinking what a break actually looks like this holiday season. Byline(s) Jessi Gold",
-      "link": "https://www.insidehighered.com/opinion/columns/everything-fine/2026/12/11/boundaries-arent-buzzword-theyre-skill",
-      "image": "",
-      "pubDate": "2026-12-11T08:00:00Z",
-      "pubMs": 1796976000000,
-      "sourceId": "inside-higher-ed",
-      "source": "Inside Higher Ed",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "inside-higher-ed:https://www.insidehighered.com/news/quick-takes/2026/12/11/longtime-house-education-committee-leader-ousted",
-      "title": "Connecticut Rep Tapped to Lead House Education Committee",
-      "description": "Connecticut Rep Tapped to Lead House Education Committee Katherine Knott Fri, 12/11/2026 - 03:00 AM Byline(s) Katherine Knott Connecticut Rep Tapped to Lead House Education Committee Katherine Knott Fri, 12/11/2026 - 03:00 AM Byline(s) Katherine Knott",
-      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/11/longtime-house-education-committee-leader-ousted",
-      "image": "",
-      "pubDate": "2026-12-11T08:00:00Z",
-      "pubMs": 1796976000000,
-      "sourceId": "inside-higher-ed",
-      "source": "Inside Higher Ed",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "guardian-education:https://www.theguardian.com/commentisfree/2026/dec/11/george-orwell-father-son-nineteen-eighty-four-gcse-english-curriculum",
       "title": "My father, George Orwell, knew how to defeat misinformation. Of course young people should study his work | Richard Blair",
       "description": "Changes to the English GCSE will axe Orwell along with a host of 20th-century greats. But students need his values of clarity and honesty more than ever Two weeks ago Lucy Powell, the education secretary, revealed her bold plans for the modern literature category of GCSE English: it will now only include texts published from 1960 onwards rather than 1914. This was not a gentle pruning of dead wood, which would probably have required endless meetings to thrash out the texts to be kept and discarded. Instead, they plan to take a chainsaw to 45 years of the modern literary tree. Problem solved! What a gross piece of pointless vandalism to inflict on our children. Among those swept up in this exercise are many of the country’s great authors, who I think deserve to be taught in schools. The change would exclude staples such as William Golding’s 1954 novel Lord of the Flies and JB Priestley’s 1945 play An Inspector Calls. It would also exclude – and here I must declare my hand – my father, George Orwell, whose real name was Eric Arthur Blair. He finally lost his fight with tuberculosis in January 1950, but not before he had finished what was to be his last novel, the dystopian Nineteen E",
@@ -739,50 +981,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "edweek:https://www.edweek.org/education/opinion-the-education-perspectives-that-captured-your-attention-this-year/2026/12",
-      "title": "The Education Perspectives That Captured Your Attention This Year (Opinion)",
-      "description": "Reading, math, accountability and more: Here are the buzziest takes from 2026.",
-      "link": "https://www.edweek.org/education/opinion-the-education-perspectives-that-captured-your-attention-this-year/2026/12",
-      "image": "",
-      "pubDate": "2026-12-10T20:26:11Z",
-      "pubMs": 1796934371000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/events/k-12-essentials-forum/preparing-teachers-for-an-ai-heavy-world",
-      "title": "Preparing Teachers for an AI-Heavy World",
-      "description": "Join this free virtual event tackling critical questions about how to prepare teachers to use AI responsibly and effectively.",
-      "link": "https://www.edweek.org/events/k-12-essentials-forum/preparing-teachers-for-an-ai-heavy-world",
-      "image": "",
-      "pubDate": "2026-12-10T19:00:00Z",
-      "pubMs": 1796929200000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "bbc-education:https://www.bbc.co.uk/news/articles/ck205ypgqlv5o?at_medium=RSS&at_campaign=rss",
       "title": "Bangor University to get £9m in emergency funding",
       "description": "It will receive the money from the Welsh government after concerns about its future.",
@@ -802,94 +1000,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "guardian-education:https://www.theguardian.com/commentisfree/2026/dec/10/the-guardian-view-on-vocational-gcses-new-qualifications-must-lead-to-good-jobs",
-      "title": "The Guardian view on vocational GCSEs: new qualifications must lead to good jobs | Editorial",
-      "description": "Lucy Powell will need to learn from the past to make her technical education plans for England work Kemi Badenoch’s response to the education reforms announced last week by Labour’s education secretary, Lucy Powell, was intemperate and insulting. Since neither the Conservatives nor any other party advocates higher education for all, there ought to be common ground on the need for schools to cater for a range of abilities and aspirations. The aim of most teenagers leaving school in England is to find a job. It is widely accepted that disengagement from education is linked to later difficulties in finding employment. This was a key theme of Alan Milburn’s recent report on young people and work. When the status quo isn’t working, change makes sense. The ditching of the so-called Ebacc, which adds a humanities and a foreign language option to compulsory English, maths and science GCSEs, was recommended in the curriculum review led by Prof Becky Francis. So were changes to the rules about maths and English retakes, which have left too many young people trapped in a demoralising cycle. In future, teenagers will have more choice, and this increased range is a reason to celebrate. GCSEs in",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/10/the-guardian-view-on-vocational-gcses-new-qualifications-must-lead-to-good-jobs",
-      "image": "https://i.guim.co.uk/img/media/49fb016a9760e8c372995be41df96ca1c0f1e3a5/740_0_4204_3363/master/4204.jpg?width=140&quality=85&auto=format&fit=max&s=1aff820a8264a88572dff0aa118e2cba",
-      "pubDate": "2026-12-10T18:25:34Z",
-      "pubMs": 1796927134000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cxnv4974dp8eo?at_medium=RSS&at_campaign=rss",
-      "title": "Former top civil servant claims he was subjected to 'sectarian harassment' by Paul Givan",
-      "description": "The claims about Paul Givan come in a letter from Mark Browne to the chair and vice-chair of Stormont's Education Committee.",
-      "link": "https://www.bbc.co.uk/news/articles/cxnv4974dp8eo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a103/live/0acf2ff0-f4be-11f1-a177-cdd300155b36.png",
-      "pubDate": "2026-12-10T18:13:14Z",
-      "pubMs": 1796926394000,
-      "sourceId": "bbc-education",
-      "source": "BBC Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/teaching-learning/opinion-can-this-ai-tutor-turbocharge-math-learning/2026/12",
-      "title": "Can This AI Tutor Turbocharge Math Learning? (Opinion)",
-      "description": "Teachers aren't needed for this math tutor, even when students stumble, says its creator.",
-      "link": "https://www.edweek.org/teaching-learning/opinion-can-this-ai-tutor-turbocharge-math-learning/2026/12",
-      "image": "",
-      "pubDate": "2026-12-10T11:00:00Z",
-      "pubMs": 1796900400000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/leadership/8-free-cheat-sheets-to-help-educators-navigate-their-toughest-challenges/2026/12",
-      "title": "8 Free Cheat Sheets to Help Educators Navigate Their Toughest Challenges",
-      "description": "Download these handy resources with expert tips and best practices.",
-      "link": "https://www.edweek.org/leadership/8-free-cheat-sheets-to-help-educators-navigate-their-toughest-challenges/2026/12",
-      "image": "",
-      "pubDate": "2026-12-10T11:00:00Z",
-      "pubMs": 1796900400000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
       "verificationStatus": "discovered"
     },
     {
@@ -937,50 +1047,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "edweek:https://www.edweek.org/leadership/opinion-why-i-wish-my-high-school-would-drop-parent-teacher-conferences/2026/12",
-      "title": "Why I Wish My High School Would Drop Parent-Teacher Conferences (Opinion)",
-      "description": "They are exhausting and send the wrong message about learning to students and parents.",
-      "link": "https://www.edweek.org/leadership/opinion-why-i-wish-my-high-school-would-drop-parent-teacher-conferences/2026/12",
-      "image": "",
-      "pubDate": "2026-12-09T20:51:59Z",
-      "pubMs": 1796849519000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/policy-politics/trump-admin-ramps-up-efforts-on-parental-rights-and-student-gender-policies/2026/12",
-      "title": "Trump Admin. Ramps Up Efforts on Parental Rights and Student Gender Policies",
-      "description": "The Justice Department suggests the adoption of rules making it easier for parents to assert their rights.",
-      "link": "https://www.edweek.org/policy-politics/trump-admin-ramps-up-efforts-on-parental-rights-and-student-gender-policies/2026/12",
-      "image": "",
-      "pubDate": "2026-12-09T17:40:21Z",
-      "pubMs": 1796838021000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "bbc-education:https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss",
       "title": "More universities at risk of going bust, report says",
       "description": "The National Audit Office says 44,000 students are at institutions that could fold within a year",
@@ -1003,28 +1069,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
-      "title": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
-      "description": "Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo, drew concerns for years. Harvard said she has left the university This story was supported by the Pulitzer Center . Harvard University has for years been warned by experts that one of its managers has used social media and other outlets to champion a sanctioned rebel movement that is backed by Rwanda and accused of war crimes in the eastern Democratic Republic of the Congo , a Guardian investigation found. Continue reading...",
-      "link": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
-      "image": "https://i.guim.co.uk/img/media/8d573bc79161d0e805faf329e30f9af74216b7b5/0_0_3000_2400/master/3000.png?width=140&quality=85&auto=format&fit=max&s=fe45a5a65612449fa036fc124963cf95",
-      "pubDate": "2026-12-09T11:00:38Z",
-      "pubMs": 1796814038000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "bbc-education:https://www.bbc.co.uk/news/articles/c623j28p8zlko?at_medium=RSS&at_campaign=rss",
       "title": "AI revision adverts aimed at students banned after making misleading claims",
       "description": "The watchdog says it has banned social media posts promoting AI revision tools that were found to be misleading.",
@@ -1044,28 +1088,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/09/thousands-of-students-at-universities-at-risk-of-closure-says-watchdog",
-      "title": "Up to 44,000 students are at universities facing closure, spending watchdog warns",
-      "description": "National Audit Office says ‘acute financial concerns’ have left 15 institutions in danger of collapse within a year Universities have been urged to be more transparent about their finances after spending watchdogs warned that 44,000 students in England are enrolled at 15 institutions at risk of closure within a year. The National Audit Office said the number of higher education providers at risk of failure had more than doubled in two years and students could be left with loan debts and no final qualification. Continue reading...",
-      "link": "https://www.theguardian.com/education/2026/dec/09/thousands-of-students-at-universities-at-risk-of-closure-says-watchdog",
-      "image": "https://i.guim.co.uk/img/media/b368133137e8bd0e3dfb16d565d4dfa470b2efb7/645_801_3558_2847/master/3558.jpg?width=140&quality=85&auto=format&fit=max&s=a12e1fa3684f3fa25fbc59456a71439d",
-      "pubDate": "2026-12-09T00:01:52Z",
-      "pubMs": 1796774512000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
       "verificationStatus": "discovered"
     },
     {
@@ -1132,28 +1154,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "guardian-education:https://www.theguardian.com/commentisfree/2026/dec/08/tax-rich-fund-schools-invest-clean-energy-guardian-readers-andy-burnham-10-year-plan",
-      "title": "Tax the rich, fund schools and invest in clean energy – what Guardian readers want from Andy Burnham’s 10-year plan",
-      "description": "Ditching first past the post, rejoining the EU and confronting the threat of AI are just some of your suggestions for the PM Andy Burnham is expected to unveil his much-anticipated 10-year plan this month. The prime minister has promised it will “lay a path for this country to go forward”. We asked people in the UK to tell us what they want to see in the plan and the issues they would like Burnham to address. About 400 people responded to an online callout, with the topics discussed ranging from the climate crisis to wealth inequality, AI, housing and the relationship with Europe. Continue reading...",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/08/tax-rich-fund-schools-invest-clean-energy-guardian-readers-andy-burnham-10-year-plan",
-      "image": "https://i.guim.co.uk/img/media/b72743bfb79ef488419a70280021aadc81d5d986/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=bebd2934b1e20082a512489fdf2cb305",
-      "pubDate": "2026-12-08T08:00:54Z",
-      "pubMs": 1796716854000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
       "verificationStatus": "discovered"
     },
     {
@@ -1891,8 +1891,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-14T03:48:42.233229Z",
-      "elapsedMs": 117
+      "checkedAt": "2026-12-15T10:06:57.060832Z",
+      "elapsedMs": 166
     },
     {
       "id": "bbc-education",
@@ -1901,8 +1901,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-14T03:48:44.731277Z",
-      "elapsedMs": 329
+      "checkedAt": "2026-12-15T10:06:59.663357Z",
+      "elapsedMs": 244
     },
     {
       "id": "edweek",
@@ -1911,8 +1911,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-14T03:48:45.060629Z",
-      "elapsedMs": 447
+      "checkedAt": "2026-12-15T10:06:59.907658Z",
+      "elapsedMs": 319
     },
     {
       "id": "inside-higher-ed",
@@ -1921,8 +1921,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-14T03:48:45.508014Z",
-      "elapsedMs": 69
+      "checkedAt": "2026-12-15T10:07:00.226994Z",
+      "elapsedMs": 103
     },
     {
       "id": "guardian-education",
@@ -1931,8 +1931,8 @@
       "ok": true,
       "count": 16,
       "error": "",
-      "checkedAt": "2026-12-14T03:48:45.577474Z",
-      "elapsedMs": 150
+      "checkedAt": "2026-12-15T10:07:00.330086Z",
+      "elapsedMs": 183
     }
   ]
 }

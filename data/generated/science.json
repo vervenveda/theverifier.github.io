@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T03:48:45.920300Z",
+  "generatedAt": "2026-12-15T10:07:00.749888Z",
   "method": "Dedicated specialist publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -9,8 +9,448 @@
     "nature-ai",
     "sciencedaily"
   ],
-  "storyCount": 66,
+  "storyCount": 65,
   "stories": [
+    {
+      "id": "bbc-science:https://www.bbc.co.uk/news/articles/c8vg2yey0dvko?at_medium=RSS&at_campaign=rss",
+      "title": "First area opens in nature reserve expansion project",
+      "description": "Paxton Pits visitors can now explore additional footpaths, bird hides and viewpoints.",
+      "link": "https://www.bbc.co.uk/news/articles/c8vg2yey0dvko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8270/live/e26a2bf0-93e8-11f0-aa4c-d33441192794.jpg",
+      "pubDate": "2026-12-15T06:11:26Z",
+      "pubMs": 1797315086000,
+      "sourceId": "bbc-science",
+      "source": "BBC Science & Environment",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nasa:https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+      "description": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Filaments on the […]",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+      "image": "",
+      "pubDate": "2026-12-15T05:05:00Z",
+      "pubMs": 1797311100000,
+      "sourceId": "nasa",
+      "source": "NASA",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.nasa.gov/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nasa:https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+      "title": "Many Shades of Lake Magadi",
+      "description": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
+      "link": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+      "image": "",
+      "pubDate": "2026-12-15T05:01:00Z",
+      "pubMs": 1797310860000,
+      "sourceId": "nasa",
+      "source": "NASA",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.nasa.gov/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
+      "title": "One of the biggest assumptions about dark matter may be wrong",
+      "description": "A physicist has challenged a decades-old assumption about dark matter, revealing that some primordial black hole models are more natural than widely favored particle theories. The findings could reopen promising avenues in the search for the universe’s elusive missing matter.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
+      "image": "",
+      "pubDate": "2026-12-15T04:26:28Z",
+      "pubMs": 1797308788000,
+      "sourceId": "sciencedaily",
+      "source": "ScienceDaily",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.sciencedaily.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+      "title": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
+      "description": "A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossible for organisms with complex cells. The microscopic creature reproduces at 145°F and can survive exposure to 158°F by forming a protective outer layer. Scientists uncovered special genetic and molecular adaptations that may explain its extraordinary heat tolerance.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+      "image": "",
+      "pubDate": "2026-12-15T03:49:38Z",
+      "pubMs": 1797306578000,
+      "sourceId": "sciencedaily",
+      "source": "ScienceDaily",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.sciencedaily.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+      "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+      "description": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to match current evidence in important cases. The researchers propose a simpler and more consistent explanation that could reshape how students learn chemistry and how scientists understand chemical reactions.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+      "image": "",
+      "pubDate": "2026-12-15T02:53:57Z",
+      "pubMs": 1797303237000,
+      "sourceId": "sciencedaily",
+      "source": "ScienceDaily",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.sciencedaily.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/s41586-026-11525-0",
+      "title": "Retraction Note: In vivo base editing of Chd3 rescues behavioural abnormalities in mice",
+      "description": "Nature, Published online: 15 December 2026; doi:10.1038/s41586-026-11525-0 Retraction Note: In vivo base editing of Chd3 rescues behavioural abnormalities in mice",
+      "link": "https://www.nature.com/articles/s41586-026-11525-0",
+      "image": "",
+      "pubDate": "2026-12-15T00:00:00Z",
+      "pubMs": 1797292800000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nasa:https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+      "title": "NASA Invites Media to Boeing’s Starliner Launch",
+      "description": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed […]",
+      "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+      "image": "",
+      "pubDate": "2026-12-14T21:57:22Z",
+      "pubMs": 1797285442000,
+      "sourceId": "nasa",
+      "source": "NASA",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.nasa.gov/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-science:https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
+      "title": "New environment minister appointed to tackle climate change challenge",
+      "description": "Sera Evans, MS for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
+      "link": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cdc/live/014b68d0-f7d5-11f1-b390-bfacab8ed0b3.jpg",
+      "pubDate": "2026-12-14T19:30:30Z",
+      "pubMs": 1797276630000,
+      "sourceId": "bbc-science",
+      "source": "BBC Science & Environment",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nasa:https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+      "title": "Cyclones Spinning in Opposite Directions",
+      "description": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. Learn more. Text credit: NASA/Kathryn […]",
+      "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+      "image": "",
+      "pubDate": "2026-12-14T19:08:48Z",
+      "pubMs": 1797275328000,
+      "sourceId": "nasa",
+      "source": "NASA",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.nasa.gov/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nasa:https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+      "title": "NASA Data to Discovery Challenge",
+      "description": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
+      "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+      "image": "",
+      "pubDate": "2026-12-14T14:44:48Z",
+      "pubMs": 1797259488000,
+      "sourceId": "nasa",
+      "source": "NASA",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.nasa.gov/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+      "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
+      "description": "A hidden planet up to twice Earth’s mass could be lurking in the distant outskirts of our Solar System. Computer simulations suggest that this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune. The proposed planet is distinct from the larger and better-known Planet Nine hypothesis.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+      "image": "",
+      "pubDate": "2026-12-14T13:02:35Z",
+      "pubMs": 1797253355000,
+      "sourceId": "sciencedaily",
+      "source": "ScienceDaily",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.sciencedaily.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
+      "title": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
+      "description": "A stunning new image from NASA’s Roman Space Telescope reveals thousands of galaxies spanning billions of light-years, including cosmic collisions, ancient galaxies, and remarkable distortions of light caused by gravity. The single snapshot showcases Roman’s extraordinary ability to uncover hidden cosmic structures and investigate some of the universe’s greatest mysteries.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
+      "image": "",
+      "pubDate": "2026-12-14T12:54:38Z",
+      "pubMs": 1797252878000,
+      "sourceId": "sciencedaily",
+      "source": "ScienceDaily",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.sciencedaily.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
+      "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
+      "description": "Ancient Australians deliberately hunted a wide variety of animals nearly 50,000 years ago, using sophisticated ecological knowledge to thrive in an unpredictable climate. The discovery overturns a traditional assumption that early humans only diversified their diets when preferred foods became scarce.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
+      "image": "",
+      "pubDate": "2026-12-14T10:57:00Z",
+      "pubMs": 1797245820000,
+      "sourceId": "sciencedaily",
+      "source": "ScienceDaily",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.sciencedaily.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-science:https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+      "title": "Geminid meteor shower peaks in one of the most active displays of the year",
+      "description": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
+      "link": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/55d6/live/af6a2f60-f595-11f1-8195-9b194497d3ab.jpg",
+      "pubDate": "2026-12-14T08:12:34Z",
+      "pubMs": 1797235954000,
+      "sourceId": "bbc-science",
+      "source": "BBC Science & Environment",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-science:https://www.bbc.co.uk/news/articles/cjlydr0zdxvro?at_medium=RSS&at_campaign=rss",
+      "title": "Landslip leaves 3ft cracks on fast-eroding coast",
+      "description": "Road at Aldbrough collapses in places, but residents say they are \"used to living with\" the problem.",
+      "link": "https://www.bbc.co.uk/news/articles/cjlydr0zdxvro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/84d8/live/9773e950-f554-11f1-a3b0-edb0cfb0b68a.jpg",
+      "pubDate": "2026-12-14T05:59:52Z",
+      "pubMs": 1797227992000,
+      "sourceId": "bbc-science",
+      "source": "BBC Science & Environment",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nasa:https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+      "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+      "description": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Wings of the […]",
+      "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+      "image": "",
+      "pubDate": "2026-12-14T05:05:00Z",
+      "pubMs": 1797224700000,
+      "sourceId": "nasa",
+      "source": "NASA",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.nasa.gov/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nasa:https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+      "title": "Record Heat in California’s Coastal Waters",
+      "description": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+      "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+      "image": "",
+      "pubDate": "2026-12-14T05:01:00Z",
+      "pubMs": 1797224460000,
+      "sourceId": "nasa",
+      "source": "NASA",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.nasa.gov/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
+      "title": "Diamonds aren’t forever at eight times the speed of sound",
+      "description": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact. This unexpected behavior could inspire a new generation of protective materials capable of withstanding extreme conditions.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
+      "image": "",
+      "pubDate": "2026-12-14T04:16:38Z",
+      "pubMs": 1797221798000,
+      "sourceId": "sciencedaily",
+      "source": "ScienceDaily",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.sciencedaily.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261210215159.htm",
+      "title": "Scientists uncover a surprising reason why some children struggle with math",
+      "description": "Mathematical success may depend on more than an ability to work with numbers, with researchers identifying language comprehension and logical reasoning as two of the strongest cognitive predictors of math skills. The findings could transform how educators identify and address the underlying causes of mathematical difficulties.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261210215159.htm",
+      "image": "",
+      "pubDate": "2026-12-14T02:02:12Z",
+      "pubMs": 1797213732000,
+      "sourceId": "sciencedaily",
+      "source": "ScienceDaily",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.sciencedaily.com/",
+      "verificationStatus": "discovered"
+    },
     {
       "id": "bbc-science:https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
       "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
@@ -34,6 +474,248 @@
       "verificationStatus": "discovered"
     },
     {
+      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261212075400.htm",
+      "title": "Widely used osteoarthritis drug just failed its biggest clinical test yet",
+      "description": "A widely prescribed osteoarthritis drug has failed a major clinical test, providing no meaningful improvement in knee pain, physical function, or joint inflammation. The unexpected findings have sent researchers back to the drawing board in their search for more effective treatments.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212075400.htm",
+      "image": "",
+      "pubDate": "2026-12-14T01:08:22Z",
+      "pubMs": 1797210502000,
+      "sourceId": "sciencedaily",
+      "source": "ScienceDaily",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.sciencedaily.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/s41586-026-11527-y",
+      "title": "Author Correction: Mitochondrial origins of the pressure to sleep",
+      "description": "Nature, Published online: 14 December 2026; doi:10.1038/s41586-026-11527-y Author Correction: Mitochondrial origins of the pressure to sleep",
+      "link": "https://www.nature.com/articles/s41586-026-11527-y",
+      "image": "",
+      "pubDate": "2026-12-14T00:00:00Z",
+      "pubMs": 1797206400000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/s41586-026-11517-0",
+      "title": "Retraction Note: Release of a ubiquitin brake activates OsCERK1-triggered immunity in rice",
+      "description": "Nature, Published online: 14 December 2026; doi:10.1038/s41586-026-11517-0 Retraction Note: Release of a ubiquitin brake activates OsCERK1-triggered immunity in rice",
+      "link": "https://www.nature.com/articles/s41586-026-11517-0",
+      "image": "",
+      "pubDate": "2026-12-14T00:00:00Z",
+      "pubMs": 1797206400000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-04090-z",
+      "title": "Is mathematics solved? How AI took over a field in four years",
+      "description": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04090-z And why it might be coming for your discipline next.",
+      "link": "https://www.nature.com/articles/d41586-026-04090-z",
+      "image": "",
+      "pubDate": "2026-12-14T00:00:00Z",
+      "pubMs": 1797206400000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-04039-2",
+      "title": "How the G20 can support disaster resilience",
+      "description": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04039-2 Developing a system for quantifying and assessing resilience can help investors to back effective adaptation projects to protect communities.",
+      "link": "https://www.nature.com/articles/d41586-026-04039-2",
+      "image": "",
+      "pubDate": "2026-12-14T00:00:00Z",
+      "pubMs": 1797206400000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-03984-2",
+      "title": "The best science images of 2026 — Nature ’s picks",
+      "description": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-03984-2 Marvels of microscopy, daring space missions, unusually athletic robots and more.",
+      "link": "https://www.nature.com/articles/d41586-026-03984-2",
+      "image": "",
+      "pubDate": "2026-12-14T00:00:00Z",
+      "pubMs": 1797206400000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-04079-8",
+      "title": "‘Alien genius’: OpenAI’s latest maths claims stun researchers",
+      "description": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04079-8 The firm's latest papers claim to solve famous problems in number theory using connections to computer science.",
+      "link": "https://www.nature.com/articles/d41586-026-04079-8",
+      "image": "",
+      "pubDate": "2026-12-14T00:00:00Z",
+      "pubMs": 1797206400000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-04037-4",
+      "title": "Eat, shoot or leave: how should we handle invasive species?",
+      "description": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04037-4 Academics and activists have long debated whether and how to prevent non-native plants and animals from destroying habitats. A new book shows that there are still no clear answers.",
+      "link": "https://www.nature.com/articles/d41586-026-04037-4",
+      "image": "",
+      "pubDate": "2026-12-14T00:00:00Z",
+      "pubMs": 1797206400000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-04038-3",
+      "title": "‘Unplug’ — the best way to resist the rise of the artificial state",
+      "description": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04038-3 An impassioned, provocative and wide-ranging account asks how increasingly smart machines are threatening democracy.",
+      "link": "https://www.nature.com/articles/d41586-026-04038-3",
+      "image": "",
+      "pubDate": "2026-12-14T00:00:00Z",
+      "pubMs": 1797206400000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-04033-8",
+      "title": "Measles must be eradicated globally — country-wide eliminations are too fragile",
+      "description": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04033-8 Loss of the measles-free status for the United States must be a turning point for global conversations that aim higher.",
+      "link": "https://www.nature.com/articles/d41586-026-04033-8",
+      "image": "",
+      "pubDate": "2026-12-14T00:00:00Z",
+      "pubMs": 1797206400000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-03458-5",
+      "title": "Beyond Marie Skłodowska-Curie: women in science need more than one role model",
+      "description": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-03458-5 The Nobel prize-winning chemist’s achievements are amazing. But why is she the only female scientist that many people can name?",
+      "link": "https://www.nature.com/articles/d41586-026-03458-5",
+      "image": "",
+      "pubDate": "2026-12-14T00:00:00Z",
+      "pubMs": 1797206400000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
       "id": "nasa:https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
       "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
       "description": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year. Kazakhstan […]",
@@ -53,28 +735,6 @@
       ],
       "sourceType": "research institution",
       "sourceHomepage": "https://www.nasa.gov/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-science:https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
-      "title": "Geminid meteor shower to peak overnight in one of the most active displays of the year",
-      "description": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
-      "link": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/55d6/live/af6a2f60-f595-11f1-8195-9b194497d3ab.jpg",
-      "pubDate": "2026-12-13T13:57:23Z",
-      "pubMs": 1797170243000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
       "verificationStatus": "discovered"
     },
     {
@@ -129,28 +789,6 @@
       "image": "",
       "pubDate": "2026-12-13T12:28:40Z",
       "pubMs": 1797164920000,
-      "sourceId": "sciencedaily",
-      "source": "ScienceDaily",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.sciencedaily.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
-      "title": "Astronomers discover a record-breaking pair of supermassive black holes",
-      "description": "NASA’s Chandra X-ray Observatory has helped uncover the closest confirmed pair of supermassive black holes from the first two billion years of cosmic history. Separated by just 570 light-years, the two giants could eventually collide and merge, shedding light on how enormous black holes grow.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
-      "image": "",
-      "pubDate": "2026-12-13T12:14:08Z",
-      "pubMs": 1797164048000,
       "sourceId": "sciencedaily",
       "source": "ScienceDaily",
       "region": "Global / Specialized",
@@ -232,6 +870,28 @@
       "verificationStatus": "discovered"
     },
     {
+      "id": "bbc-science:https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+      "title": "Escaped tiger recaptured alive in India after a week on loose",
+      "description": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
+      "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/632f/live/8acd1ec0-f693-11f1-8f90-d52a49eac251.jpg",
+      "pubDate": "2026-12-13T02:25:54Z",
+      "pubMs": 1797128754000,
+      "sourceId": "bbc-science",
+      "source": "BBC Science & Environment",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
+      "verificationStatus": "discovered"
+    },
+    {
       "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
       "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
       "description": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs and expanding access to lifesaving cancer treatments.",
@@ -273,28 +933,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.sciencedaily.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-science:https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro?at_medium=RSS&at_campaign=rss",
-      "title": "Investigation after hundreds of fish found dead",
-      "description": "The Environment Agency says there has been recent third party repair work to the watercourse.",
-      "link": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fee/live/3e584d70-f635-11f1-bbc1-63997c6f5d9c.jpg",
-      "pubDate": "2026-12-12T15:02:22Z",
-      "pubMs": 1797087742000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
       "verificationStatus": "discovered"
     },
     {
@@ -430,28 +1068,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261209060238.htm",
-      "title": "Venus’ scorching surface may be hiding evidence of a lost watery world",
-      "description": "Venus may be a scorching, inhospitable world today, but its rocks could hold hidden clues to a much wetter past. Using a sophisticated NASA simulation chamber, researchers recreated the planet’s extreme surface conditions and discovered that its atmosphere can transform water-bearing minerals into new minerals capable of surviving intense heat and pressure. These minerals could preserve evidence of a time when Venus had more abundant water, potentially even on its surface.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209060238.htm",
-      "image": "",
-      "pubDate": "2026-12-12T00:41:38Z",
-      "pubMs": 1797036098000,
-      "sourceId": "sciencedaily",
-      "source": "ScienceDaily",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.sciencedaily.com/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "nature-ai:https://www.nature.com/articles/d41586-026-04068-x",
       "title": "US lawmakers block controversial White House science overhaul",
       "description": "Nature, Published online: 12 December 2026; doi:10.1038/d41586-026-04068-x The spending bill averts a government shutdown and, to researchers’ relief, extends a pause on the sweeping White House plan through March.",
@@ -471,204 +1087,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.nature.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nasa:https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
-      "title": "Historical Wind Tunnel Gallery",
-      "description": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of […]",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
-      "image": "",
-      "pubDate": "2026-12-11T19:22:28Z",
-      "pubMs": 1797016948000,
-      "sourceId": "nasa",
-      "source": "NASA",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "research institution",
-      "sourceHomepage": "https://www.nasa.gov/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nasa:https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-      "title": "Basic Object Motion",
-      "description": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general, the motion of any object involves […]",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-      "image": "",
-      "pubDate": "2026-12-11T17:05:34Z",
-      "pubMs": 1797008734000,
-      "sourceId": "nasa",
-      "source": "NASA",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "research institution",
-      "sourceHomepage": "https://www.nasa.gov/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nasa:https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-      "title": "Motion of Free Falling Object",
-      "description": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of […]",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-      "image": "",
-      "pubDate": "2026-12-11T17:04:57Z",
-      "pubMs": 1797008697000,
-      "sourceId": "nasa",
-      "source": "NASA",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "research institution",
-      "sourceHomepage": "https://www.nasa.gov/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nasa:https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-      "title": "Free Fall without Air Resistance",
-      "description": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g: \\[\\LARGE W=m\\cdot g\\ \\] Free Falling the value of g is 9.8 […]",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-      "image": "",
-      "pubDate": "2026-12-11T17:04:40Z",
-      "pubMs": 1797008680000,
-      "sourceId": "nasa",
-      "source": "NASA",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "research institution",
-      "sourceHomepage": "https://www.nasa.gov/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nasa:https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
-      "title": "Falling Object with Air Resistance",
-      "description": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravitational […]",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
-      "image": "",
-      "pubDate": "2026-12-11T17:04:24Z",
-      "pubMs": 1797008664000,
-      "sourceId": "nasa",
-      "source": "NASA",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "research institution",
-      "sourceHomepage": "https://www.nasa.gov/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nasa:https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
-      "title": "Aircraft Motion – Newton’s first law",
-      "description": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the […]",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
-      "image": "",
-      "pubDate": "2026-12-11T17:03:30Z",
-      "pubMs": 1797008610000,
-      "sourceId": "nasa",
-      "source": "NASA",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "research institution",
-      "sourceHomepage": "https://www.nasa.gov/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nasa:https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
-      "title": "Aircraft Translations",
-      "description": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In general, the motion of an object […]",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
-      "image": "",
-      "pubDate": "2026-12-11T17:03:11Z",
-      "pubMs": 1797008591000,
-      "sourceId": "nasa",
-      "source": "NASA",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "research institution",
-      "sourceHomepage": "https://www.nasa.gov/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
-      "title": "Cannabis may be ruining your sleep without you even realizing it",
-      "description": "Cannabis may be doing more harm than good for sleep, according to a decades-long study that linked marijuana use to more fragmented and less efficient sleep. Surprisingly, users generally did not notice the decline in sleep quality detected by wearable monitors.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
-      "image": "",
-      "pubDate": "2026-12-11T13:44:59Z",
-      "pubMs": 1796996699000,
-      "sourceId": "sciencedaily",
-      "source": "ScienceDaily",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.sciencedaily.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
-      "title": "AI beats humans at creative writing but has one surprising weakness",
-      "description": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity. Working together, they achieved a balance of creativity and originality that neither could match independently.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
-      "image": "",
-      "pubDate": "2026-12-11T12:54:29Z",
-      "pubMs": 1796993669000,
-      "sourceId": "sciencedaily",
-      "source": "ScienceDaily",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.sciencedaily.com/",
       "verificationStatus": "discovered"
     },
     {
@@ -694,28 +1112,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "bbc-science:https://www.bbc.co.uk/news/articles/c38x028kqwvno?at_medium=RSS&at_campaign=rss",
-      "title": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
-      "description": "Nick Cheales, from Peebles, has cleared away huge swathes of Himalayan balsam along the River Tweed.",
-      "link": "https://www.bbc.co.uk/news/articles/c38x028kqwvno?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d3c/live/441de9d0-f53c-11f1-9603-853cf5de6bc0.jpg",
-      "pubDate": "2026-12-11T09:28:48Z",
-      "pubMs": 1796981328000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "bbc-science:https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
       "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
       "description": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.",
@@ -735,28 +1131,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
-      "title": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
-      "description": "The Geminid meteor shower is set to light up the night sky on December 13–14, with up to 50 meteors per hour and little interference from the Moon. Unlike most meteor showers, the Geminids originate from a mysterious asteroid rather than a comet. Scientists suspect an ancient cosmic catastrophe may have created the debris that Earth encounters every December. Skywatchers need nothing more than dark skies, patience, and their own eyes.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
-      "image": "",
-      "pubDate": "2026-12-11T05:25:45Z",
-      "pubMs": 1796966745000,
-      "sourceId": "sciencedaily",
-      "source": "ScienceDaily",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.sciencedaily.com/",
       "verificationStatus": "discovered"
     },
     {
@@ -936,50 +1310,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
-      "title": "Astronomers discover the first known “disappearing planet”",
-      "description": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surprising clues about how giant planets form and migrate.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
-      "image": "",
-      "pubDate": "2026-12-10T12:52:44Z",
-      "pubMs": 1796907164000,
-      "sourceId": "sciencedaily",
-      "source": "ScienceDaily",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.sciencedaily.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
-      "title": "Our obsession with perfect sleep may be what’s keeping us awake",
-      "description": "A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions about how humans should sleep. Researchers reveal that our ancestors struggled with insomnia just as we do today, offering a reassuring perspective on our modern obsession with perfect sleep.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
-      "image": "",
-      "pubDate": "2026-12-10T12:14:59Z",
-      "pubMs": 1796904899000,
-      "sourceId": "sciencedaily",
-      "source": "ScienceDaily",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.sciencedaily.com/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "bbc-science:https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
       "title": "Second terminal to reopen at Holyhead Port in the new year",
       "description": "The UK's second largest port has faced disruption for more than two years, partly due to weather damage.",
@@ -999,28 +1329,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
-      "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
-      "description": "NASA’s Europa Clipper captured spectacular infrared and crescent views of Earth during a flyby that accelerated its journey to Jupiter. The encounter provided a valuable test of the spacecraft’s ability to investigate Europa’s icy shell and search for conditions that could support extraterrestrial life.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
-      "image": "",
-      "pubDate": "2026-12-10T12:01:33Z",
-      "pubMs": 1796904093000,
-      "sourceId": "sciencedaily",
-      "source": "ScienceDaily",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.sciencedaily.com/",
       "verificationStatus": "discovered"
     },
     {
@@ -1090,28 +1398,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
-      "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
-      "description": "Scientists used AI to analyze more than 400,000 Reddit posts, uncovering potentially overlooked symptoms among users of popular weight-loss and diabetes drugs such as Ozempic, Wegovy, Mounjaro, and Zepbound. Patients reported menstrual irregularities, chills, hot flashes, and other symptoms that may be underrepresented in clinical trials and official safety documents. Fatigue was also surprisingly common, ranking as the second most frequently reported complaint.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
-      "image": "",
-      "pubDate": "2026-12-10T01:15:44Z",
-      "pubMs": 1796865344000,
-      "sourceId": "sciencedaily",
-      "source": "ScienceDaily",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.sciencedaily.com/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "bbc-science:https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
       "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
       "description": "The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.",
@@ -1119,314 +1405,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7603/live/b25a8f20-f401-11f1-a443-271e54337b63.png",
       "pubDate": "2026-12-10T00:31:09Z",
       "pubMs": 1796862669000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-science:https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-      "title": "Why this super El Niño is raising new questions about our changing climate",
-      "description": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
-      "link": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caa3/live/e2ee8240-f3e8-11f1-8195-9b194497d3ab.jpg",
-      "pubDate": "2026-12-10T00:27:23Z",
-      "pubMs": 1796862443000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nature-ai:https://www.nature.com/articles/d41586-026-03991-3",
-      "title": "The maggot makes the Malbec",
-      "description": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03991-3 Fruit-fly larvae can help to introduce yeasts to wine grapes, experiments in vineyards show.",
-      "link": "https://www.nature.com/articles/d41586-026-03991-3",
-      "image": "",
-      "pubDate": "2026-12-10T00:00:00Z",
-      "pubMs": 1796860800000,
-      "sourceId": "nature-ai",
-      "source": "Nature Research",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.nature.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nature-ai:https://www.nature.com/articles/d41586-026-03758-w",
-      "title": "How to spot a sham scientific society — and protect your reputation",
-      "description": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03758-w As artificial-intelligence tools make it easy to create fraudulent academies overnight, research-integrity sleuths and university officials share how scientists can avoid being misled.",
-      "link": "https://www.nature.com/articles/d41586-026-03758-w",
-      "image": "",
-      "pubDate": "2026-12-10T00:00:00Z",
-      "pubMs": 1796860800000,
-      "sourceId": "nature-ai",
-      "source": "Nature Research",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.nature.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nature-ai:https://www.nature.com/articles/d41586-026-04034-7",
-      "title": "I work with an astronaut on Earth-bound research — perhaps you could, too",
-      "description": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04034-7 Interdisciplinary collaborations enrich projects in unforeseen ways: scientists, governments and funders must nurture them.",
-      "link": "https://www.nature.com/articles/d41586-026-04034-7",
-      "image": "",
-      "pubDate": "2026-12-10T00:00:00Z",
-      "pubMs": 1796860800000,
-      "sourceId": "nature-ai",
-      "source": "Nature Research",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.nature.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nature-ai:https://www.nature.com/articles/d41586-026-04041-8",
-      "title": "This ‘immortal’ jellyfish can escape death — now biologists know how",
-      "description": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04041-8 A tiny jellyfish that can return to a youthful state might offer clues about how to reverse ageing.",
-      "link": "https://www.nature.com/articles/d41586-026-04041-8",
-      "image": "",
-      "pubDate": "2026-12-10T00:00:00Z",
-      "pubMs": 1796860800000,
-      "sourceId": "nature-ai",
-      "source": "Nature Research",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.nature.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nature-ai:https://www.nature.com/articles/d41586-026-03850-1",
-      "title": "What’s a Nobel prize really worth?",
-      "description": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03850-1 Inflation, taxation and adjustments by the Nobel Foundation mean that science’s most famous prize is not always as valuable as it seems.",
-      "link": "https://www.nature.com/articles/d41586-026-03850-1",
-      "image": "",
-      "pubDate": "2026-12-10T00:00:00Z",
-      "pubMs": 1796860800000,
-      "sourceId": "nature-ai",
-      "source": "Nature Research",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.nature.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nature-ai:https://www.nature.com/articles/d41586-026-03855-w",
-      "title": "Know your Santa Claws from your ski jumps? Take Nature ’s festive science quiz",
-      "description": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03855-w Test your knowledge of astronomical disguises, champion robots, knitting conundrums and more!",
-      "link": "https://www.nature.com/articles/d41586-026-03855-w",
-      "image": "",
-      "pubDate": "2026-12-10T00:00:00Z",
-      "pubMs": 1796860800000,
-      "sourceId": "nature-ai",
-      "source": "Nature Research",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.nature.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nature-ai:https://www.nature.com/articles/d41586-026-04063-2",
-      "title": "AI researchers’ big fear: being responsible for a technology they do not control",
-      "description": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04063-2 At the NeurIPS AI conference, scientists are grappling with the feeling that they are losing grip on the most powerful forms of the technology they helped to create.",
-      "link": "https://www.nature.com/articles/d41586-026-04063-2",
-      "image": "",
-      "pubDate": "2026-12-10T00:00:00Z",
-      "pubMs": 1796860800000,
-      "sourceId": "nature-ai",
-      "source": "Nature Research",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.nature.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nature-ai:https://www.nature.com/articles/s41586-026-11471-x",
-      "title": "Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
-      "description": "Nature, Published online: 10 December 2026; doi:10.1038/s41586-026-11471-x Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
-      "link": "https://www.nature.com/articles/s41586-026-11471-x",
-      "image": "",
-      "pubDate": "2026-12-10T00:00:00Z",
-      "pubMs": 1796860800000,
-      "sourceId": "nature-ai",
-      "source": "Nature Research",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.nature.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nature-ai:https://www.nature.com/articles/d41586-026-04009-8",
-      "title": "Brains co-opted by cancer can unleash damage across the body",
-      "description": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04009-8 A single mutation sparks tumour–brain communication that helps cancer to grow.",
-      "link": "https://www.nature.com/articles/d41586-026-04009-8",
-      "image": "",
-      "pubDate": "2026-12-10T00:00:00Z",
-      "pubMs": 1796860800000,
-      "sourceId": "nature-ai",
-      "source": "Nature Research",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.nature.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nature-ai:https://www.nature.com/articles/d41586-026-04030-x",
-      "title": "What the world’s fastest growing bacteria are teaching biologists about evolution",
-      "description": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04030-x Bacteria growing continuously in specialized vessels have become remarkably fast at cell replication.",
-      "link": "https://www.nature.com/articles/d41586-026-04030-x",
-      "image": "",
-      "pubDate": "2026-12-10T00:00:00Z",
-      "pubMs": 1796860800000,
-      "sourceId": "nature-ai",
-      "source": "Nature Research",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.nature.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nature-ai:https://www.nature.com/articles/d41586-026-04042-7",
-      "title": "New AlphaFold model maps hidden chemical signals in cells",
-      "description": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04042-7 The tool predicts the activity of ‘kinase’ enzymes and could be a component of a future virtual cell.",
-      "link": "https://www.nature.com/articles/d41586-026-04042-7",
-      "image": "",
-      "pubDate": "2026-12-10T00:00:00Z",
-      "pubMs": 1796860800000,
-      "sourceId": "nature-ai",
-      "source": "Nature Research",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.nature.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-science:https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
-      "title": "Elephant grave offers rare glimpse into life of early humans",
-      "description": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
-      "link": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/675b/live/80ed8370-f401-11f1-8195-9b194497d3ab.jpg",
-      "pubDate": "2026-12-09T16:15:16Z",
-      "pubMs": 1796832916000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-science:https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-      "title": "A resurgence for the soap that grows on trees",
-      "description": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
-      "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc94/live/e2d6b600-e8db-11f1-a094-5fdc692f3e33.jpg",
-      "pubDate": "2026-12-09T00:00:08Z",
-      "pubMs": 1796774408000,
       "sourceId": "bbc-science",
       "source": "BBC Science & Environment",
       "region": "Global / Specialized",
@@ -1472,8 +1450,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-14T03:48:43.233035Z",
-      "elapsedMs": 205
+      "checkedAt": "2026-12-15T10:06:57.432854Z",
+      "elapsedMs": 136
     },
     {
       "id": "nature-ai",
@@ -1482,8 +1460,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-14T03:48:43.437741Z",
-      "elapsedMs": 185
+      "checkedAt": "2026-12-15T10:06:57.568865Z",
+      "elapsedMs": 1166
     },
     {
       "id": "bbc-science",
@@ -1492,8 +1470,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-14T03:48:43.623376Z",
-      "elapsedMs": 109
+      "checkedAt": "2026-12-15T10:06:58.735407Z",
+      "elapsedMs": 94
     },
     {
       "id": "sciencedaily",
@@ -1502,8 +1480,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-14T03:48:45.727635Z",
-      "elapsedMs": 191
+      "checkedAt": "2026-12-15T10:07:00.512931Z",
+      "elapsedMs": 235
     }
   ]
 }
