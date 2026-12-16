@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T05:58:53.246843Z",
+  "generatedAt": "2026-12-16T21:08:44.618421Z",
   "method": "Dedicated education publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -10,7 +10,7 @@
     "guardian-education",
     "inside-higher-ed"
   ],
-  "storyCount": 85,
+  "storyCount": 75,
   "stories": [
     {
       "id": "edweek:https://www.edweek.org/events/k-12-essentials-forum/pre-k-and-beyond-how-schools-can-best-support-early-learning",
@@ -57,6 +57,28 @@
       "verificationStatus": "discovered"
     },
     {
+      "id": "edweek:https://www.edweek.org/technology/new-bipartisan-bill-in-congress-targets-student-screen-time-on-school-issued-devices/2026/12",
+      "title": "New Bipartisan Bill in Congress Targets Student Screen Time on School-Issued Devices",
+      "description": "The bill would also expand access to teacher training on developmentally appropriate screen-time use for students.",
+      "link": "https://www.edweek.org/technology/new-bipartisan-bill-in-congress-targets-student-screen-time-on-school-issued-devices/2026/12",
+      "image": "",
+      "pubDate": "2026-12-16T19:55:35Z",
+      "pubMs": 1797450935000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
       "id": "edweek:https://www.edweek.org/events/webinar/digital-learning-for-engagement-impact-and-future-readiness",
       "title": "Digital Learning for Engagement, Impact, and Future Readiness",
       "description": "When every tool claims quality, how do you know what works? Join us for practical ways to evaluate digital curriculum and prove impact.",
@@ -64,6 +86,160 @@
       "image": "",
       "pubDate": "2026-12-16T19:00:00Z",
       "pubMs": 1797447600000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/teaching-learning/the-top-5-most-popular-questions-we-asked-on-social-media/2026/12",
+      "title": "The Top 5 Most Popular Questions We Asked on Social Media",
+      "description": "See the questions that generated the most discussion on social media this year.",
+      "link": "https://www.edweek.org/teaching-learning/the-top-5-most-popular-questions-we-asked-on-social-media/2026/12",
+      "image": "",
+      "pubDate": "2026-12-16T18:12:23Z",
+      "pubMs": 1797444743000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cqze7448pd3lo?at_medium=RSS&at_campaign=rss",
+      "title": "Media undermining Bangor University, says minister after £9m bailout",
+      "description": "Minister says focus on the institution is \"undermining\" its \"good name and reputation\".",
+      "link": "https://www.bbc.co.uk/news/articles/cqze7448pd3lo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/558b/live/25565980-f972-11f1-8195-9b194497d3ab.jpg",
+      "pubDate": "2026-12-16T17:38:31Z",
+      "pubMs": 1797442711000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/technology/4-states-sue-ai-companies-seek-safety-measures-before-release-of-high-risk-tech/2026/12",
+      "title": "4 States Sue AI Companies, Seek Safety Measures Before Release of 'High-Risk' Tech",
+      "description": "Four state attorneys general argue the rapid development of high-risk AI models poses a dire threat.",
+      "link": "https://www.edweek.org/technology/4-states-sue-ai-companies-seek-safety-measures-before-release-of-high-risk-tech/2026/12",
+      "image": "",
+      "pubDate": "2026-12-16T16:21:23Z",
+      "pubMs": 1797438083000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/teaching-learning/science-of-reading-efforts-could-benefit-from-looking-back-to-reading-first/2026/12",
+      "title": "Science of Reading Efforts Could Benefit from Looking Back to 'Reading First'",
+      "description": "The long-criticized and now-defunct reading program, begun 25 years ago, appears to have had long-term positive effects for students.",
+      "link": "https://www.edweek.org/teaching-learning/science-of-reading-efforts-could-benefit-from-looking-back-to-reading-first/2026/12",
+      "image": "",
+      "pubDate": "2026-12-16T15:25:15Z",
+      "pubMs": 1797434715000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+      "title": "Meta launches changes for teens in US following $18bn settlement",
+      "description": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
+      "link": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7163/live/d0531dd0-f91a-11f1-a177-cdd300155b36.jpg",
+      "pubDate": "2026-12-16T13:31:55Z",
+      "pubMs": 1797427915000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/technology/new-framework-addresses-the-emotional-implications-of-ai-use-in-schools/2026/12",
+      "title": "New Framework Addresses the Emotional Implications of AI Use in Schools",
+      "description": "Teachers need to learn how AI can produce biased responses and trigger emotional reactions.",
+      "link": "https://www.edweek.org/technology/new-framework-addresses-the-emotional-implications-of-ai-use-in-schools/2026/12",
+      "image": "",
+      "pubDate": "2026-12-16T10:00:00Z",
+      "pubMs": 1797415200000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/policy-politics/opinion-what-will-2027-bring-for-schools-10-education-predictions/2026/12",
+      "title": "What Will 2027 Bring for Schools? 10 Education Predictions (Opinion)",
+      "description": "After a difficult 2026 for K-12, will things look up next year? Larry Ferlazzo prognosticates.",
+      "link": "https://www.edweek.org/policy-politics/opinion-what-will-2027-bring-for-schools-10-education-predictions/2026/12",
+      "image": "",
+      "pubDate": "2026-12-16T09:40:00Z",
+      "pubMs": 1797414000000,
       "sourceId": "edweek",
       "source": "Education Week",
       "region": "Global / Specialized",
@@ -211,28 +387,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "inside-higher-ed:https://www.insidehighered.com/opinion/views/2026/12/15/projections-college-athletics-2027-opinion",
-      "title": "Predicting the Unpredictable: 2027 Projections for College Athletics",
-      "description": "Predicting the Unpredictable: 2027 Projections for College Athletics Elizabeth Redden Tue, 12/15/2026 - 09:33 AM From Division I to Division III, change and uncertainty are the constants. Byline(s) Karen Weaver Peter D. Eckel Predicting the Unpredictable: 2027 Projections for College Athletics Elizabeth Redden Tue, 12/15/2026 - 09:33 AM From Division I to Division III, change and uncertainty are the constants. Byline(s) Karen Weaver Peter D. Eckel",
-      "link": "https://www.insidehighered.com/opinion/views/2026/12/15/projections-college-athletics-2027-opinion",
-      "image": "",
-      "pubDate": "2026-12-15T14:33:00Z",
-      "pubMs": 1797345180000,
-      "sourceId": "inside-higher-ed",
-      "source": "Inside Higher Ed",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "guardian-education:https://www.theguardian.com/society/2026/dec/15/childcare-nursery-group-bright-horizons-funded-criminal-defence-paedophile-staff-member",
       "title": "Revealed: major childcare group funded criminal defence of paedophile staff member",
       "description": "Bright Horizons funded defence of two men accused of child sexual abuse in its US nurseries, including one later convicted of abusing a four-year-old boy The international childcare provider Bright Horizons funded the criminal defence of two men accused of sexually abusing children in its nurseries. Bright Horizons is Britain’s third-biggest nursery chain. It has faced criticism and increased regulatory scrutiny after the conviction of former nursery worker Vincent Chan, who sexually abused children at a Bright Horizons nursery in north London. Continue reading...",
@@ -296,204 +450,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "inside-higher-ed:https://www.insidehighered.com/news/government/state-policy/2026/12/15/mo-debates-college-funding-formulas-deficit-looming",
-      "title": "Missouri Debates College Funding Formulas With Huge Deficit Looming",
-      "description": "Missouri Debates College Funding Formulas With Huge Deficit Looming Ryan Quinn Tue, 12/15/2026 - 03:00 AM The state may raise billions of dollars less than its agencies are requesting. The governor is still pushing for tax cuts. Some fear a “double whammy” for higher ed budgets. Byline(s) Ryan Quinn Missouri Debates College Funding Formulas With Huge Deficit Looming Ryan Quinn Tue, 12/15/2026 - 03:00 AM The state may raise billions of dollars less than its agencies are requesting. The governor is still pushing for tax cuts. Some fear a “double whammy” for higher ed budgets. Byline(s) Ryan Quinn",
-      "link": "https://www.insidehighered.com/news/government/state-policy/2026/12/15/mo-debates-college-funding-formulas-deficit-looming",
-      "image": "",
-      "pubDate": "2026-12-15T08:00:00Z",
-      "pubMs": 1797321600000,
-      "sourceId": "inside-higher-ed",
-      "source": "Inside Higher Ed",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "inside-higher-ed:https://www.insidehighered.com/news/quick-takes/2026/12/15/purdue-global-pay-680m-end-kaplan-contract",
-      "title": "Purdue Global to Pay $680M to End Contract With Kaplan",
-      "description": "Purdue Global to Pay $680M to End Contract With Kaplan Emma Whitford Tue, 12/15/2026 - 03:00 AM Byline(s) Emma Whitford Purdue Global to Pay $680M to End Contract With Kaplan Emma Whitford Tue, 12/15/2026 - 03:00 AM Byline(s) Emma Whitford",
-      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/15/purdue-global-pay-680m-end-kaplan-contract",
-      "image": "",
-      "pubDate": "2026-12-15T08:00:00Z",
-      "pubMs": 1797321600000,
-      "sourceId": "inside-higher-ed",
-      "source": "Inside Higher Ed",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "inside-higher-ed:https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/15/what-does-ai-literacy-mean",
-      "title": "What Does AI Literacy Mean?",
-      "description": "What Does AI Literacy Mean? kathryn.palmer… Tue, 12/15/2026 - 03:00 AM Researchers from Ithaka S+R asked that question to dozens of students and faculty at the California State University system. Their answers shared a practical core but varied in depth. Byline(s) Kathryn Palmer What Does AI Literacy Mean? kathryn.palmer… Tue, 12/15/2026 - 03:00 AM Researchers from Ithaka S+R asked that question to dozens of students and faculty at the California State University system. Their answers shared a practical core but varied in depth. Byline(s) Kathryn Palmer",
-      "link": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/15/what-does-ai-literacy-mean",
-      "image": "",
-      "pubDate": "2026-12-15T08:00:00Z",
-      "pubMs": 1797321600000,
-      "sourceId": "inside-higher-ed",
-      "source": "Inside Higher Ed",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "inside-higher-ed:https://www.insidehighered.com/news/student-success/college-experience/2026/12/15/student-success-outlook-2027",
-      "title": "The Student Success Outlook for 2027",
-      "description": "The Student Success Outlook for 2027 Joshua.Bay Tue, 12/15/2026 - 03:00 AM Two experts discuss how colleges can translate institutional commitments into practice, in everything from advancing financial wellness to embedding career readiness. Byline(s) Joshua Bay The Student Success Outlook for 2027 Joshua.Bay Tue, 12/15/2026 - 03:00 AM Two experts discuss how colleges can translate institutional commitments into practice, in everything from advancing financial wellness to embedding career readiness. Byline(s) Joshua Bay",
-      "link": "https://www.insidehighered.com/news/student-success/college-experience/2026/12/15/student-success-outlook-2027",
-      "image": "",
-      "pubDate": "2026-12-15T08:00:00Z",
-      "pubMs": 1797321600000,
-      "sourceId": "inside-higher-ed",
-      "source": "Inside Higher Ed",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "inside-higher-ed:https://www.insidehighered.com/news/quick-takes/2026/12/15/2027-ed-plans-changes-merger-regs-other-topics",
-      "title": "ED Plans Changes to College Merger Regs and Other Topics",
-      "description": "ED Plans Changes to College Merger Regs and Other Topics jessica.blake@… Tue, 12/15/2026 - 03:00 AM Byline(s) Jessica Blake ED Plans Changes to College Merger Regs and Other Topics jessica.blake@… Tue, 12/15/2026 - 03:00 AM Byline(s) Jessica Blake",
-      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/15/2027-ed-plans-changes-merger-regs-other-topics",
-      "image": "",
-      "pubDate": "2026-12-15T08:00:00Z",
-      "pubMs": 1797321600000,
-      "sourceId": "inside-higher-ed",
-      "source": "Inside Higher Ed",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "inside-higher-ed:https://www.insidehighered.com/news/governance/accreditation/2026/12/15/ed-axed-abas-recognition-could-other-accreditors-be-next",
-      "title": "After ABA Lost Federal Recognition, Could Other Accreditors Be Next?",
-      "description": "After ABA Lost Federal Recognition, Could Other Accreditors Be Next? jessica.blake@… Tue, 12/15/2026 - 03:00 AM While a Trump official didn’t explicitly name other quality-assurance agencies on the chopping block, he did raise concerns about medical school accreditors. Byline(s) Jessica Blake After ABA Lost Federal Recognition, Could Other Accreditors Be Next? jessica.blake@… Tue, 12/15/2026 - 03:00 AM While a Trump official didn’t explicitly name other quality-assurance agencies on the chopping block, he did raise concerns about medical school accreditors. Byline(s) Jessica Blake",
-      "link": "https://www.insidehighered.com/news/governance/accreditation/2026/12/15/ed-axed-abas-recognition-could-other-accreditors-be-next",
-      "image": "",
-      "pubDate": "2026-12-15T08:00:00Z",
-      "pubMs": 1797321600000,
-      "sourceId": "inside-higher-ed",
-      "source": "Inside Higher Ed",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "inside-higher-ed:https://www.insidehighered.com/news/quick-takes/2026/12/15/scotus-allows-laws-requiring-ten-commandments-classrooms",
-      "title": "SCOTUS Lets Stand Laws Requiring Ten Commandments in Classrooms",
-      "description": "SCOTUS Lets Stand Laws Requiring Ten Commandments in Classrooms Emma Whitford Tue, 12/15/2026 - 03:00 AM Byline(s) Emma Whitford SCOTUS Lets Stand Laws Requiring Ten Commandments in Classrooms Emma Whitford Tue, 12/15/2026 - 03:00 AM Byline(s) Emma Whitford",
-      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/15/scotus-allows-laws-requiring-ten-commandments-classrooms",
-      "image": "",
-      "pubDate": "2026-12-15T08:00:00Z",
-      "pubMs": 1797321600000,
-      "sourceId": "inside-higher-ed",
-      "source": "Inside Higher Ed",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "inside-higher-ed:https://www.insidehighered.com/news/tech-innovation/alternative-credentials/2026/12/15/new-research-shows-surge-certificates",
-      "title": "Certificates Surging",
-      "description": "Certificates Surging Sara Weissman Tue, 12/15/2026 - 03:00 AM A new report shows certificate programs have rapidly proliferated over a 25-year period. Byline(s) Sara Weissman Certificates Surging Sara Weissman Tue, 12/15/2026 - 03:00 AM A new report shows certificate programs have rapidly proliferated over a 25-year period. Byline(s) Sara Weissman",
-      "link": "https://www.insidehighered.com/news/tech-innovation/alternative-credentials/2026/12/15/new-research-shows-surge-certificates",
-      "image": "",
-      "pubDate": "2026-12-15T08:00:00Z",
-      "pubMs": 1797321600000,
-      "sourceId": "inside-higher-ed",
-      "source": "Inside Higher Ed",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "inside-higher-ed:https://www.insidehighered.com/opinion/columns/learning-innovation/2026/12/15/3-questions-anant-agarwal",
-      "title": "3 Questions for Anant Agarwal",
-      "description": "3 Questions for Anant Agarwal joshua.m.kim@d… Tue, 12/15/2026 - 03:00 AM A conversation with the MIT professor, founder of edX and CEO of Grady. Byline(s) Joshua Kim 3 Questions for Anant Agarwal joshua.m.kim@d… Tue, 12/15/2026 - 03:00 AM A conversation with the MIT professor, founder of edX and CEO of Grady. Byline(s) Joshua Kim",
-      "link": "https://www.insidehighered.com/opinion/columns/learning-innovation/2026/12/15/3-questions-anant-agarwal",
-      "image": "",
-      "pubDate": "2026-12-15T08:00:00Z",
-      "pubMs": 1797321600000,
-      "sourceId": "inside-higher-ed",
-      "source": "Inside Higher Ed",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.insidehighered.com/",
       "verificationStatus": "discovered"
     },
     {
@@ -673,28 +629,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "edweek:https://www.edweek.org/teaching-learning/opinion-how-ai-threatens-productive-struggle-in-math/2026/12",
-      "title": "How AI Threatens Productive Struggle in Math (Opinion)",
-      "description": "When a machine can do the work, a human might be left wondering, Why bother?",
-      "link": "https://www.edweek.org/teaching-learning/opinion-how-ai-threatens-productive-struggle-in-math/2026/12",
-      "image": "",
-      "pubDate": "2026-12-14T21:04:54Z",
-      "pubMs": 1797282294000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "bbc-education:https://www.bbc.co.uk/news/articles/cx62pmdmr5ndo?at_medium=RSS&at_campaign=rss",
       "title": "Education committee holds special sitting about Givan's row with former top civil servant",
       "description": "Stormont's education committee has agreed to seek further meetings with the head of the civil service over an ongoing row between the minister Paul Givan and a former top civil servant.",
@@ -714,28 +648,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/teaching-learning/should-schools-retain-3rd-graders-who-are-behind-in-math-one-state-is-trying-it/2026/12",
-      "title": "Should Schools Retain 3rd Graders Who Are Behind in Math? One State Is Trying It",
-      "description": "West Virginia schools will retain 3rd grade students with low test scores in math or English/language arts.",
-      "link": "https://www.edweek.org/teaching-learning/should-schools-retain-3rd-graders-who-are-behind-in-math-one-state-is-trying-it/2026/12",
-      "image": "",
-      "pubDate": "2026-12-14T20:30:13Z",
-      "pubMs": 1797280213000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
       "verificationStatus": "discovered"
     },
     {
@@ -849,28 +761,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "edweek:https://www.edweek.org/policy-politics/congress-again-delays-education-funding-decisions-to-avert-shutdown/2026/12",
-      "title": "Congress—Again—Delays Education Funding Decisions to Avert Shutdown",
-      "description": "Lawmakers averted a shutdown—and left decisions on 2027-28 funding for schools to the next Congress.",
-      "link": "https://www.edweek.org/policy-politics/congress-again-delays-education-funding-decisions-to-avert-shutdown/2026/12",
-      "image": "",
-      "pubDate": "2026-12-12T03:26:23Z",
-      "pubMs": 1797045983000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "guardian-education:https://www.theguardian.com/education/2026/dec/11/a-level-gcse-exams-multiple-choice-questions",
       "title": "A-level and GCSE exams could feature more multiple choice questions",
       "description": "England’s exams watchdog says assessments could benefit, but many parents view format as less demanding A-level and GCSE exams could make greater use of multiple choice and true-or-false questions in future after being given a thumbs up in research by England’s exams watchdog. Research and analysis by Ofqual, which regulates school and college qualifications, concluded that high-stakes exams such as GCSEs could benefit from a mix of “selected response” questions, including multiple choice, alongside “constructed response” questions such as essays. Continue reading...",
@@ -893,50 +783,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "edweek:https://www.edweek.org/leadership/high-absenteeism-can-hurt-all-students-not-just-those-who-miss-class/2026/12",
-      "title": "High Absenteeism Can Hurt All Students—Not Just Those Who Miss Class",
-      "description": "Academic consequences of the nation's persistent absenteeism problem are mounting, new research shows.",
-      "link": "https://www.edweek.org/leadership/high-absenteeism-can-hurt-all-students-not-just-those-who-miss-class/2026/12",
-      "image": "",
-      "pubDate": "2026-12-11T21:15:07Z",
-      "pubMs": 1797023707000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/teaching-learning/more-high-schools-offer-ai-and-computer-science-courses-but-few-students-enroll/2026/12",
-      "title": "More High Schools Offer AI and Computer Science Courses, But Few Students Enroll",
-      "description": "The challenge of teaching about AI is bumping up against concerns about the overuse of technology.",
-      "link": "https://www.edweek.org/teaching-learning/more-high-schools-offer-ai-and-computer-science-courses-but-few-students-enroll/2026/12",
-      "image": "",
-      "pubDate": "2026-12-11T20:42:40Z",
-      "pubMs": 1797021760000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "bbc-education:https://www.bbc.co.uk/news/articles/cr0jxy0871zyo?at_medium=RSS&at_campaign=rss",
       "title": "No evidence of 'sectarian motivation' in minister's conduct to civil servant, says Brady",
       "description": "Jayne Brady says the education minister \"fundamentally disputes the allegation that his actions were motivated by sectarian or political considerations\".",
@@ -956,28 +802,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/policy-politics/a-former-teacher-of-the-year-will-lead-house-education-committee-in-new-congress/2026/12",
-      "title": "A Former Teacher of the Year Will Lead House Education Committee in New Congress",
-      "description": "A high school teacher a decade ago, Rep. Jahana Hayes will lead a congressional committee overseeing education nationwide.",
-      "link": "https://www.edweek.org/policy-politics/a-former-teacher-of-the-year-will-lead-house-education-committee-in-new-congress/2026/12",
-      "image": "",
-      "pubDate": "2026-12-11T14:58:02Z",
-      "pubMs": 1797001082000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
       "verificationStatus": "discovered"
     },
     {
@@ -1022,28 +846,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-education:https://www.bbc.co.uk/news/articles/ck205ypgqlv5o?at_medium=RSS&at_campaign=rss",
-      "title": "Bangor University to get £9m in emergency funding",
-      "description": "It will receive the money from the Welsh government after concerns about its future.",
-      "link": "https://www.bbc.co.uk/news/articles/ck205ypgqlv5o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3046/live/56efc860-f4bc-11f1-a11e-7d1d67700488.jpg",
-      "pubDate": "2026-12-10T18:45:41Z",
-      "pubMs": 1796928341000,
-      "sourceId": "bbc-education",
-      "source": "BBC Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/education",
       "verificationStatus": "discovered"
     },
     {
@@ -1352,28 +1154,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
-      "title": "New curriculum will prepare 'children for the future', minister tells MPs",
-      "description": "The education secretary says the curriculum overhaul is the \"biggest transformation in a generation\".",
-      "link": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09c1/live/f9ad9c50-ece0-11f1-bea7-dbdff43ac2cf.jpg",
-      "pubDate": "2026-11-30T18:08:55Z",
-      "pubMs": 1796062135000,
-      "sourceId": "bbc-education",
-      "source": "BBC Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/education",
       "verificationStatus": "discovered"
     },
     {
@@ -1891,8 +1671,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-16T05:58:51.555439Z",
-      "elapsedMs": 64
+      "checkedAt": "2026-12-16T21:08:41.533995Z",
+      "elapsedMs": 771
     },
     {
       "id": "bbc-education",
@@ -1901,8 +1681,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-16T05:58:52.631941Z",
-      "elapsedMs": 77
+      "checkedAt": "2026-12-16T21:08:43.581843Z",
+      "elapsedMs": 199
     },
     {
       "id": "edweek",
@@ -1911,18 +1691,18 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-16T05:58:52.708969Z",
-      "elapsedMs": 275
+      "checkedAt": "2026-12-16T21:08:43.781279Z",
+      "elapsedMs": 371
     },
     {
       "id": "inside-higher-ed",
       "name": "Inside Higher Ed",
       "feed": "https://www.insidehighered.com/rss.xml",
-      "ok": true,
-      "count": 10,
-      "error": "",
-      "checkedAt": "2026-12-16T05:58:52.983507Z",
-      "elapsedMs": 70
+      "ok": false,
+      "count": 0,
+      "error": "undefined entity: line 153, column 142",
+      "checkedAt": "2026-12-16T21:08:44.152752Z",
+      "elapsedMs": 209
     },
     {
       "id": "guardian-education",
@@ -1931,8 +1711,8 @@
       "ok": true,
       "count": 16,
       "error": "",
-      "checkedAt": "2026-12-16T05:58:53.053920Z",
-      "elapsedMs": 17
+      "checkedAt": "2026-12-16T21:08:44.361936Z",
+      "elapsedMs": 23
     }
   ]
 }
