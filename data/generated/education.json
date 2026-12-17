@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T21:08:44.618421Z",
+  "generatedAt": "2026-12-17T17:56:48.486513Z",
   "method": "Dedicated education publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -10,7 +10,7 @@
     "guardian-education",
     "inside-higher-ed"
   ],
-  "storyCount": 75,
+  "storyCount": 84,
   "stories": [
     {
       "id": "edweek:https://www.edweek.org/events/k-12-essentials-forum/pre-k-and-beyond-how-schools-can-best-support-early-learning",
@@ -35,6 +35,28 @@
       "verificationStatus": "discovered"
     },
     {
+      "id": "edweek:https://www.edweek.org/events/webinar/what-multilingual-learners-bring-to-literacy-and-how-to-build-on-it",
+      "title": "What Multilingual Learners Bring to Literacy, and How to Build on It",
+      "description": "Three research-based K-8 literacy practices that school and district leaders can use to better support multilingual learners.",
+      "link": "https://www.edweek.org/events/webinar/what-multilingual-learners-bring-to-literacy-and-how-to-build-on-it",
+      "image": "",
+      "pubDate": "2027-01-13T19:00:00Z",
+      "pubMs": 1799866800000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
       "id": "edweek:https://www.edweek.org/events/webinar/cbo-leadership-aligning-resources-staffing-and-district-priorities",
       "title": "CBO Leadership: Aligning Resources, Staffing, and District Priorities",
       "description": "Discover how district leaders can use the budget calendar to align resources, staffing, and strategic priorities.",
@@ -42,6 +64,380 @@
       "image": "",
       "pubDate": "2026-12-17T19:00:00Z",
       "pubMs": 1797534000000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/policy-politics/new-lawsuit-challenges-federal-school-choice-just-before-it-launches/2026/12",
+      "title": "New Lawsuit Challenges Federal School Choice Just Before It Launches",
+      "description": "The public school boards association aims to block IRS regulations governing the federal scholarship tax credit.",
+      "link": "https://www.edweek.org/policy-politics/new-lawsuit-challenges-federal-school-choice-just-before-it-launches/2026/12",
+      "image": "",
+      "pubDate": "2026-12-17T16:01:25Z",
+      "pubMs": 1797523285000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/videos/c35y1nn47n7wo?at_medium=RSS&at_campaign=rss",
+      "title": "Dads learn how to do their daughters' hair",
+      "description": "The club was created to help men learn how do to their daughters hair.",
+      "link": "https://www.bbc.co.uk/news/videos/c35y1nn47n7wo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c01/live/15ac65c0-f96c-11f1-a11e-7d1d67700488.jpg",
+      "pubDate": "2026-12-17T14:11:52Z",
+      "pubMs": 1797516712000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cw2030z0d75po?at_medium=RSS&at_campaign=rss",
+      "title": "The dads trading school-run hair nightmares for lessons in plaits",
+      "description": "The Dad Do Club was created to help men learn how do to their daughters hair.",
+      "link": "https://www.bbc.co.uk/news/articles/cw2030z0d75po?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a1d5/live/0e35c400-fa23-11f1-91c1-c7d81c9d339a.jpg",
+      "pubDate": "2026-12-17T14:07:02Z",
+      "pubMs": 1797516422000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/policy-politics/opinion-rick-hess-top-10-hits-of-2026/2026/12",
+      "title": "Rick Hess’ Top 10 Hits of 2026 (Opinion)",
+      "description": "In a year packed with education news, these 10 columns drew the most readers.",
+      "link": "https://www.edweek.org/policy-politics/opinion-rick-hess-top-10-hits-of-2026/2026/12",
+      "image": "",
+      "pubDate": "2026-12-17T11:00:00Z",
+      "pubMs": 1797505200000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/quick-takes/2026/12/17/college-transparency-act-passes-senate",
+      "title": "College Transparency Act Passes the Senate",
+      "description": "College Transparency Act Passes the Senate jessica.blake@… Thu, 12/17/2026 - 03:00 AM Byline(s) Jessica Blake College Transparency Act Passes the Senate jessica.blake@… Thu, 12/17/2026 - 03:00 AM Byline(s) Jessica Blake",
+      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/17/college-transparency-act-passes-senate",
+      "image": "",
+      "pubDate": "2026-12-17T08:00:00Z",
+      "pubMs": 1797494400000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/student-success/college-experience/2026/12/17/7-student-success-predictions-2027",
+      "title": "7 Student Success Predictions for 2027",
+      "description": "7 Student Success Predictions for 2027 Joshua.Bay Thu, 12/17/2026 - 03:00 AM A look back at the trends that shaped student success in 2026 and what they could mean for higher education in 2027. Byline(s) Joshua Bay 7 Student Success Predictions for 2027 Joshua.Bay Thu, 12/17/2026 - 03:00 AM A look back at the trends that shaped student success in 2026 and what they could mean for higher education in 2027. Byline(s) Joshua Bay",
+      "link": "https://www.insidehighered.com/news/student-success/college-experience/2026/12/17/7-student-success-predictions-2027",
+      "image": "",
+      "pubDate": "2026-12-17T08:00:00Z",
+      "pubMs": 1797494400000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/quick-takes/2026/12/17/senate-eyes-college-sports-overhaul-after-house-vote",
+      "title": "College Sports Overhaul Passes the House",
+      "description": "College Sports Overhaul Passes the House Katherine Knott Thu, 12/17/2026 - 03:00 AM Byline(s) Jessica Blake College Sports Overhaul Passes the House Katherine Knott Thu, 12/17/2026 - 03:00 AM Byline(s) Jessica Blake",
+      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/17/senate-eyes-college-sports-overhaul-after-house-vote",
+      "image": "",
+      "pubDate": "2026-12-17T08:00:00Z",
+      "pubMs": 1797494400000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/quick-takes/2026/12/17/americorps-union-settles-lawsuit-over-layoffs-grant-cuts",
+      "title": "AmeriCorps Union Settles With Trump Over Layoffs, Grant Cuts",
+      "description": "AmeriCorps Union Settles With Trump Over Layoffs, Grant Cuts Katherine Knott Thu, 12/17/2026 - 03:00 AM Byline(s) Jessica Blake AmeriCorps Union Settles With Trump Over Layoffs, Grant Cuts Katherine Knott Thu, 12/17/2026 - 03:00 AM Byline(s) Jessica Blake",
+      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/17/americorps-union-settles-lawsuit-over-layoffs-grant-cuts",
+      "image": "",
+      "pubDate": "2026-12-17T08:00:00Z",
+      "pubMs": 1797494400000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/quick-takes/2026/12/17/unc-aims-decrease-number-nonresident-freshmen",
+      "title": "UNC Aims to Decrease Number of Nonresident Freshmen",
+      "description": "UNC Aims to Decrease Number of Nonresident Freshmen Johanna Alonso Thu, 12/17/2026 - 03:00 AM Byline(s) Johanna Alonso UNC Aims to Decrease Number of Nonresident Freshmen Johanna Alonso Thu, 12/17/2026 - 03:00 AM Byline(s) Johanna Alonso",
+      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/17/unc-aims-decrease-number-nonresident-freshmen",
+      "image": "",
+      "pubDate": "2026-12-17T08:00:00Z",
+      "pubMs": 1797494400000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/faculty/academic-freedom/2026/12/17/where-fire-and-aaup-align-academic-freedom",
+      "title": "Where FIRE and the AAUP Align on Academic Freedom",
+      "description": "Where FIRE and the AAUP Align on Academic Freedom Emma Whitford Thu, 12/17/2026 - 03:00 AM The new FIRE statement on academic freedom splits with the AAUP’s legacy document in several key ways, including over tenure. Byline(s) Emma Whitford Where FIRE and the AAUP Align on Academic Freedom Emma Whitford Thu, 12/17/2026 - 03:00 AM The new FIRE statement on academic freedom splits with the AAUP’s legacy document in several key ways, including over tenure. Byline(s) Emma Whitford",
+      "link": "https://www.insidehighered.com/news/faculty/academic-freedom/2026/12/17/where-fire-and-aaup-align-academic-freedom",
+      "image": "",
+      "pubDate": "2026-12-17T08:00:00Z",
+      "pubMs": 1797494400000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/opinion/columns/editors-note/2026/12/17/higher-ed-stories-won-me-over",
+      "title": "From Turfgrass to Queen Bey: The Higher Ed Stories That Won Me Over",
+      "description": "From Turfgrass to Queen Bey: The Higher Ed Stories That Won Me Over sara.custer@in… Thu, 12/17/2026 - 03:00 AM The research, teaching and people across the sector that turned a professional skeptic into a believer in 2026. Byline(s) Sara Custer From Turfgrass to Queen Bey: The Higher Ed Stories That Won Me Over sara.custer@in… Thu, 12/17/2026 - 03:00 AM The research, teaching and people across the sector that turned a professional skeptic into a believer in 2026. Byline(s) Sara Custer",
+      "link": "https://www.insidehighered.com/opinion/columns/editors-note/2026/12/17/higher-ed-stories-won-me-over",
+      "image": "",
+      "pubDate": "2026-12-17T08:00:00Z",
+      "pubMs": 1797494400000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/institutions/2026/12/17/dont-scoff-chinese-universities-backed-billionaires",
+      "title": "Chinese Universities Backed by Billionaires ‘Not to Be Scoffed At’",
+      "description": "Chinese Universities Backed by Billionaires ‘Not to Be Scoffed At’ Susan H. Greenberg Thu, 12/17/2026 - 03:00 AM New model of research-intensive institutions could prove to be a “new paradigm” in China, but experts say success will depend on whether founders are committed to the long haul. Byline(s) Rosalind Skillen for Times Higher Education Chinese Universities Backed by Billionaires ‘Not to Be Scoffed At’ Susan H. Greenberg Thu, 12/17/2026 - 03:00 AM New model of research-intensive institutions could prove to be a “new paradigm” in China, but experts say success will depend on whether founders are committed to the long haul. Byline(s) Rosalind Skillen for Times Higher Education",
+      "link": "https://www.insidehighered.com/news/institutions/2026/12/17/dont-scoff-chinese-universities-backed-billionaires",
+      "image": "",
+      "pubDate": "2026-12-17T08:00:00Z",
+      "pubMs": 1797494400000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/tech-innovation/alternative-credentials/2026/12/17/evaluating-workforce-pells-first-months",
+      "title": "Evaluating Workforce Pell’s First Months",
+      "description": "Evaluating Workforce Pell’s First Months Sara Weissman Thu, 12/17/2026 - 03:00 AM Lawmakers are happy with the rollout of the aid program over all, though some Congress members and experts described growing pains. Byline(s) Sara Weissman Evaluating Workforce Pell’s First Months Sara Weissman Thu, 12/17/2026 - 03:00 AM Lawmakers are happy with the rollout of the aid program over all, though some Congress members and experts described growing pains. Byline(s) Sara Weissman",
+      "link": "https://www.insidehighered.com/news/tech-innovation/alternative-credentials/2026/12/17/evaluating-workforce-pells-first-months",
+      "image": "",
+      "pubDate": "2026-12-17T08:00:00Z",
+      "pubMs": 1797494400000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/2026/12/17/2026-year-photos",
+      "title": "The Year in Photos: 2026",
+      "description": "The Year in Photos: 2026 justin.morriso… Thu, 12/17/2026 - 03:00 AM Looking back at the year through images that shaped it. Byline(s) IHE Staff The Year in Photos: 2026 justin.morriso… Thu, 12/17/2026 - 03:00 AM Looking back at the year through images that shaped it. Byline(s) IHE Staff",
+      "link": "https://www.insidehighered.com/news/2026/12/17/2026-year-photos",
+      "image": "",
+      "pubDate": "2026-12-17T08:00:00Z",
+      "pubMs": 1797494400000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/policy-politics/trump-admin-proposes-scrapping-biden-era-rules-for-charter-school-grants/2026/12",
+      "title": "Trump Admin. Proposes Scrapping Biden-Era Rules for Charter School Grants",
+      "description": "The Biden administration established new requirements for charter school operators seeking federal money.",
+      "link": "https://www.edweek.org/policy-politics/trump-admin-proposes-scrapping-biden-era-rules-for-charter-school-grants/2026/12",
+      "image": "",
+      "pubDate": "2026-12-16T22:34:18Z",
+      "pubMs": 1797460458000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/technology/schools-win-google-lets-districts-disable-ai-without-losing-search/2026/12",
+      "title": "Schools Win: Google Lets Districts Disable AI Without Losing Search",
+      "description": "Google will allow K-12 educators to retain access to its signature search engine, even if they choose to turn off its AI features.",
+      "link": "https://www.edweek.org/technology/schools-win-google-lets-districts-disable-ai-without-losing-search/2026/12",
+      "image": "",
+      "pubDate": "2026-12-16T22:28:40Z",
+      "pubMs": 1797460120000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/teaching-learning/how-an-unconventional-math-class-created-a-beloved-community-tradition/2026/12",
+      "title": "How an Unconventional Math Class Created a Beloved Community Tradition",
+      "description": "Wisconsin students learn geometry by designing and building an accessible mini-golf course. Now it's enjoyed by 3,000 residents.",
+      "link": "https://www.edweek.org/teaching-learning/how-an-unconventional-math-class-created-a-beloved-community-tradition/2026/12",
+      "image": "",
+      "pubDate": "2026-12-16T22:12:55Z",
+      "pubMs": 1797459175000,
       "sourceId": "edweek",
       "source": "Education Week",
       "region": "Global / Specialized",
@@ -409,50 +805,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "edweek:https://www.edweek.org/leadership/opinion-principals-dont-always-see-how-to-help-teachers-try-this-strategy/2026/12",
-      "title": "Principals Don't Always See How to Help Teachers. Try This Strategy (Opinion)",
-      "description": "Principals find value in professional development that helps them solve specific problems.",
-      "link": "https://www.edweek.org/leadership/opinion-principals-dont-always-see-how-to-help-teachers-try-this-strategy/2026/12",
-      "image": "",
-      "pubDate": "2026-12-15T11:30:42Z",
-      "pubMs": 1797334242000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/policy-politics/opinion-she-led-the-push-to-dismantle-the-dept-of-ed-heres-what-she-wants-you-to-know/2026/12",
-      "title": "She Led the Push to Dismantle the Dept of Ed. Here’s What She Wants You to Know (Opinion)",
-      "description": "A former Trump official makes the case for the administration's record on education.",
-      "link": "https://www.edweek.org/policy-politics/opinion-she-led-the-push-to-dismantle-the-dept-of-ed-heres-what-she-wants-you-to-know/2026/12",
-      "image": "",
-      "pubDate": "2026-12-15T11:00:00Z",
-      "pubMs": 1797332400000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "guardian-education:https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
       "title": "Burnham plans to embed AI across UK public services and economy",
       "description": "NHS, schools and councils would use technology more widely under 10-year plan that also seeks to ensure human oversight Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’ AI must be embedded in every part of the UK’s public services and economy, Andy Burnham’s 10-year plan will say, describing the technology as a “foundational” layer for the next decade. The document will say the NHS should use AI for cancer screening, schools could use it for tutoring, and councils could use it to make planning decisions and to assess the support needed for school pupils. Continue reading...",
@@ -538,94 +890,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/technology/harvard-researchers-map-2-000-ai-studies-and-find-young-learners-left-out/2026/12",
-      "title": "Harvard Researchers Map 2,000 AI Studies and Find Young Learners Left Out",
-      "description": "The vast majority of studies about AI and learning tend to focus on college students.",
-      "link": "https://www.edweek.org/technology/harvard-researchers-map-2-000-ai-studies-and-find-young-learners-left-out/2026/12",
-      "image": "",
-      "pubDate": "2026-12-15T00:27:00Z",
-      "pubMs": 1797294420000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/policy-politics/the-debate-over-the-ten-commandments-in-classrooms-wont-be-resolved-in-the-near-term/2026/12",
-      "title": "The Debate Over the Ten Commandments in Classrooms Won't Be Resolved in the Near Term",
-      "description": "The Supreme Court declined to hear a case on state laws mandating Ten Commandments classroom displays.",
-      "link": "https://www.edweek.org/policy-politics/the-debate-over-the-ten-commandments-in-classrooms-wont-be-resolved-in-the-near-term/2026/12",
-      "image": "",
-      "pubDate": "2026-12-14T22:01:30Z",
-      "pubMs": 1797285690000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/teaching-learning/what-teachers-really-think-about-holiday-gifts-from-students-and-parents/2026/12",
-      "title": "What Teachers Really Think About Holiday Gifts From Students and Parents",
-      "description": "Only a few states set strict limits on teacher gifts, but educators have their own mores.",
-      "link": "https://www.edweek.org/teaching-learning/what-teachers-really-think-about-holiday-gifts-from-students-and-parents/2026/12",
-      "image": "",
-      "pubDate": "2026-12-14T21:54:37Z",
-      "pubMs": 1797285277000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/teaching-learning/how-special-education-leaders-plan-to-support-students-in-2027/2026/12",
-      "title": "How Special Education Leaders Plan to Support Students in 2027",
-      "description": "Special educators hope the new year will bring fresh opportunities to build students' independence",
-      "link": "https://www.edweek.org/teaching-learning/how-special-education-leaders-plan-to-support-students-in-2027/2026/12",
-      "image": "",
-      "pubDate": "2026-12-14T21:21:48Z",
-      "pubMs": 1797283308000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
       "verificationStatus": "discovered"
     },
     {
@@ -717,28 +981,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cq9vw4nvgm3no?at_medium=RSS&at_campaign=rss",
-      "title": "Bangor University faced going bust without £9m bailout",
-      "description": "The university would not have been able to pay staff next month without the additional funding.",
-      "link": "https://www.bbc.co.uk/news/articles/cq9vw4nvgm3no?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d675/live/ab64ade0-f5af-11f1-8195-9b194497d3ab.jpg",
-      "pubDate": "2026-12-12T15:46:03Z",
-      "pubMs": 1797090363000,
-      "sourceId": "bbc-education",
-      "source": "BBC Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "guardian-education:https://www.theguardian.com/education/2026/dec/12/teacher-depicted-rishi-sunak-suella-braverman-coconuts-cleared-misconduct",
       "title": "Teacher who depicted Sunak and Braverman as coconuts cleared of misconduct",
       "description": "Exclusive: Marieha Hussain, who held up placard at pro-Palestine rally, describes proceedings against her as cruel A teacher who depicted Rishi Sunak and Suella Braverman as coconuts on a placard at a pro-Palestine demonstration has been cleared of misconduct by the teaching regulator. Marieha Hussain was referred to the regulator after she carried the sign featuring the depictions of the then prime minister and home secretary at a pro-Palestine rally on 11 November 2023. Continue reading...",
@@ -780,28 +1022,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cr0jxy0871zyo?at_medium=RSS&at_campaign=rss",
-      "title": "No evidence of 'sectarian motivation' in minister's conduct to civil servant, says Brady",
-      "description": "Jayne Brady says the education minister \"fundamentally disputes the allegation that his actions were motivated by sectarian or political considerations\".",
-      "link": "https://www.bbc.co.uk/news/articles/cr0jxy0871zyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8d4/live/81e02c10-f55a-11f1-8195-9b194497d3ab.jpg",
-      "pubDate": "2026-12-11T15:58:09Z",
-      "pubMs": 1797004689000,
-      "sourceId": "bbc-education",
-      "source": "BBC Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/education",
       "verificationStatus": "discovered"
     },
     {
@@ -1076,28 +1296,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23eb/live/747cbc90-ee67-11f1-99a1-253766e7ad8b.png",
       "pubDate": "2026-12-02T17:21:15Z",
       "pubMs": 1796232075000,
-      "sourceId": "bbc-education",
-      "source": "BBC Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cqx2e5n5e709o?at_medium=RSS&at_campaign=rss",
-      "title": "Navigating the first Christmas without a loved one - from those who have done it",
-      "description": "Three women tell us how they cope over the festive period having lost parents and children.",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2e5n5e709o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfbe/live/e800de30-ed9f-11f1-b42b-bf3e2a1d8570.jpg",
-      "pubDate": "2026-12-02T00:48:12Z",
-      "pubMs": 1796172492000,
       "sourceId": "bbc-education",
       "source": "BBC Education",
       "region": "Global / Specialized",
@@ -1671,8 +1869,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-16T21:08:41.533995Z",
-      "elapsedMs": 771
+      "checkedAt": "2026-12-17T17:56:44.028913Z",
+      "elapsedMs": 799
     },
     {
       "id": "bbc-education",
@@ -1681,8 +1879,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-16T21:08:43.581843Z",
-      "elapsedMs": 199
+      "checkedAt": "2026-12-17T17:56:47.314454Z",
+      "elapsedMs": 309
     },
     {
       "id": "edweek",
@@ -1691,18 +1889,18 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-16T21:08:43.781279Z",
-      "elapsedMs": 371
+      "checkedAt": "2026-12-17T17:56:47.623976Z",
+      "elapsedMs": 296
     },
     {
       "id": "inside-higher-ed",
       "name": "Inside Higher Ed",
       "feed": "https://www.insidehighered.com/rss.xml",
-      "ok": false,
-      "count": 0,
-      "error": "undefined entity: line 153, column 142",
-      "checkedAt": "2026-12-16T21:08:44.152752Z",
-      "elapsedMs": 209
+      "ok": true,
+      "count": 10,
+      "error": "",
+      "checkedAt": "2026-12-17T17:56:47.919926Z",
+      "elapsedMs": 53
     },
     {
       "id": "guardian-education",
@@ -1711,8 +1909,8 @@
       "ok": true,
       "count": 16,
       "error": "",
-      "checkedAt": "2026-12-16T21:08:44.361936Z",
-      "elapsedMs": 23
+      "checkedAt": "2026-12-17T17:56:47.972762Z",
+      "elapsedMs": 296
     }
   ]
 }
