@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T17:44:05.870785Z",
+  "generatedAt": "2026-12-19T17:09:14.751341Z",
   "method": "Dedicated education publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -10,7 +10,7 @@
     "guardian-education",
     "inside-higher-ed"
   ],
-  "storyCount": 79,
+  "storyCount": 74,
   "stories": [
     {
       "id": "edweek:https://www.edweek.org/events/k-12-essentials-forum/pre-k-and-beyond-how-schools-can-best-support-early-learning",
@@ -35,6 +35,28 @@
       "verificationStatus": "discovered"
     },
     {
+      "id": "edweek:https://www.edweek.org/events/webinar/the-grade-after-ai-what-should-we-measure-when-ai-can-do-the-work",
+      "title": "The Grade After AI: What Should We Measure When AI Can Do the Work?",
+      "description": "Join K-12 leaders to explore how AI is changing grading, what to measure now, and how to keep grades consistent across schools.",
+      "link": "https://www.edweek.org/events/webinar/the-grade-after-ai-what-should-we-measure-when-ai-can-do-the-work",
+      "image": "",
+      "pubDate": "2027-01-20T19:00:00Z",
+      "pubMs": 1800471600000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
       "id": "edweek:https://www.edweek.org/events/webinar/what-multilingual-learners-bring-to-literacy-and-how-to-build-on-it",
       "title": "What Multilingual Learners Bring to Literacy, and How to Build on It",
       "description": "Three research-based K-8 literacy practices that school and district leaders can use to better support multilingual learners.",
@@ -42,6 +64,160 @@
       "image": "",
       "pubDate": "2027-01-13T19:00:00Z",
       "pubMs": 1799866800000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+      "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+      "description": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
+      "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6df/live/1cc02a90-fb74-11f1-83aa-1be806eb3ef7.jpg",
+      "pubDate": "2026-12-19T14:49:15Z",
+      "pubMs": 1797691755000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/19/cambridge-embroiled-in-new-row-over-allegations-against-chancellor",
+      "title": "Cambridge embroiled in new row as chancellor steps back over sexual allegations",
+      "description": "Chris Smith steps down ‘on interim basis’ and launches broadside against vice-chancellor after misconduct investigation The University of Cambridge’s chancellor has stepped back from his duties following an investigation into allegations of sexual misconduct, which he denies. Chris Smith, who led Pembroke College from 2015-25 before being elected as the university’s ceremonial leader, has stepped back “on an interim basis” after the university confirmed it had investigated allegations “involving inappropriate staff-student relationships”. Continue reading...",
+      "link": "https://www.theguardian.com/education/2026/dec/19/cambridge-embroiled-in-new-row-over-allegations-against-chancellor",
+      "image": "https://i.guim.co.uk/img/media/40aa70efa00a373bd5a8aad77547c3de79ead939/0_1137_4000_3197/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=8355900946a25233f9438bede51042b3",
+      "pubDate": "2026-12-19T10:41:49Z",
+      "pubMs": 1797676909000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cq36g612n7d6o?at_medium=RSS&at_campaign=rss",
+      "title": "Pupils in NI use AI for work much less than global average, study finds",
+      "description": "But some teachers and experts have told BBC News NI that there is a need for an AI literacy strategy for schools in Northern Ireland.",
+      "link": "https://www.bbc.co.uk/news/articles/cq36g612n7d6o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcba/live/9050eb30-fb00-11f1-ab45-c5c33df3b5a5.jpg",
+      "pubDate": "2026-12-19T06:37:31Z",
+      "pubMs": 1797662251000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/teaching-learning/parents-say-theyre-not-math-people-schools-are-helping-them-teach-it-anyway/2026/12",
+      "title": "Parents Say They're 'Not Math People.' Schools Are Helping Them Teach It Anyway",
+      "description": "Schools partner with parents to turn routine home activities into opportunities for early math learning.",
+      "link": "https://www.edweek.org/teaching-learning/parents-say-theyre-not-math-people-schools-are-helping-them-teach-it-anyway/2026/12",
+      "image": "",
+      "pubDate": "2026-12-19T00:04:27Z",
+      "pubMs": 1797638667000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/teaching-learning/opinion-career-technical-ed-has-a-lot-to-teach-us-about-reading-instruction/2026/12",
+      "title": "Career-Technical Ed. Has a Lot to Teach Us About Reading Instruction (Opinion)",
+      "description": "English class isn’t the only place students encounter complex reading, writing, and reasoning.",
+      "link": "https://www.edweek.org/teaching-learning/opinion-career-technical-ed-has-a-lot-to-teach-us-about-reading-instruction/2026/12",
+      "image": "",
+      "pubDate": "2026-12-18T20:22:22Z",
+      "pubMs": 1797625342000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/policy-politics/gary-orfield-who-spent-decades-fighting-for-school-desegregation-is-dead-at-85/2026/12",
+      "title": "Gary Orfield, Who Spent Decades Fighting for School Desegregation, Is Dead at 85",
+      "description": "Gary Orfield advocated passionately for racial diversity in research reports and the legal arena.",
+      "link": "https://www.edweek.org/policy-politics/gary-orfield-who-spent-decades-fighting-for-school-desegregation-is-dead-at-85/2026/12",
+      "image": "",
+      "pubDate": "2026-12-18T19:19:26Z",
+      "pubMs": 1797621566000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/policy-politics/three-more-out-one-more-in-democrats-continue-to-split-on-federal-school-choice/2026/12",
+      "title": "Three More Out, One More In: Democrats Continue to Split on Federal School Choice",
+      "description": "New state decisions on the federal scholarship tax credit program illustrate the tricky politics ahead.",
+      "link": "https://www.edweek.org/policy-politics/three-more-out-one-more-in-democrats-continue-to-split-on-federal-school-choice/2026/12",
+      "image": "",
+      "pubDate": "2026-12-18T18:35:43Z",
+      "pubMs": 1797618943000,
       "sourceId": "edweek",
       "source": "Education Week",
       "region": "Global / Specialized",
@@ -130,28 +306,6 @@
       "image": "",
       "pubDate": "2026-12-18T14:37:44Z",
       "pubMs": 1797604664000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/teaching-learning/our-most-viewed-videos-of-2026-ai-algebra-and-the-return-of-cursive/2026/12",
-      "title": "Our Most-Viewed Videos of 2026: AI, Algebra, and the Return of Cursive",
-      "description": "The videos that resonated with our audience covered an array of critically important issues in education.",
-      "link": "https://www.edweek.org/teaching-learning/our-most-viewed-videos-of-2026-ai-algebra-and-the-return-of-cursive/2026/12",
-      "image": "",
-      "pubDate": "2026-12-18T13:00:00Z",
-      "pubMs": 1797598800000,
       "sourceId": "edweek",
       "source": "Education Week",
       "region": "Global / Specialized",
@@ -431,28 +585,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "edweek:https://www.edweek.org/teaching-learning/opinion-should-i-cross-over-to-administration-what-teachers-want-to-know/2026/12",
-      "title": "Should I Cross Over to Administration? What Teachers Want to Know (Opinion)",
-      "description": "Shifting gears from teaching offers a broader sense of accomplishment.",
-      "link": "https://www.edweek.org/teaching-learning/opinion-should-i-cross-over-to-administration-what-teachers-want-to-know/2026/12",
-      "image": "",
-      "pubDate": "2026-12-18T05:23:00Z",
-      "pubMs": 1797571380000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "bbc-education:https://www.bbc.co.uk/news/articles/cqze776x89g7o?at_medium=RSS&at_campaign=rss",
       "title": "'SEN provision should be based on children's needs, not budgets'",
       "description": "The EA said there had been a massive rise in the amount of money spent on SEN support in recent years.",
@@ -472,160 +604,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/teaching-learning/whats-ahead-for-english-learners-and-immigrant-students-in-2027/2026/12",
-      "title": "What’s Ahead for English Learners and Immigrant Students in 2027",
-      "description": "Possible federal policy shifts on immigration and English-learner education remain top of mind.",
-      "link": "https://www.edweek.org/teaching-learning/whats-ahead-for-english-learners-and-immigrant-students-in-2027/2026/12",
-      "image": "",
-      "pubDate": "2026-12-17T21:51:32Z",
-      "pubMs": 1797544292000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/teaching-learning/the-teaching-profession-in-2026-in-charts/2026/12",
-      "title": "The Teaching Profession in 2026, in Charts",
-      "description": "Enrollment, generational shifts, discipline, and technology: 2026 has been a year of upheaval for teachers.",
-      "link": "https://www.edweek.org/teaching-learning/the-teaching-profession-in-2026-in-charts/2026/12",
-      "image": "",
-      "pubDate": "2026-12-17T20:49:43Z",
-      "pubMs": 1797540583000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/teaching-learning/teachers-of-english-learners-arent-getting-enough-instructional-coaching/2026/12",
-      "title": "Teachers of English Learners Aren’t Getting Enough Instructional Coaching",
-      "description": "Bilingual teachers are less likely to get instructional coaching focused on feedback.",
-      "link": "https://www.edweek.org/teaching-learning/teachers-of-english-learners-arent-getting-enough-instructional-coaching/2026/12",
-      "image": "",
-      "pubDate": "2026-12-17T20:45:08Z",
-      "pubMs": 1797540308000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/teaching-learning/florida-adopts-new-science-standards-after-pushback-over-evolution-climate/2026/12",
-      "title": "Florida Adopts New Science Standards After Pushback Over Evolution, Climate",
-      "description": "Science teachers complained an earlier draft dodged mentions of evolution and climate change.",
-      "link": "https://www.edweek.org/teaching-learning/florida-adopts-new-science-standards-after-pushback-over-evolution-climate/2026/12",
-      "image": "",
-      "pubDate": "2026-12-17T20:31:14Z",
-      "pubMs": 1797539474000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/events/webinar/cbo-leadership-aligning-resources-staffing-and-district-priorities",
-      "title": "CBO Leadership: Aligning Resources, Staffing, and District Priorities",
-      "description": "Discover how district leaders can use the budget calendar to align resources, staffing, and strategic priorities.",
-      "link": "https://www.edweek.org/events/webinar/cbo-leadership-aligning-resources-staffing-and-district-priorities",
-      "image": "",
-      "pubDate": "2026-12-17T19:00:00Z",
-      "pubMs": 1797534000000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/leadership/tiktok-settlement-money-was-supposed-to-help-kids-trump-is-using-it-to-remake-washington/2026/12",
-      "title": "TikTok Settlement Money Was Supposed to Help Kids. Trump Is Using It to Remake Washington",
-      "description": "Advocates for children say Trump’s plan does nothing to enhance child safety online.",
-      "link": "https://www.edweek.org/leadership/tiktok-settlement-money-was-supposed-to-help-kids-trump-is-using-it-to-remake-washington/2026/12",
-      "image": "",
-      "pubDate": "2026-12-17T18:56:03Z",
-      "pubMs": 1797533763000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/policy-politics/new-lawsuit-threatens-federal-school-choice-just-before-it-launches/2026/12",
-      "title": "New Lawsuit Threatens Federal School Choice Just Before It Launches",
-      "description": "The public school boards association aims to block IRS regulations governing the federal scholarship tax credit.",
-      "link": "https://www.edweek.org/policy-politics/new-lawsuit-threatens-federal-school-choice-just-before-it-launches/2026/12",
-      "image": "",
-      "pubDate": "2026-12-17T16:01:25Z",
-      "pubMs": 1797523285000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
       "verificationStatus": "discovered"
     },
     {
@@ -680,50 +658,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
       "pubDate": "2026-12-17T14:03:48Z",
       "pubMs": 1797516228000,
-      "sourceId": "bbc-education",
-      "source": "BBC Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/policy-politics/opinion-rick-hess-top-10-hits-of-2026/2026/12",
-      "title": "Rick Hess’ Top 10 Hits of 2026 (Opinion)",
-      "description": "In a year packed with education news, these 10 columns drew the most readers.",
-      "link": "https://www.edweek.org/policy-politics/opinion-rick-hess-top-10-hits-of-2026/2026/12",
-      "image": "",
-      "pubDate": "2026-12-17T11:00:00Z",
-      "pubMs": 1797505200000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cqze7448pd3lo?at_medium=RSS&at_campaign=rss",
-      "title": "Media undermining Bangor University, says minister after £9m bailout",
-      "description": "Minister says focus on the institution is \"undermining\" its \"good name and reputation\".",
-      "link": "https://www.bbc.co.uk/news/articles/cqze7448pd3lo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/558b/live/25565980-f972-11f1-8195-9b194497d3ab.jpg",
-      "pubDate": "2026-12-16T17:38:31Z",
-      "pubMs": 1797442711000,
       "sourceId": "bbc-education",
       "source": "BBC Education",
       "region": "Global / Specialized",
@@ -922,28 +856,6 @@
       "image": "https://i.guim.co.uk/img/media/176146f4d443c492b86e041067380be588dd0528/1025_41_4816_3853/master/4816.jpg?width=140&quality=85&auto=format&fit=max&s=abd57648c2fcee583ee5ee54678a404a",
       "pubDate": "2026-12-13T08:40:09Z",
       "pubMs": 1797151209000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/12/teacher-depicted-rishi-sunak-suella-braverman-coconuts-cleared-misconduct",
-      "title": "Teacher who depicted Sunak and Braverman as coconuts cleared of misconduct",
-      "description": "Exclusive: Marieha Hussain, who held up placard at pro-Palestine rally, describes proceedings against her as cruel A teacher who depicted Rishi Sunak and Suella Braverman as coconuts on a placard at a pro-Palestine demonstration has been cleared of misconduct by the teaching regulator. Marieha Hussain was referred to the regulator after she carried the sign featuring the depictions of the then prime minister and home secretary at a pro-Palestine rally on 11 November 2023. Continue reading...",
-      "link": "https://www.theguardian.com/education/2026/dec/12/teacher-depicted-rishi-sunak-suella-braverman-coconuts-cleared-misconduct",
-      "image": "https://i.guim.co.uk/img/media/de95b4e30e44eebe789ed249040c54f6ccde4a27/1326_485_3182_2546/master/3182.jpg?width=140&quality=85&auto=format&fit=max&s=a3b47eb2c73d6e382d51bf0a3558da99",
-      "pubDate": "2026-12-12T07:00:28Z",
-      "pubMs": 1797058828000,
       "sourceId": "guardian-education",
       "source": "The Guardian Education",
       "region": "Global / Specialized",
@@ -1179,28 +1091,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "bbc-education:https://www.bbc.co.uk/news/articles/c6n4edw1v77do?at_medium=RSS&at_campaign=rss",
-      "title": "Parents of baby who died in nursery say CCTV pilot is 'leap forward'",
-      "description": "The pilot will test CCTV in up to 90 nurseries in England from September 2027.",
-      "link": "https://www.bbc.co.uk/news/articles/c6n4edw1v77do?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ced/live/d98f81f0-edcf-11f1-a750-ab88967d5025.jpg",
-      "pubDate": "2026-12-03T11:48:07Z",
-      "pubMs": 1796298487000,
-      "sourceId": "bbc-education",
-      "source": "BBC Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "guardian-education:https://www.theguardian.com/education/2026/dec/01/how-primary-schools-could-teach-children-to-spot-online-conspiracy-theories",
       "title": "How primary schools could teach pupils to spot online conspiracy theories",
       "description": "Topical talks sessions on digital and media literacy are recommended as part of curriculum reform in England Can a conspiracy theory convince people to reject numbers? Duchess, a year 6 pupil at Harris academy in Chobham, east London, fears that any conspiracy can be convincing if it comes from an influential enough source. “On social media, conspiracy theories can spread quickly. Let’s just say that a famous TikTok influencer starts spreading a conspiracy that we can live without maths – soon enough people will start believing false information,” Duchess told the class. Continue reading...",
@@ -1308,6 +1198,28 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "ala:https://www.ala.org/news/2026/12/registration-opens-2027-aasl-national-conference",
+      "title": "Registration Opens for 2027 AASL National Conference",
+      "description": "",
+      "link": "https://www.ala.org/news/2026/12/registration-opens-2027-aasl-national-conference",
+      "image": "",
+      "pubDate": "",
+      "pubMs": 0,
+      "sourceId": "ala",
+      "source": "American Library Association",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.ala.org/",
       "verificationStatus": "discovered"
     },
     {
@@ -1727,28 +1639,6 @@
       "sourceType": "research institution",
       "sourceHomepage": "https://www.ala.org/",
       "verificationStatus": "discovered"
-    },
-    {
-      "id": "ala:https://www.ala.org/news/2026/11/aasl-opens-2027-national-conference-call-proposals",
-      "title": "AASL Opens 2027 National Conference Call for Proposals",
-      "description": "",
-      "link": "https://www.ala.org/news/2026/11/aasl-opens-2027-national-conference-call-proposals",
-      "image": "",
-      "pubDate": "November 10, 2026",
-      "pubMs": 0,
-      "sourceId": "ala",
-      "source": "American Library Association",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "research institution",
-      "sourceHomepage": "https://www.ala.org/",
-      "verificationStatus": "discovered"
     }
   ],
   "sourceHealth": [
@@ -1759,8 +1649,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-18T17:44:03.563350Z",
-      "elapsedMs": 73
+      "checkedAt": "2026-12-19T17:09:12.655176Z",
+      "elapsedMs": 136
     },
     {
       "id": "bbc-education",
@@ -1769,18 +1659,18 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-18T17:44:04.999636Z",
-      "elapsedMs": 286
+      "checkedAt": "2026-12-19T17:09:13.895182Z",
+      "elapsedMs": 217
     },
     {
       "id": "edweek",
       "name": "Education Week",
       "feed": "https://www.edweek.org/index.rss",
       "ok": true,
-      "count": 14,
+      "count": 9,
       "error": "",
-      "checkedAt": "2026-12-18T17:44:05.286079Z",
-      "elapsedMs": 309
+      "checkedAt": "2026-12-19T17:09:14.112239Z",
+      "elapsedMs": 286
     },
     {
       "id": "inside-higher-ed",
@@ -1789,8 +1679,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-18T17:44:05.594896Z",
-      "elapsedMs": 62
+      "checkedAt": "2026-12-19T17:09:14.398640Z",
+      "elapsedMs": 67
     },
     {
       "id": "guardian-education",
@@ -1799,8 +1689,8 @@
       "ok": true,
       "count": 16,
       "error": "",
-      "checkedAt": "2026-12-18T17:44:05.656633Z",
-      "elapsedMs": 43
+      "checkedAt": "2026-12-19T17:09:14.465468Z",
+      "elapsedMs": 165
     }
   ]
 }
