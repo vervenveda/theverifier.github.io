@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T17:09:14.751341Z",
+  "generatedAt": "2026-12-20T17:22:42.755556Z",
   "method": "Dedicated specialist publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -9,16 +9,16 @@
     "nature-ai",
     "sciencedaily"
   ],
-  "storyCount": 68,
+  "storyCount": 67,
   "stories": [
     {
-      "id": "bbc-science:https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&at_campaign=rss",
-      "title": "Designs sought for new public art trail",
-      "description": "Artists are being invited to submit designs for Jersey Zoo's new public art trail.",
-      "link": "https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f42/live/d0581400-fad4-11f1-9a3b-5d1eca5dc5f4.jpg",
-      "pubDate": "2026-12-19T11:22:34Z",
-      "pubMs": 1797679354000,
+      "id": "bbc-science:https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss",
+      "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
+      "description": "The great grey shrike - not for impaling its prey to eat it later - was spotted in the Tarras Valley.",
+      "link": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97e3/live/29fb0550-fa15-11f1-837e-c9a263082d10.jpg",
+      "pubDate": "2026-12-20T09:23:15Z",
+      "pubMs": 1797758595000,
       "sourceId": "bbc-science",
       "source": "BBC Science & Environment",
       "region": "Global / Specialized",
@@ -34,13 +34,101 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "bbc-science:https://www.bbc.co.uk/news/articles/cw0k6zjv51v8o?at_medium=RSS&at_campaign=rss",
-      "title": "The growing appeal of a handmade Christmas",
-      "description": "This Christmas, more people are finding value in crafting gifts and decorations from scratch.",
-      "link": "https://www.bbc.co.uk/news/articles/cw0k6zjv51v8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/96a9/live/7dcb71b0-f7cc-11f1-9602-df1e2a6c7f07.jpg",
-      "pubDate": "2026-12-19T07:15:33Z",
-      "pubMs": 1797664533000,
+      "id": "bbc-science:https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
+      "title": "Ancient woodland purchase expands nature reserve",
+      "description": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
+      "link": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccb8/live/a9e5f310-fbc3-11f1-9370-d5018922a27d.jpg",
+      "pubDate": "2026-12-20T07:05:49Z",
+      "pubMs": 1797750349000,
+      "sourceId": "bbc-science",
+      "source": "BBC Science & Environment",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nasa:https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+      "description": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year […]",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+      "image": "",
+      "pubDate": "2026-12-20T05:05:00Z",
+      "pubMs": 1797743100000,
+      "sourceId": "nasa",
+      "source": "NASA",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.nasa.gov/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-science:https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+      "title": "Discovering birdsong's secret language during my painful year",
+      "description": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+      "link": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7d4/live/8eabfb90-fa41-11f1-857b-116d6e26972c.jpg",
+      "pubDate": "2026-12-20T00:17:49Z",
+      "pubMs": 1797725869000,
+      "sourceId": "bbc-science",
+      "source": "BBC Science & Environment",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-science:https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+      "title": "Wales' longest drought in 20 years comes to an end",
+      "description": "Parts of the country were under drought status for a total of 148 days.",
+      "link": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b68/live/37bfd650-8654-11f1-8bc3-95f8c3a93002.jpg",
+      "pubDate": "2026-12-19T19:17:14Z",
+      "pubMs": 1797707834000,
+      "sourceId": "bbc-science",
+      "source": "BBC Science & Environment",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-science:https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "description": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg",
+      "pubDate": "2026-12-19T13:01:23Z",
+      "pubMs": 1797685283000,
       "sourceId": "bbc-science",
       "source": "BBC Science & Environment",
       "region": "Global / Specialized",
@@ -144,15 +232,15 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "bbc-science:https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
-      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
-      "description": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
-      "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/848a/live/a4a402f0-f1b6-11f1-b2d7-bbd195328efc.jpg",
-      "pubDate": "2026-12-19T01:58:10Z",
-      "pubMs": 1797645490000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-04164-y",
+      "title": "100 Years of Attenborough: a festive song by Nature",
+      "description": "Nature, Published online: 19 December 2026; doi:10.1038/d41586-026-04164-y To celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist.",
+      "link": "https://www.nature.com/articles/d41586-026-04164-y",
+      "image": "",
+      "pubDate": "2026-12-19T00:00:00Z",
+      "pubMs": 1797638400000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
       "region": "Global / Specialized",
       "country": "Global",
       "languages": [
@@ -162,7 +250,7 @@
         "Science"
       ],
       "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
+      "sourceHomepage": "https://www.nature.com/",
       "verificationStatus": "discovered"
     },
     {
@@ -342,28 +430,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "nasa:https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
-      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-      "description": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is […]",
-      "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
-      "image": "",
-      "pubDate": "2026-12-18T15:27:54Z",
-      "pubMs": 1797607674000,
-      "sourceId": "nasa",
-      "source": "NASA",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "research institution",
-      "sourceHomepage": "https://www.nasa.gov/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
       "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
       "description": "Microscopic creatures known as tardigrades could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state. Their remarkable resilience, along with their surprising vulnerability to Martian soil, could reveal important clues about the survival of Earth-based life on other planets.",
@@ -427,28 +493,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.sciencedaily.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-science:https://www.bbc.co.uk/news/articles/cje399959w01o?at_medium=RSS&at_campaign=rss",
-      "title": "Volunteer 'goat checkers' wanted in city park",
-      "description": "The volunteers will monitor 10 goats that are being released to manage a park landscape.",
-      "link": "https://www.bbc.co.uk/news/articles/cje399959w01o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e82/live/7c03f180-fad4-11f1-9a3b-5d1eca5dc5f4.jpg",
-      "pubDate": "2026-12-18T11:27:07Z",
-      "pubMs": 1797593227000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
       "verificationStatus": "discovered"
     },
     {
@@ -1156,28 +1200,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "nature-ai:https://www.nature.com/articles/d41586-026-04134-4",
-      "title": "Gene-editing animal study retracted following death of child",
-      "description": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04134-4 The researchers failed to mention that they had given the therapy to a girl in China, who subsequently died.",
-      "link": "https://www.nature.com/articles/d41586-026-04134-4",
-      "image": "",
-      "pubDate": "2026-12-17T00:00:00Z",
-      "pubMs": 1797465600000,
-      "sourceId": "nature-ai",
-      "source": "Nature Research",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.nature.com/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "bbc-science:https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
       "title": "Charting a comeback for one of Scotland's rarest birds",
       "description": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
@@ -1376,50 +1398,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "bbc-science:https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
-      "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
-      "description": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says.",
-      "link": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2692/live/b4c2c6e0-f872-11f1-8195-9b194497d3ab.jpg",
-      "pubDate": "2026-12-15T14:10:23Z",
-      "pubMs": 1797343823000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-science:https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
-      "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
-      "description": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.",
-      "link": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c97/live/a60e1ee0-f888-11f1-9640-53a78e398cb4.jpg",
-      "pubDate": "2026-12-15T13:46:54Z",
-      "pubMs": 1797342414000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
       "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
       "description": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil evidence suggests it may have moved between water and land. Its remarkable size challenges long-standing assumptions about what allowed prehistoric creatures to become giants.",
@@ -1516,8 +1494,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-19T17:09:13.127935Z",
-      "elapsedMs": 98
+      "checkedAt": "2026-12-20T17:22:41.959792Z",
+      "elapsedMs": 37
     },
     {
       "id": "nature-ai",
@@ -1526,8 +1504,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-19T17:09:13.225784Z",
-      "elapsedMs": 86
+      "checkedAt": "2026-12-20T17:22:41.996832Z",
+      "elapsedMs": 18
     },
     {
       "id": "bbc-science",
@@ -1536,8 +1514,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-19T17:09:13.311996Z",
-      "elapsedMs": 229
+      "checkedAt": "2026-12-20T17:22:42.014996Z",
+      "elapsedMs": 45
     },
     {
       "id": "sciencedaily",
@@ -1546,8 +1524,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-19T17:09:14.630715Z",
-      "elapsedMs": 119
+      "checkedAt": "2026-12-20T17:22:42.577591Z",
+      "elapsedMs": 176
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T17:09:14.751341Z",
+  "generatedAt": "2026-12-20T17:22:42.755556Z",
   "method": "Dedicated education publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -10,7 +10,7 @@
     "guardian-education",
     "inside-higher-ed"
   ],
-  "storyCount": 74,
+  "storyCount": 76,
   "stories": [
     {
       "id": "edweek:https://www.edweek.org/events/k-12-essentials-forum/pre-k-and-beyond-how-schools-can-best-support-early-learning",
@@ -321,6 +321,28 @@
       "verificationStatus": "discovered"
     },
     {
+      "id": "edweek:https://www.edweek.org/teaching-learning/our-most-viewed-videos-of-2026-ai-algebra-and-the-return-of-cursive/2026/12",
+      "title": "Our Most-Viewed Videos of 2026: AI, Algebra, and the Return of Cursive",
+      "description": "The videos that resonated with our audience covered an array of critically important issues in education.",
+      "link": "https://www.edweek.org/teaching-learning/our-most-viewed-videos-of-2026-ai-algebra-and-the-return-of-cursive/2026/12",
+      "image": "",
+      "pubDate": "2026-12-18T13:00:00Z",
+      "pubMs": 1797598800000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
       "id": "guardian-education:https://www.theguardian.com/global-development/2026/dec/18/honduras-education-children-learning-difficulties-neurodivergent",
       "title": "The lost children: how love, patience – and horses – are helping those excluded from education in Honduras",
       "description": "A project in a unique setting has helped hundreds of neurodivergent children prepare to make their way in the world at a pace that works for them Words and photographs by Ana María Arevalo Gosen At six in the morning, well before any child arrives, Esperanza gets out of bed, puts on her rubber boots and goes outside in her pyjamas. She moves among her animals, talking to them as she goes, scattering food for the chickens and ducks, greeting the horses while she feeds them and checking the coops for eggs. She steps into the shallow pond of the geese in her rubber boots to empty and clean the water before filling it again, carrying on a conversation with one animal and then another as the morning slowly brightens. Every morning Esperanza feeds and waters her animals before the school day begins. She runs Ettapa, an organisation she founded to support children with developmental and educational needs, as well as their families Continue reading...",
@@ -582,6 +604,28 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/teaching-learning/opinion-should-i-cross-over-to-administration-what-teachers-want-to-know/2026/12",
+      "title": "Should I Cross Over to Administration? What Teachers Want to Know (Opinion)",
+      "description": "Shifting gears from teaching offers a broader sense of accomplishment.",
+      "link": "https://www.edweek.org/teaching-learning/opinion-should-i-cross-over-to-administration-what-teachers-want-to-know/2026/12",
+      "image": "",
+      "pubDate": "2026-12-18T05:23:00Z",
+      "pubMs": 1797571380000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
       "verificationStatus": "discovered"
     },
     {
@@ -1649,8 +1693,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-19T17:09:12.655176Z",
-      "elapsedMs": 136
+      "checkedAt": "2026-12-20T17:22:41.872171Z",
+      "elapsedMs": 50
     },
     {
       "id": "bbc-education",
@@ -1659,18 +1703,18 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-19T17:09:13.895182Z",
-      "elapsedMs": 217
+      "checkedAt": "2026-12-20T17:22:42.324888Z",
+      "elapsedMs": 34
     },
     {
       "id": "edweek",
       "name": "Education Week",
       "feed": "https://www.edweek.org/index.rss",
       "ok": true,
-      "count": 9,
+      "count": 11,
       "error": "",
-      "checkedAt": "2026-12-19T17:09:14.112239Z",
-      "elapsedMs": 286
+      "checkedAt": "2026-12-20T17:22:42.359227Z",
+      "elapsedMs": 156
     },
     {
       "id": "inside-higher-ed",
@@ -1679,8 +1723,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-19T17:09:14.398640Z",
-      "elapsedMs": 67
+      "checkedAt": "2026-12-20T17:22:42.515281Z",
+      "elapsedMs": 50
     },
     {
       "id": "guardian-education",
@@ -1689,8 +1733,8 @@
       "ok": true,
       "count": 16,
       "error": "",
-      "checkedAt": "2026-12-19T17:09:14.465468Z",
-      "elapsedMs": 165
+      "checkedAt": "2026-12-20T17:22:42.564918Z",
+      "elapsedMs": 13
     }
   ]
 }
