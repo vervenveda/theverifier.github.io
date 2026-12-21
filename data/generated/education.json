@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T17:22:42.755556Z",
+  "generatedAt": "2026-12-21T21:07:06.887574Z",
   "method": "Dedicated education publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -10,7 +10,7 @@
     "guardian-education",
     "inside-higher-ed"
   ],
-  "storyCount": 76,
+  "storyCount": 73,
   "stories": [
     {
       "id": "edweek:https://www.edweek.org/events/k-12-essentials-forum/pre-k-and-beyond-how-schools-can-best-support-early-learning",
@@ -76,6 +76,160 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/policy-politics/big-tech-settlements-could-mean-new-funding-for-schools-heres-how/2026/12",
+      "title": "Big Tech Settlements Could Mean New Funding for Schools. Here's How",
+      "description": "States are just beginning to decide how to spend billions of dollars for children's online safety and mental health.",
+      "link": "https://www.edweek.org/policy-politics/big-tech-settlements-could-mean-new-funding-for-schools-heres-how/2026/12",
+      "image": "",
+      "pubDate": "2026-12-21T21:05:50Z",
+      "pubMs": 1797887150000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties",
+      "title": "Cambridge University asks chancellor Chris Smith to ‘step back from all official duties’",
+      "description": "Escalation follows investigation into alleged sexual misconduct of kissing a student in 2018 The University of Cambridge has escalated its action against its chancellor, Chris Smith, asking him to “step back from all official duties”. The Labour peer and former cabinet minister had already withdrawn from some student-facing duties after an investigation into alleged sexual misconduct, specifically that he kissed a student in 2018 while master of Pembroke College. Continue reading...",
+      "link": "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties",
+      "image": "https://i.guim.co.uk/img/media/40aa70efa00a373bd5a8aad77547c3de79ead939/0_1137_4000_3197/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=8355900946a25233f9438bede51042b3",
+      "pubDate": "2026-12-21T20:00:57Z",
+      "pubMs": 1797883257000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/leadership/opinion-need-some-school-leadership-inspiration-look-to-these-new-years-resolutions/2026/12",
+      "title": "Need Some School Leadership Inspiration? Look to These New Year’s Resolutions (Opinion)",
+      "description": "Here are 16 professional resolutions to get you started in 2027.",
+      "link": "https://www.edweek.org/leadership/opinion-need-some-school-leadership-inspiration-look-to-these-new-years-resolutions/2026/12",
+      "image": "",
+      "pubDate": "2026-12-21T18:24:35Z",
+      "pubMs": 1797877475000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/education/educations-biggest-stories-of-2026-in-charts/2026/12",
+      "title": "Education’s Biggest Stories of 2026, in Charts",
+      "description": "EdWeek's data visualizations covered topics such as the Trump administration's budget cuts and the scale of teacher coaching.",
+      "link": "https://www.edweek.org/education/educations-biggest-stories-of-2026-in-charts/2026/12",
+      "image": "",
+      "pubDate": "2026-12-21T18:07:49Z",
+      "pubMs": 1797876469000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/teaching-learning/what-proficient-means-varies-by-state-in-reading-the-bar-is-dropping/2026/12",
+      "title": "What 'Proficient' Means Varies by State. In Reading, the Bar Is Dropping",
+      "description": "Most state tests don't define \"proficiency\" the same way the nation's report card does.",
+      "link": "https://www.edweek.org/teaching-learning/what-proficient-means-varies-by-state-in-reading-the-bar-is-dropping/2026/12",
+      "image": "",
+      "pubDate": "2026-12-21T16:30:28Z",
+      "pubMs": 1797870628000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/science/2026/dec/21/darwin-tree-of-life-sketch-evolves-garden-cambridge-college",
+      "title": "Darwin’s ‘tree of life’ sketch evolves into a garden at Cambridge college",
+      "description": "Exclusive: Paths replicate lines of scientist’s drawing, with some ending abruptly to highlight extinction of species In 1837, shortly after he returned from his voyage onboard HMS Beagle, Charles Darwin sat down with a notebook to contemplate the answer to what one of his contemporaries, John Herschel, called “that mystery of mysteries”: the origin of new species. Darwin wrote “I think” at the top of the page and drew a now famous diagram – often referred to as the “tree of life” – which illustrates the relations between extinct and existing species through a branching system of descent. Continue reading...",
+      "link": "https://www.theguardian.com/science/2026/dec/21/darwin-tree-of-life-sketch-evolves-garden-cambridge-college",
+      "image": "https://i.guim.co.uk/img/media/e50827b7c6035488aadce8154ebe9526c9d86d5c/131_0_1666_1333/master/1666.jpg?width=140&quality=85&auto=format&fit=max&s=93d4c89de84cce061ad2e7f2333cec77",
+      "pubDate": "2026-12-21T11:00:34Z",
+      "pubMs": 1797850834000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/quick-takes/2026/12/20/after-years-lobbying-congress-passes-sports-overhaul",
+      "title": "College Sports Overhaul Passes Congress, Ushering in New Era",
+      "description": "College Sports Overhaul Passes Congress, Ushering in New Era Katherine Knott Sun, 12/20/2026 - 12:23 PM Byline(s) Katherine Knott College Sports Overhaul Passes Congress, Ushering in New Era Katherine Knott Sun, 12/20/2026 - 12:23 PM Byline(s) Katherine Knott",
+      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/20/after-years-lobbying-congress-passes-sports-overhaul",
+      "image": "",
+      "pubDate": "2026-12-20T17:23:00Z",
+      "pubMs": 1797787380000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
       "verificationStatus": "discovered"
     },
     {
@@ -167,94 +321,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "edweek:https://www.edweek.org/teaching-learning/opinion-career-technical-ed-has-a-lot-to-teach-us-about-reading-instruction/2026/12",
-      "title": "Career-Technical Ed. Has a Lot to Teach Us About Reading Instruction (Opinion)",
-      "description": "English class isn’t the only place students encounter complex reading, writing, and reasoning.",
-      "link": "https://www.edweek.org/teaching-learning/opinion-career-technical-ed-has-a-lot-to-teach-us-about-reading-instruction/2026/12",
-      "image": "",
-      "pubDate": "2026-12-18T20:22:22Z",
-      "pubMs": 1797625342000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/policy-politics/gary-orfield-who-spent-decades-fighting-for-school-desegregation-is-dead-at-85/2026/12",
-      "title": "Gary Orfield, Who Spent Decades Fighting for School Desegregation, Is Dead at 85",
-      "description": "Gary Orfield advocated passionately for racial diversity in research reports and the legal arena.",
-      "link": "https://www.edweek.org/policy-politics/gary-orfield-who-spent-decades-fighting-for-school-desegregation-is-dead-at-85/2026/12",
-      "image": "",
-      "pubDate": "2026-12-18T19:19:26Z",
-      "pubMs": 1797621566000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/policy-politics/three-more-out-one-more-in-democrats-continue-to-split-on-federal-school-choice/2026/12",
-      "title": "Three More Out, One More In: Democrats Continue to Split on Federal School Choice",
-      "description": "New state decisions on the federal scholarship tax credit program illustrate the tricky politics ahead.",
-      "link": "https://www.edweek.org/policy-politics/three-more-out-one-more-in-democrats-continue-to-split-on-federal-school-choice/2026/12",
-      "image": "",
-      "pubDate": "2026-12-18T18:35:43Z",
-      "pubMs": 1797618943000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/teaching-learning/edweeks-top-10-stories-of-2026-a-quest-for-answers-on-reading-math-pd/2026/12",
-      "title": "EdWeek's Top 10 Stories of 2026: A Quest for Answers on Reading, Math, PD",
-      "description": "Our audience was hungry for promising classroom strategies for different subjects and student populations.",
-      "link": "https://www.edweek.org/teaching-learning/edweeks-top-10-stories-of-2026-a-quest-for-answers-on-reading-math-pd/2026/12",
-      "image": "",
-      "pubDate": "2026-12-18T16:24:59Z",
-      "pubMs": 1797611099000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "bbc-education:https://www.bbc.co.uk/news/articles/cme3d3ww81v9o?at_medium=RSS&at_campaign=rss",
       "title": "U-turn over decision to scrap GCSE German in NI",
       "description": "Education Minister Paul Givan reverses a decision to scrap German GCSE, although not A-level.",
@@ -296,50 +362,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/education/the-top-terms-education-week-readers-searched-for-this-year/2026/12",
-      "title": "The Top Terms Education Week Readers Searched for This Year",
-      "description": "Our audience was hungry for information about technology, core academic subjects, and 4-day school weeks.",
-      "link": "https://www.edweek.org/education/the-top-terms-education-week-readers-searched-for-this-year/2026/12",
-      "image": "",
-      "pubDate": "2026-12-18T14:37:44Z",
-      "pubMs": 1797604664000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/teaching-learning/our-most-viewed-videos-of-2026-ai-algebra-and-the-return-of-cursive/2026/12",
-      "title": "Our Most-Viewed Videos of 2026: AI, Algebra, and the Return of Cursive",
-      "description": "The videos that resonated with our audience covered an array of critically important issues in education.",
-      "link": "https://www.edweek.org/teaching-learning/our-most-viewed-videos-of-2026-ai-algebra-and-the-return-of-cursive/2026/12",
-      "image": "",
-      "pubDate": "2026-12-18T13:00:00Z",
-      "pubMs": 1797598800000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
       "verificationStatus": "discovered"
     },
     {
@@ -563,28 +585,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "inside-higher-ed:https://www.insidehighered.com/opinion/columns/confessions-community-college-dean/2026/12/18/friday-fragments",
-      "title": "Friday Fragments",
-      "description": "Friday Fragments Sara Brady Fri, 12/18/2026 - 03:00 AM The Mansfield saga continues, and The Girl gets a job. Byline(s) Matt Reed Friday Fragments Sara Brady Fri, 12/18/2026 - 03:00 AM The Mansfield saga continues, and The Girl gets a job. Byline(s) Matt Reed",
-      "link": "https://www.insidehighered.com/opinion/columns/confessions-community-college-dean/2026/12/18/friday-fragments",
-      "image": "",
-      "pubDate": "2026-12-18T08:00:00Z",
-      "pubMs": 1797580800000,
-      "sourceId": "inside-higher-ed",
-      "source": "Inside Higher Ed",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "guardian-education:https://www.theguardian.com/australia-news/2026/dec/18/joanna-howe-adelaide-university-abortion-legal-action-fair-work-academic-freedom-ntwnfb",
       "title": "Hundreds of files related to Joanna Howe are being investigated by Adelaide University, court told",
       "description": "Anti-abortion campaigner’s lawyer calls seven letters sent by university a ‘form of harassment’ as she continued action against employer in federal court Get our breaking news email , free app or daily news podcast Adelaide University is investigating more than 300 files concerning the anti-abortion activist Joanna Howe, with the seven misconduct letters sent to her by the university called a “form of harassment” by her lawyer. Howe launched legal action in the federal court against her employer in October, alleging the university breached the Fair Work Act multiple times and threatened her academic freedom, which the university denies. Continue reading...",
@@ -604,28 +604,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/teaching-learning/opinion-should-i-cross-over-to-administration-what-teachers-want-to-know/2026/12",
-      "title": "Should I Cross Over to Administration? What Teachers Want to Know (Opinion)",
-      "description": "Shifting gears from teaching offers a broader sense of accomplishment.",
-      "link": "https://www.edweek.org/teaching-learning/opinion-should-i-cross-over-to-administration-what-teachers-want-to-know/2026/12",
-      "image": "",
-      "pubDate": "2026-12-18T05:23:00Z",
-      "pubMs": 1797571380000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
       "verificationStatus": "discovered"
     },
     {
@@ -805,28 +783,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/15/bristol-university-micro-qualification-graduates",
-      "title": "University’s first ‘micro-qualification’ graduates: ‘This sort of thing isn’t usually for us’",
-      "description": "Eleven women complete skills course taught in part of Bristol where few usually go on to higher education Mak Minall, a 36-year-old mother of two, admitted she was suffering from an attack of impostor syndrome as she waited for her graduation ceremony on Monday in one of the University of Bristol’s grandest buildings to begin. “I was a teenage mum and girls from our area just don’t get to do things like this,” Minall said. “People like us lead complicated lives with kids, bills, caring responsibilities – experiences that don’t appear on the normal university application. This sort of thing isn’t usually for us.” Continue reading...",
-      "link": "https://www.theguardian.com/education/2026/dec/15/bristol-university-micro-qualification-graduates",
-      "image": "https://i.guim.co.uk/img/media/8d2d10fd684d0e9bd04fd9bc21cad7bc2079c32a/560_0_6676_5340/master/6676.jpg?width=140&quality=85&auto=format&fit=max&s=19406121ed0bb0a2f55c3930b30348da",
-      "pubDate": "2026-12-15T07:00:15Z",
-      "pubMs": 1797318015000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "guardian-education:https://www.theguardian.com/commentisfree/2026/dec/15/gen-z-maligned-generation-employers-britain",
       "title": "Ignore the brickbats: gen Z is the most maligned generation – yet it offers the most hope for all our futures | Polly Toynbee",
       "description": "Mocked by their elders, shunned by employers – the young are blamed for all the ills of a Britain they didn’t create. They deserve better Since the dawn of time, old (but not necessarily wise) people have believed that the next generation is taking civilisation to hell in a handcart. Young people are idle, frivolous and ignorant – but any other epithet will do. At the same time there is often an abiding belief in a lost golden age, usually located just over the horizon of living memory, somewhere in our grandparents’ mistily imagined youth and childhood. The depressing conviction that things are always getting worse is deeply ingrained in human nature. Maybe we should just laugh it off as miserabilism creeping up on old people. But research by Prof Bobby Duffy , of King’s College London, delivers a new, alarming finding: gen Z, aged 14-29, are exceptionally despised and denigrated. They are more emphatically and damagingly stereotyped than were their predecessors, millennials (now aged 30-45) or gen Xers (46-61). Polly Toynbee is a Guardian columnist Continue reading...",
@@ -878,28 +834,6 @@
       "image": "https://i.guim.co.uk/img/media/dfd8efa4cb48cf73b19096d350755cdb8ee8293c/187_0_2933_2347/master/2933.jpg?width=140&quality=85&auto=format&fit=max&s=220e5e38bc832eff632f5d8d502c330b",
       "pubDate": "2026-12-13T17:25:09Z",
       "pubMs": 1797182709000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "guardian-education:https://www.theguardian.com/world/2026/dec/13/uk-and-denmark-exploring-youth-mobility-scheme-to-get-round-exclusion-from-eu-deal",
-      "title": "UK and Denmark exploring youth mobility scheme to get round exclusion from EU deal",
-      "description": "Young Britons face restrictions on studying in Denmark unless separate agreement is reached Plans to allow British and Danish young people to travel, work or study in each other’s countries are to be discussed at talks between the UK and Denmark after the Scandinavian state was omitted from Andy Burnham’s recent reset with the EU . Under the current deal young Danes cannot come to the UK when the new youth experience scheme (YES) comes into force because of a special opt-out obtained by Denmark after the Maastricht treaty in 1992. Continue reading...",
-      "link": "https://www.theguardian.com/world/2026/dec/13/uk-and-denmark-exploring-youth-mobility-scheme-to-get-round-exclusion-from-eu-deal",
-      "image": "https://i.guim.co.uk/img/media/176146f4d443c492b86e041067380be588dd0528/1025_41_4816_3853/master/4816.jpg?width=140&quality=85&auto=format&fit=max&s=abd57648c2fcee583ee5ee54678a404a",
-      "pubDate": "2026-12-13T08:40:09Z",
-      "pubMs": 1797151209000,
       "sourceId": "guardian-education",
       "source": "The Guardian Education",
       "region": "Global / Specialized",
@@ -1242,6 +1176,50 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "ala:https://www.ala.org/news/2026/12/core-webinar-one-page-technology-handoff",
+      "title": "Core Webinar: The One-Page Technology Handoff",
+      "description": "",
+      "link": "https://www.ala.org/news/2026/12/core-webinar-one-page-technology-handoff",
+      "image": "",
+      "pubDate": "December 21, 2026",
+      "pubMs": 0,
+      "sourceId": "ala",
+      "source": "American Library Association",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.ala.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "ala:https://www.ala.org/news/2026/12/core-webinar-psychology-library-engagement",
+      "title": "Core Webinar: The Psychology of Library Engagement",
+      "description": "",
+      "link": "https://www.ala.org/news/2026/12/core-webinar-psychology-library-engagement",
+      "image": "",
+      "pubDate": "December 21, 2026",
+      "pubMs": 0,
+      "sourceId": "ala",
+      "source": "American Library Association",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.ala.org/",
       "verificationStatus": "discovered"
     },
     {
@@ -1639,50 +1617,6 @@
       "sourceType": "research institution",
       "sourceHomepage": "https://www.ala.org/",
       "verificationStatus": "discovered"
-    },
-    {
-      "id": "ala:https://www.ala.org/news/2026/11/activities-and-ideas-school-librarians-and-teachers",
-      "title": "Activities and ideas for school librarians and teachers",
-      "description": "",
-      "link": "https://www.ala.org/news/2026/11/activities-and-ideas-school-librarians-and-teachers",
-      "image": "",
-      "pubDate": "",
-      "pubMs": 0,
-      "sourceId": "ala",
-      "source": "American Library Association",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "research institution",
-      "sourceHomepage": "https://www.ala.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "ala:https://www.ala.org/news/2026/11/aasl-commends-abc-read-and-cleveland-kids-book-bank",
-      "title": "AASL Commends ABC Read and Cleveland Kids' Book Bank",
-      "description": "",
-      "link": "https://www.ala.org/news/2026/11/aasl-commends-abc-read-and-cleveland-kids-book-bank",
-      "image": "",
-      "pubDate": "",
-      "pubMs": 0,
-      "sourceId": "ala",
-      "source": "American Library Association",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "research institution",
-      "sourceHomepage": "https://www.ala.org/",
-      "verificationStatus": "discovered"
     }
   ],
   "sourceHealth": [
@@ -1693,8 +1627,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-20T17:22:41.872171Z",
-      "elapsedMs": 50
+      "checkedAt": "2026-12-21T21:07:02.432864Z",
+      "elapsedMs": 95
     },
     {
       "id": "bbc-education",
@@ -1703,18 +1637,18 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-20T17:22:42.324888Z",
-      "elapsedMs": 34
+      "checkedAt": "2026-12-21T21:07:05.714514Z",
+      "elapsedMs": 305
     },
     {
       "id": "edweek",
       "name": "Education Week",
       "feed": "https://www.edweek.org/index.rss",
       "ok": true,
-      "count": 11,
+      "count": 8,
       "error": "",
-      "checkedAt": "2026-12-20T17:22:42.359227Z",
-      "elapsedMs": 156
+      "checkedAt": "2026-12-21T21:07:06.019493Z",
+      "elapsedMs": 429
     },
     {
       "id": "inside-higher-ed",
@@ -1723,8 +1657,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-20T17:22:42.515281Z",
-      "elapsedMs": 50
+      "checkedAt": "2026-12-21T21:07:06.448231Z",
+      "elapsedMs": 75
     },
     {
       "id": "guardian-education",
@@ -1733,8 +1667,8 @@
       "ok": true,
       "count": 16,
       "error": "",
-      "checkedAt": "2026-12-20T17:22:42.564918Z",
-      "elapsedMs": 13
+      "checkedAt": "2026-12-21T21:07:06.523048Z",
+      "elapsedMs": 72
     }
   ]
 }
