@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T21:07:06.887574Z",
+  "generatedAt": "2026-12-22T19:23:56.196794Z",
   "method": "Dedicated education publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -10,7 +10,7 @@
     "guardian-education",
     "inside-higher-ed"
   ],
-  "storyCount": 73,
+  "storyCount": 76,
   "stories": [
     {
       "id": "edweek:https://www.edweek.org/events/k-12-essentials-forum/pre-k-and-beyond-how-schools-can-best-support-early-learning",
@@ -76,6 +76,160 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/technology/this-ai-chatbot-acts-like-a-struggling-3rd-grader-to-help-teachers-improve/2026/12",
+      "title": "This AI Chatbot Acts Like a Struggling 3rd Grader to Help Teachers Improve",
+      "description": "Researchers try to make chatbot react and ask questions like an actual child would.",
+      "link": "https://www.edweek.org/technology/this-ai-chatbot-acts-like-a-struggling-3rd-grader-to-help-teachers-improve/2026/12",
+      "image": "",
+      "pubDate": "2026-12-22T19:03:19Z",
+      "pubMs": 1797966199000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/quick-takes/2026/12/22/court-upholds-md-state-tuition-undocumented-students",
+      "title": "Court Upholds Maryland Tuition-Equity Polices for Undocumented Students",
+      "description": "Court Upholds Maryland Tuition-Equity Polices for Undocumented Students Johanna Alonso Tue, 12/22/2026 - 02:00 PM Byline(s) Johanna Alonso Court Upholds Maryland Tuition-Equity Polices for Undocumented Students Johanna Alonso Tue, 12/22/2026 - 02:00 PM Byline(s) Johanna Alonso",
+      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/22/court-upholds-md-state-tuition-undocumented-students",
+      "image": "",
+      "pubDate": "2026-12-22T19:00:00Z",
+      "pubMs": 1797966000000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/education/commentisfree/2026/dec/22/the-guardian-view-on-universities-ministers-must-stop-ignoring-them",
+      "title": "The Guardian view on universities: ministers must stop ignoring them | Editorial",
+      "description": "There is no easy fix to the sector’s funding problems. But recent decisions threaten to make them worse rather than better In challenging circumstances, the UK’s universities continue to offer outstanding education and enriching opportunities to millions of young people, as well as conducting important research. A student survey this year found that 66% of respondents were content with their choices . In his 10-year plan, published last week , Andy Burnham referred repeatedly to the country’s “world-class universities”. He is right to be proud of them. But the market in higher education is now at odds with its public purpose. The sector has become adept at putting on a brave face – and is obliged to do so in order to keep attracting students. Yet in many cases a confident facade conceals a grim reality of mass redundancies, course closures, low morale and strikes . Do you have an opinion on the issues raised in this article? If you would like to submit a response of up to 300 words by email to be considered for publication in our letters section, please click here . Continue reading...",
+      "link": "https://www.theguardian.com/education/commentisfree/2026/dec/22/the-guardian-view-on-universities-ministers-must-stop-ignoring-them",
+      "image": "https://i.guim.co.uk/img/media/fb3b83ba1395e00117c26832549144cd15f41087/0_0_5583_4467/master/5583.jpg?width=140&quality=85&auto=format&fit=max&s=9800a45e2211064def7b7cc933861647",
+      "pubDate": "2026-12-22T18:30:10Z",
+      "pubMs": 1797964210000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/teaching-learning/opinion-how-to-support-english-learners-who-have-had-little-to-no-formal-schooling/2026/12",
+      "title": "How to Support English Learners Who Have Had Little to No Formal Schooling (Opinion)",
+      "description": "Just because these students missed the chance to go to school doesn't mean they can't learn quickly.",
+      "link": "https://www.edweek.org/teaching-learning/opinion-how-to-support-english-learners-who-have-had-little-to-no-formal-schooling/2026/12",
+      "image": "",
+      "pubDate": "2026-12-22T07:22:00Z",
+      "pubMs": 1797924120000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/world/2026/dec/22/tuesday-briefing-how-author-katherine-rundell-is-getting-children-reading-again",
+      "title": "Tuesday briefing: How author Katherine Rundell is getting children reading again",
+      "description": "In today’s newsletter: With the distraction of screens, proliferation of AI and closure of libraries, the reading ambassador explains why we must urgently protect children from tech Good morning. Tell me about your festive reading habits. Go on, this is a safe space … Middlemarch? The Radio Times double issue? An MR James ghost story? The instructions for that War of the Ring board game (second edition, of course) you plan to run on Boxing Day? Wherever you choose to focus your gaze, I hope it brings you joy. But we are at the end of a year in which we’ve grown increasingly alarmed by how endless scrolling and online slopification corrupt our attention and diminish our enjoyment of reading. Secondary school teachers have warned that pupils overreliant on AI are losing their capacity for critical thinking. Continue reading...",
+      "link": "https://www.theguardian.com/world/2026/dec/22/tuesday-briefing-how-author-katherine-rundell-is-getting-children-reading-again",
+      "image": "https://i.guim.co.uk/img/media/f873e1414851faeb5cafe0604a40b9d35d0d9547/703_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=9c5e1f9faf0550f9cc19f1f07fdf9906",
+      "pubDate": "2026-12-22T06:45:56Z",
+      "pubMs": 1797921956000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/teaching-learning/whats-ahead-for-early-learning-in-2027-3-predictions/2026/12",
+      "title": "What’s Ahead for Early Learning in 2027? 3 Predictions",
+      "description": "Universal childcare, educator licensure, and play-based learning may gain momentum in the new year.",
+      "link": "https://www.edweek.org/teaching-learning/whats-ahead-for-early-learning-in-2027-3-predictions/2026/12",
+      "image": "",
+      "pubDate": "2026-12-21T22:28:11Z",
+      "pubMs": 1797892091000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/quick-takes/2026/12/21/usc-must-pay-25m-damages-using-doctored-rankings",
+      "title": "USC Ordered to Pay $25M in Damages for Using Doctored Rankings",
+      "description": "USC Ordered to Pay $25M in Damages for Using Doctored Rankings Emma Whitford Mon, 12/21/2026 - 04:29 PM Byline(s) Emma Whitford USC Ordered to Pay $25M in Damages for Using Doctored Rankings Emma Whitford Mon, 12/21/2026 - 04:29 PM Byline(s) Emma Whitford",
+      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/21/usc-must-pay-25m-damages-using-doctored-rankings",
+      "image": "",
+      "pubDate": "2026-12-21T21:29:00Z",
+      "pubMs": 1797888540000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
       "verificationStatus": "discovered"
     },
     {
@@ -541,50 +695,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "inside-higher-ed:https://www.insidehighered.com/news/diversity/2026/12/18/suits-uofl-foundation-misled-didnt-contact-donors-families",
-      "title": "‘Confiscation With a Signature Line’: One State’s War on Race-Based Scholarships",
-      "description": "‘Confiscation With a Signature Line’: One State’s War on Race-Based Scholarships Ryan Quinn Fri, 12/18/2026 - 03:00 AM Lawsuits allege the University of Louisville and its foundation misled or didn’t contact scholarship donors or their families before changing who could receive their gifts. It’s part of a fight across Kentucky. Byline(s) Ryan Quinn ‘Confiscation With a Signature Line’: One State’s War on Race-Based Scholarships Ryan Quinn Fri, 12/18/2026 - 03:00 AM Lawsuits allege the University of Louisville and its foundation misled or didn’t contact scholarship donors or their families before changing who could receive their gifts. It’s part of a fight across Kentucky. Byline(s) Ryan Quinn",
-      "link": "https://www.insidehighered.com/news/diversity/2026/12/18/suits-uofl-foundation-misled-didnt-contact-donors-families",
-      "image": "",
-      "pubDate": "2026-12-18T08:00:00Z",
-      "pubMs": 1797580800000,
-      "sourceId": "inside-higher-ed",
-      "source": "Inside Higher Ed",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "inside-higher-ed:https://www.insidehighered.com/opinion/views/2026/12/18/walz-essay-makes-ai-cheating-harder-ignore-opinion",
-      "title": "Don’t Shoot the Messenger",
-      "description": "Don’t Shoot the Messenger Elizabeth Redden Fri, 12/18/2026 - 03:00 AM It’s not as if Riley Walz is the only person outsourcing his education to a bot. His essay, unwelcome as it may be, makes it harder for higher ed to ignore a serious problem. Byline(s) Nicholas Creel Don’t Shoot the Messenger Elizabeth Redden Fri, 12/18/2026 - 03:00 AM It’s not as if Riley Walz is the only person outsourcing his education to a bot. His essay, unwelcome as it may be, makes it harder for higher ed to ignore a serious problem. Byline(s) Nicholas Creel",
-      "link": "https://www.insidehighered.com/opinion/views/2026/12/18/walz-essay-makes-ai-cheating-harder-ignore-opinion",
-      "image": "",
-      "pubDate": "2026-12-18T08:00:00Z",
-      "pubMs": 1797580800000,
-      "sourceId": "inside-higher-ed",
-      "source": "Inside Higher Ed",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "guardian-education:https://www.theguardian.com/australia-news/2026/dec/18/joanna-howe-adelaide-university-abortion-legal-action-fair-work-academic-freedom-ntwnfb",
       "title": "Hundreds of files related to Joanna Howe are being investigated by Adelaide University, court told",
       "description": "Anti-abortion campaigner’s lawyer calls seven letters sent by university a ‘form of harassment’ as she continued action against employer in federal court Get our breaking news email , free app or daily news podcast Adelaide University is investigating more than 300 files concerning the anti-abortion activist Joanna Howe, with the seven misconduct letters sent to her by the university called a “form of harassment” by her lawyer. Howe launched legal action in the federal court against her employer in October, alleging the university breached the Fair Work Act multiple times and threatened her academic freedom, which the university denies. Continue reading...",
@@ -761,28 +871,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "guardian-education:https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
-      "title": "Burnham plans to embed AI across UK public services and economy",
-      "description": "NHS, schools and councils would use technology more widely under 10-year plan that also seeks to ensure human oversight Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’ AI must be embedded in every part of the UK’s public services and economy, Andy Burnham’s 10-year plan will say, describing the technology as a “foundational” layer for the next decade. The document will say the NHS should use AI for cancer screening, schools could use it for tutoring, and councils could use it to make planning decisions and to assess the support needed for school pupils. Continue reading...",
-      "link": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
-      "image": "https://i.guim.co.uk/img/media/41e566c2989d63a34bb98f7ddc7a50d69bfc144c/479_0_4793_3834/master/4793.jpg?width=140&quality=85&auto=format&fit=max&s=ccb3c81d7e73de451f6889233b2c23a2",
-      "pubDate": "2026-12-15T07:33:37Z",
-      "pubMs": 1797320017000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "guardian-education:https://www.theguardian.com/commentisfree/2026/dec/15/gen-z-maligned-generation-employers-britain",
       "title": "Ignore the brickbats: gen Z is the most maligned generation – yet it offers the most hope for all our futures | Polly Toynbee",
       "description": "Mocked by their elders, shunned by employers – the young are blamed for all the ills of a Britain they didn’t create. They deserve better Since the dawn of time, old (but not necessarily wise) people have believed that the next generation is taking civilisation to hell in a handcart. Young people are idle, frivolous and ignorant – but any other epithet will do. At the same time there is often an abiding belief in a lost golden age, usually located just over the horizon of living memory, somewhere in our grandparents’ mistily imagined youth and childhood. The depressing conviction that things are always getting worse is deeply ingrained in human nature. Maybe we should just laugh it off as miserabilism creeping up on old people. But research by Prof Bobby Duffy , of King’s College London, delivers a new, alarming finding: gen Z, aged 14-29, are exceptionally despised and denigrated. They are more emphatically and damagingly stereotyped than were their predecessors, millennials (now aged 30-45) or gen Xers (46-61). Polly Toynbee is a Guardian columnist Continue reading...",
@@ -834,28 +922,6 @@
       "image": "https://i.guim.co.uk/img/media/dfd8efa4cb48cf73b19096d350755cdb8ee8293c/187_0_2933_2347/master/2933.jpg?width=140&quality=85&auto=format&fit=max&s=220e5e38bc832eff632f5d8d502c330b",
       "pubDate": "2026-12-13T17:25:09Z",
       "pubMs": 1797182709000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "guardian-education:https://www.theguardian.com/commentisfree/2026/dec/11/george-orwell-father-son-nineteen-eighty-four-gcse-english-curriculum",
-      "title": "My father, George Orwell, knew how to defeat misinformation. Of course young people should study his work | Richard Blair",
-      "description": "Changes to the English GCSE will axe Orwell along with a host of 20th-century greats. But students need his values of clarity and honesty more than ever Two weeks ago Lucy Powell, the education secretary, revealed her bold plans for the modern literature category of GCSE English: it will now only include texts published from 1960 onwards rather than 1914. This was not a gentle pruning of dead wood, which would probably have required endless meetings to thrash out the texts to be kept and discarded. Instead, they plan to take a chainsaw to 45 years of the modern literary tree. Problem solved! What a gross piece of pointless vandalism to inflict on our children. Among those swept up in this exercise are many of the country’s great authors, who I think deserve to be taught in schools. The change would exclude staples such as William Golding’s 1954 novel Lord of the Flies and JB Priestley’s 1945 play An Inspector Calls. It would also exclude – and here I must declare my hand – my father, George Orwell, whose real name was Eric Arthur Blair. He finally lost his fight with tuberculosis in January 1950, but not before he had finished what was to be his last novel, the dystopian Nineteen E",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/11/george-orwell-father-son-nineteen-eighty-four-gcse-english-curriculum",
-      "image": "https://i.guim.co.uk/img/media/cd8053fb50cedc7bc18787ea9e4f1c4d7dd4a8e5/0_164_3165_2531/master/3165.jpg?width=140&quality=85&auto=format&fit=max&s=24ce0cdb706e6c77c98e2a1e4300ee4b",
-      "pubDate": "2026-12-11T07:00:51Z",
-      "pubMs": 1796972451000,
       "sourceId": "guardian-education",
       "source": "The Guardian Education",
       "region": "Global / Specialized",
@@ -1627,8 +1693,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-21T21:07:02.432864Z",
-      "elapsedMs": 95
+      "checkedAt": "2026-12-22T19:23:54.083164Z",
+      "elapsedMs": 120
     },
     {
       "id": "bbc-education",
@@ -1637,18 +1703,18 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-21T21:07:05.714514Z",
-      "elapsedMs": 305
+      "checkedAt": "2026-12-22T19:23:55.135040Z",
+      "elapsedMs": 229
     },
     {
       "id": "edweek",
       "name": "Education Week",
       "feed": "https://www.edweek.org/index.rss",
       "ok": true,
-      "count": 8,
+      "count": 11,
       "error": "",
-      "checkedAt": "2026-12-21T21:07:06.019493Z",
-      "elapsedMs": 429
+      "checkedAt": "2026-12-22T19:23:55.364545Z",
+      "elapsedMs": 383
     },
     {
       "id": "inside-higher-ed",
@@ -1657,8 +1723,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-21T21:07:06.448231Z",
-      "elapsedMs": 75
+      "checkedAt": "2026-12-22T19:23:55.747883Z",
+      "elapsedMs": 65
     },
     {
       "id": "guardian-education",
@@ -1667,8 +1733,8 @@
       "ok": true,
       "count": 16,
       "error": "",
-      "checkedAt": "2026-12-21T21:07:06.523048Z",
-      "elapsedMs": 72
+      "checkedAt": "2026-12-22T19:23:55.813267Z",
+      "elapsedMs": 140
     }
   ]
 }
