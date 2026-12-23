@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T19:23:56.196794Z",
+  "generatedAt": "2026-12-23T19:03:30.706633Z",
   "method": "Dedicated education publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -10,7 +10,7 @@
     "guardian-education",
     "inside-higher-ed"
   ],
-  "storyCount": 76,
+  "storyCount": 80,
   "stories": [
     {
       "id": "edweek:https://www.edweek.org/events/k-12-essentials-forum/pre-k-and-beyond-how-schools-can-best-support-early-learning",
@@ -79,6 +79,204 @@
       "verificationStatus": "discovered"
     },
     {
+      "id": "edweek:https://www.edweek.org/leadership/how-districts-adapt-when-theyre-squeezed-financially/2026/12",
+      "title": "How Districts Adapt When They're Squeezed Financially",
+      "description": "A school district CFO discusses how budget strain can spark changes in contracts and spending.",
+      "link": "https://www.edweek.org/leadership/how-districts-adapt-when-theyre-squeezed-financially/2026/12",
+      "image": "",
+      "pubDate": "2026-12-23T18:52:48Z",
+      "pubMs": 1798051968000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/23/cambridge-academics-to-file-formal-complaints-over-alleged-governance-and-oversight-failures",
+      "title": "Cambridge academics to file formal complaints over alleged governance and oversight failures",
+      "description": "Complainants allege university’s institutional failings in handling staff grievances may ‘result in psychological or physical harm’ A group of Cambridge academics are preparing to make formal complaints against the university’s management to national regulators, over allegations of repeated governance and oversight failures. The academics, known as the 21 Group, aim to file complaints with the Office for Students (OfS), the higher education regulator for England, and the Health and Safety Executive over what they say are the University of Cambridge’s repeated institutional failings in handling staff grievances that may “result in psychological or physical harm to staff”. Continue reading...",
+      "link": "https://www.theguardian.com/education/2026/dec/23/cambridge-academics-to-file-formal-complaints-over-alleged-governance-and-oversight-failures",
+      "image": "https://i.guim.co.uk/img/media/40a5cde0ae738ad57a7fbd356ed657672039b221/352_0_2795_2236/master/2795.jpg?width=140&quality=85&auto=format&fit=max&s=65f58a3c3fe8b69abb9914deaa3f6fc4",
+      "pubDate": "2026-12-23T17:56:45Z",
+      "pubMs": 1798048605000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/c8044pg2lnrwo?at_medium=RSS&at_campaign=rss",
+      "title": "Primary school placed in special measures over safeguarding concerns",
+      "description": "Estyn found inconsistency in teaching and pupil support at Ysgol Gymraeg Mornant in Holywell.",
+      "link": "https://www.bbc.co.uk/news/articles/c8044pg2lnrwo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/710d/live/f82a3ec0-fe46-11f1-a1c3-f32b9e31c188.png",
+      "pubDate": "2026-12-23T17:06:07Z",
+      "pubMs": 1798045567000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/commentisfree/2026/dec/23/single-working-mum-northern-ireland-costs-pip-payments-caring",
+      "title": "As a single working parent, my dilemma is heat, eat or drive to work – it’s impossible to afford all three | Caroline",
+      "description": "My autistic daughter and I are struggling in Northern Ireland. Losing her Pip payments will soon trap me between caring and earning, too Caroline is part of Changing Realities , a collaboration of more than 200 parents and carers on a low income, researchers at the University of Glasgow and Child Poverty Action Group Every school morning starts with the same question: will she go in today? My daughter is 15, autistic and lives with emotionally-based school avoidance. Some mornings she makes it in. Others, she can’t get through the door. Either way, by 8am I’ve already started doing the sums: is there enough diesel in the car to get us there, enough oil in the tank to heat the house tonight, enough money for food? In order to purchase oil, I put the diesel on credit card – it’s kicking one bill down the road to pay another. We used to talk about families having to choose between heating and eating. In rural Northern Ireland (NI), that simply doesn’t cut it any more: it’s now heat, eat or get to work. Doing all three feels impossible. Getting to work has become one of the biggest bills I face. Caroline is a single parent living in rural Northern Ireland, where she works as a teaching",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/23/single-working-mum-northern-ireland-costs-pip-payments-caring",
+      "image": "https://i.guim.co.uk/img/media/71d77cabaeca19692fff1e1147b917ba5a5d158a/1179_189_6643_5315/master/6643.jpg?width=140&quality=85&auto=format&fit=max&s=f6547c9a6e0985a027e8fa06797c7a3c",
+      "pubDate": "2026-12-23T17:00:37Z",
+      "pubMs": 1798045237000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/23/cambridge-university-chancellor-vice-calls-to-resign",
+      "title": "Cambridge University chancellor and vice-chancellor face calls to resign",
+      "description": "Chris Smith faces investigation into alleged sexual misconduct while Prof Deborah Prentice has been accused of mis-steps over death of Jason Arday The University of Cambridge’s chancellor and vice-chancellor are facing calls from students and academics to resign, amid allegations of personal misconduct against the former and discontent about the handling of other controversies against the latter. The pressure comes after action against the chancellor, Chris Smith, escalated this week when the university’s council asked him to “step back from all official duties” . Continue reading...",
+      "link": "https://www.theguardian.com/education/2026/dec/23/cambridge-university-chancellor-vice-calls-to-resign",
+      "image": "https://i.guim.co.uk/img/media/37c7a1e494dba4a1119a413214ce92d540b558f5/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=96c0618c9798511594148768640ba1d1",
+      "pubDate": "2026-12-23T11:17:58Z",
+      "pubMs": 1798024678000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cwq6en2jpnvzo?at_medium=RSS&at_campaign=rss",
+      "title": "Pupils discover the joy of a screen-free Christmas past",
+      "description": "The children attend St Joseph's Primary School in the city, one of many local schools taking part in the annual event.",
+      "link": "https://www.bbc.co.uk/news/articles/cwq6en2jpnvzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bee7/live/c7d41f00-f86c-11f1-9530-a1ac7bb3bb16.jpg",
+      "pubDate": "2026-12-23T06:10:10Z",
+      "pubMs": 1798006210000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/teaching-learning/the-education-stories-that-lit-up-social-media-in-2026/2026/12",
+      "title": "The Education Stories That Lit Up Social Media in 2026",
+      "description": "Classroom pressures on teachers, and federal funding upheaval were among the topics that provoked the strongest reaction in social forums.",
+      "link": "https://www.edweek.org/teaching-learning/the-education-stories-that-lit-up-social-media-in-2026/2026/12",
+      "image": "",
+      "pubDate": "2026-12-23T01:07:36Z",
+      "pubMs": 1797988056000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/teaching-learning/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children/2026/12",
+      "title": "Trump Administration Wants to Pay Some Parents to Stay at Home With Their Children",
+      "description": "The proposal would use some money devoted to childcare for low-income families to pay stay-at-home parents instead.",
+      "link": "https://www.edweek.org/teaching-learning/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children/2026/12",
+      "image": "",
+      "pubDate": "2026-12-22T21:09:30Z",
+      "pubMs": 1797973770000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/technology/opinion-nyc-schools-chief-were-standing-up-to-big-tech-you-can-too/2026/12",
+      "title": "NYC Schools Chief: We’re Standing Up to Big Tech. You Can, Too (Opinion)",
+      "description": "Google backed down from its AI ultimatum to schools. Let’s keep up the fight to protect students.",
+      "link": "https://www.edweek.org/technology/opinion-nyc-schools-chief-were-standing-up-to-big-tech-you-can-too/2026/12",
+      "image": "",
+      "pubDate": "2026-12-22T20:39:29Z",
+      "pubMs": 1797971969000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
       "id": "edweek:https://www.edweek.org/technology/this-ai-chatbot-acts-like-a-struggling-3rd-grader-to-help-teachers-improve/2026/12",
       "title": "This AI Chatbot Acts Like a Struggling 3rd Grader to Help Teachers Improve",
       "description": "Researchers try to make chatbot react and ask questions like an actual child would.",
@@ -125,7 +323,7 @@
     {
       "id": "guardian-education:https://www.theguardian.com/education/commentisfree/2026/dec/22/the-guardian-view-on-universities-ministers-must-stop-ignoring-them",
       "title": "The Guardian view on universities: ministers must stop ignoring them | Editorial",
-      "description": "There is no easy fix to the sector’s funding problems. But recent decisions threaten to make them worse rather than better In challenging circumstances, the UK’s universities continue to offer outstanding education and enriching opportunities to millions of young people, as well as conducting important research. A student survey this year found that 66% of respondents were content with their choices . In his 10-year plan, published last week , Andy Burnham referred repeatedly to the country’s “world-class universities”. He is right to be proud of them. But the market in higher education is now at odds with its public purpose. The sector has become adept at putting on a brave face – and is obliged to do so in order to keep attracting students. Yet in many cases a confident facade conceals a grim reality of mass redundancies, course closures, low morale and strikes . Do you have an opinion on the issues raised in this article? If you would like to submit a response of up to 300 words by email to be considered for publication in our letters section, please click here . Continue reading...",
+      "description": "There is no easy fix to the sector’s funding problems. But recent decisions threaten to make them worse rather than better In challenging circumstances, the UK’s universities continue to offer outstanding education and enriching opportunities to millions of young people, as well as conducting important research. A student survey this year found that 66% of respondents were content with their choices . In his 10-year plan, published last week , Andy Burnham referred repeatedly to the country’s “world-class universities”. He is right to be proud of them. But the market in higher education is now at odds with its public purpose. The sector has become adept at putting on a brave face – and is obliged to do so in order to keep attracting students. Yet in many cases a confident facade conceals a grim reality of mass redundancies, course closures, low morale and strikes . Continue reading...",
       "link": "https://www.theguardian.com/education/commentisfree/2026/dec/22/the-guardian-view-on-universities-ministers-must-stop-ignoring-them",
       "image": "https://i.guim.co.uk/img/media/fb3b83ba1395e00117c26832549144cd15f41087/0_0_5583_4467/master/5583.jpg?width=140&quality=85&auto=format&fit=max&s=9800a45e2211064def7b7cc933861647",
       "pubDate": "2026-12-22T18:30:10Z",
@@ -695,28 +893,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "guardian-education:https://www.theguardian.com/australia-news/2026/dec/18/joanna-howe-adelaide-university-abortion-legal-action-fair-work-academic-freedom-ntwnfb",
-      "title": "Hundreds of files related to Joanna Howe are being investigated by Adelaide University, court told",
-      "description": "Anti-abortion campaigner’s lawyer calls seven letters sent by university a ‘form of harassment’ as she continued action against employer in federal court Get our breaking news email , free app or daily news podcast Adelaide University is investigating more than 300 files concerning the anti-abortion activist Joanna Howe, with the seven misconduct letters sent to her by the university called a “form of harassment” by her lawyer. Howe launched legal action in the federal court against her employer in October, alleging the university breached the Fair Work Act multiple times and threatened her academic freedom, which the university denies. Continue reading...",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/18/joanna-howe-adelaide-university-abortion-legal-action-fair-work-academic-freedom-ntwnfb",
-      "image": "https://i.guim.co.uk/img/media/af496da250dcc48d4ebc7c7553661130caf75b44/586_0_5858_4689/master/5858.jpg?width=140&quality=85&auto=format&fit=max&s=3eaf0fb9e07ecea51f935834fe118662",
-      "pubDate": "2026-12-18T06:58:38Z",
-      "pubMs": 1797577118000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "bbc-education:https://www.bbc.co.uk/news/articles/cqze776x89g7o?at_medium=RSS&at_campaign=rss",
       "title": "'SEN provision should be based on children's needs, not budgets'",
       "description": "The EA said there had been a massive rise in the amount of money spent on SEN support in recent years.",
@@ -724,50 +900,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/987e/live/655902b0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
       "pubDate": "2026-12-18T00:00:08Z",
       "pubMs": 1797552008000,
-      "sourceId": "bbc-education",
-      "source": "BBC Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-education:https://www.bbc.co.uk/news/videos/c35y1nn47n7wo?at_medium=RSS&at_campaign=rss",
-      "title": "Dads learn how to do their daughters' hair",
-      "description": "The club was created to help men learn how do to their daughters hair.",
-      "link": "https://www.bbc.co.uk/news/videos/c35y1nn47n7wo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c01/live/15ac65c0-f96c-11f1-a11e-7d1d67700488.jpg",
-      "pubDate": "2026-12-17T14:11:52Z",
-      "pubMs": 1797516712000,
-      "sourceId": "bbc-education",
-      "source": "BBC Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cw2030z0d75po?at_medium=RSS&at_campaign=rss",
-      "title": "The dads trading school-run hair nightmares for lessons in plaits",
-      "description": "The Dad Do Club was created to help men learn how do to their daughters hair.",
-      "link": "https://www.bbc.co.uk/news/articles/cw2030z0d75po?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a1d5/live/0e35c400-fa23-11f1-91c1-c7d81c9d339a.jpg",
-      "pubDate": "2026-12-17T14:07:02Z",
-      "pubMs": 1797516422000,
       "sourceId": "bbc-education",
       "source": "BBC Education",
       "region": "Global / Specialized",
@@ -849,28 +981,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "guardian-education:https://www.theguardian.com/society/2026/dec/15/childcare-nursery-group-bright-horizons-funded-criminal-defence-paedophile-staff-member",
-      "title": "Revealed: major childcare group funded criminal defence of paedophile staff member",
-      "description": "Bright Horizons funded defence of two men accused of child sexual abuse in its US nurseries, including one later convicted of abusing a four-year-old boy The international childcare provider Bright Horizons funded the criminal defence of two men accused of sexually abusing children in its nurseries. Bright Horizons is Britain’s third-biggest nursery chain. It has faced criticism and increased regulatory scrutiny after the conviction of former nursery worker Vincent Chan, who sexually abused children at a Bright Horizons nursery in north London. Continue reading...",
-      "link": "https://www.theguardian.com/society/2026/dec/15/childcare-nursery-group-bright-horizons-funded-criminal-defence-paedophile-staff-member",
-      "image": "https://i.guim.co.uk/img/media/69c7110965cb7e00ca025dd0a78fae21f88792c1/0_0_2000_1600/master/2000.jpg?width=140&quality=85&auto=format&fit=max&s=caa350180e8f49c9230707813d9e203b",
-      "pubDate": "2026-12-15T11:40:56Z",
-      "pubMs": 1797334856000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "guardian-education:https://www.theguardian.com/commentisfree/2026/dec/15/gen-z-maligned-generation-employers-britain",
       "title": "Ignore the brickbats: gen Z is the most maligned generation – yet it offers the most hope for all our futures | Polly Toynbee",
       "description": "Mocked by their elders, shunned by employers – the young are blamed for all the ills of a Britain they didn’t create. They deserve better Since the dawn of time, old (but not necessarily wise) people have believed that the next generation is taking civilisation to hell in a handcart. Young people are idle, frivolous and ignorant – but any other epithet will do. At the same time there is often an abiding belief in a lost golden age, usually located just over the horizon of living memory, somewhere in our grandparents’ mistily imagined youth and childhood. The depressing conviction that things are always getting worse is deeply ingrained in human nature. Maybe we should just laugh it off as miserabilism creeping up on old people. But research by Prof Bobby Duffy , of King’s College London, delivers a new, alarming finding: gen Z, aged 14-29, are exceptionally despised and denigrated. They are more emphatically and damagingly stereotyped than were their predecessors, millennials (now aged 30-45) or gen Xers (46-61). Polly Toynbee is a Guardian columnist Continue reading...",
@@ -900,28 +1010,6 @@
       "image": "https://i.guim.co.uk/img/media/f8abee00c502c9cb4441cc1ad396b881e8f27132/710_0_3787_3030/master/3787.jpg?width=140&quality=85&auto=format&fit=max&s=49438dd59c82d885d8a1b0934274f95d",
       "pubDate": "2026-12-15T01:50:31Z",
       "pubMs": 1797299431000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "guardian-education:https://www.theguardian.com/education/commentisfree/2026/dec/13/the-guardian-view-on-changes-to-gcse-set-texts-tinkering-with-dates-is-just-a-distraction",
-      "title": "The Guardian view on changes to GCSE set texts: tinkering with dates is just a distraction | Editorial",
-      "description": "A shake-up of English literature reading lists is overdue. But teachers need time and resources not recommendations So much has changed about being 16 from 40 years ago, but not what pupils must read at school. Some teenagers today are studying the same set texts as their parents did. An Inspector Calls has been on one exam board list since GCSEs were introduced in 1986. Not any more. As part of a broader curriculum review , “modern” fiction is now classified as after 1960 rather than 1914, which means that JB Priestley’s play, along with Animal Farm and Lord of the Flies, have been given the educational chop. Poor Piggy! Pupils are still required to study one Shakespeare play, a 19th-century novel and a selection of poetry. A shake-up of what has been called a “dry curriculum diet in GCSE English” is long overdue. According to recent studies, only 5% of pupils study a book by a woman, and less than 2 % one by a writer of colour. Not only are the texts likely to be written by a white man, but the stalwarts – Macbeth, The Strange Case of Dr Jekyll and Mr Hyde, Lord of the Flies – perpetuate stereotypes of masculinity and violence. Moving the cut-off year from 1914 isn’t the answer. ",
-      "link": "https://www.theguardian.com/education/commentisfree/2026/dec/13/the-guardian-view-on-changes-to-gcse-set-texts-tinkering-with-dates-is-just-a-distraction",
-      "image": "https://i.guim.co.uk/img/media/dfd8efa4cb48cf73b19096d350755cdb8ee8293c/187_0_2933_2347/master/2933.jpg?width=140&quality=85&auto=format&fit=max&s=220e5e38bc832eff632f5d8d502c330b",
-      "pubDate": "2026-12-13T17:25:09Z",
-      "pubMs": 1797182709000,
       "sourceId": "guardian-education",
       "source": "The Guardian Education",
       "region": "Global / Specialized",
@@ -1693,8 +1781,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-22T19:23:54.083164Z",
-      "elapsedMs": 120
+      "checkedAt": "2026-12-23T19:03:28.332924Z",
+      "elapsedMs": 209
     },
     {
       "id": "bbc-education",
@@ -1703,18 +1791,18 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-22T19:23:55.135040Z",
-      "elapsedMs": 229
+      "checkedAt": "2026-12-23T19:03:29.702900Z",
+      "elapsedMs": 507
     },
     {
       "id": "edweek",
       "name": "Education Week",
       "feed": "https://www.edweek.org/index.rss",
       "ok": true,
-      "count": 11,
+      "count": 15,
       "error": "",
-      "checkedAt": "2026-12-22T19:23:55.364545Z",
-      "elapsedMs": 383
+      "checkedAt": "2026-12-23T19:03:30.210183Z",
+      "elapsedMs": 244
     },
     {
       "id": "inside-higher-ed",
@@ -1723,8 +1811,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-22T19:23:55.747883Z",
-      "elapsedMs": 65
+      "checkedAt": "2026-12-23T19:03:30.453994Z",
+      "elapsedMs": 70
     },
     {
       "id": "guardian-education",
@@ -1733,8 +1821,8 @@
       "ok": true,
       "count": 16,
       "error": "",
-      "checkedAt": "2026-12-22T19:23:55.813267Z",
-      "elapsedMs": 140
+      "checkedAt": "2026-12-23T19:03:30.523946Z",
+      "elapsedMs": 34
     }
   ]
 }
