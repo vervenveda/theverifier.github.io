@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T19:03:30.706633Z",
+  "generatedAt": "2026-12-24T18:50:09.885501Z",
   "method": "Dedicated education publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -10,7 +10,7 @@
     "guardian-education",
     "inside-higher-ed"
   ],
-  "storyCount": 80,
+  "storyCount": 78,
   "stories": [
     {
       "id": "edweek:https://www.edweek.org/events/k-12-essentials-forum/pre-k-and-beyond-how-schools-can-best-support-early-learning",
@@ -76,6 +76,248 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/issue/2027/01/01",
+      "title": "January 1, 2027",
+      "description": "Education Week in print provides a curated collection of news, analysis, and opinions on timely education issues, all in one place.",
+      "link": "https://www.edweek.org/issue/2027/01/01",
+      "image": "",
+      "pubDate": "2026-12-24T17:01:00Z",
+      "pubMs": 1798131660000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/teaching-learning/opinion-careful-integration-family-engagement-needed-in-mathematics/2026/12",
+      "title": "Careful Integration, Family Engagement Needed in Mathematics (Opinion)",
+      "description": "The current framing around instructional time is too narrow of a focus.",
+      "link": "https://www.edweek.org/teaching-learning/opinion-careful-integration-family-engagement-needed-in-mathematics/2026/12",
+      "image": "",
+      "pubDate": "2026-12-24T17:00:00Z",
+      "pubMs": 1798131600000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/leadership/opinion-we-have-much-to-learn-about-what-makes-coaching-effective/2026/12",
+      "title": "We Have Much to Learn About What Makes Coaching Effective (Opinion)",
+      "description": "Coaching remains one of the most cost-effective strategies, writes a research scientist.",
+      "link": "https://www.edweek.org/leadership/opinion-we-have-much-to-learn-about-what-makes-coaching-effective/2026/12",
+      "image": "",
+      "pubDate": "2026-12-24T17:00:00Z",
+      "pubMs": 1798131600000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/leadership/opinion-teacher-coaching-is-only-as-strong-as-the-system-behind-it/2026/12",
+      "title": "Teacher Coaching Is Only as Strong as the System Behind It (Opinion)",
+      "description": "Coaching can be a powerful lever for improvement but only when it is part of a coherent system.",
+      "link": "https://www.edweek.org/leadership/opinion-teacher-coaching-is-only-as-strong-as-the-system-behind-it/2026/12",
+      "image": "",
+      "pubDate": "2026-12-24T17:00:00Z",
+      "pubMs": 1798131600000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/teaching-learning/what-tops-teachers-wish-lists-for-holiday-breaks/2026/12",
+      "title": "What Tops Teachers' Wish Lists for Holiday Breaks?",
+      "description": "Many teachers want to catch up on something that can be elusive when school is in session.",
+      "link": "https://www.edweek.org/teaching-learning/what-tops-teachers-wish-lists-for-holiday-breaks/2026/12",
+      "image": "",
+      "pubDate": "2026-12-24T16:06:46Z",
+      "pubMs": 1798128406000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/teaching-learning/head-start-providers-launch-legal-challenge-to-halt-trumps-new-program-rules/2026/12",
+      "title": "Head Start Providers Launch Legal Challenge to Halt Trump's New Program Rules",
+      "description": "The lawsuit says new standards will undermine Head Start’s ability to provide key services.",
+      "link": "https://www.edweek.org/teaching-learning/head-start-providers-launch-legal-challenge-to-halt-trumps-new-program-rules/2026/12",
+      "image": "",
+      "pubDate": "2026-12-24T14:21:49Z",
+      "pubMs": 1798122109000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cm700wez28kpo?at_medium=RSS&at_campaign=rss",
+      "title": "Students fear for final grades after months of university strikes",
+      "description": "The teaching of most subjects has been disrupted by the industrial action but some have been hit harder than others.",
+      "link": "https://www.bbc.co.uk/news/articles/cm700wez28kpo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b2e/live/76e7a540-ff82-11f1-857b-116d6e26972c.jpg",
+      "pubDate": "2026-12-24T10:12:21Z",
+      "pubMs": 1798107141000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+      "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
+      "description": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections When the Oxford University Research Archive website went down in 2022, all signs seemed to point to a cyber-attack. But when it was looked into more closely, the university team knew something about it was different. The huge amount of traffic appeared not to be the work of a bad actor deliberately attempting to crash the site. Instead, it seemed more like an accident: a side-effect of an AI bot hungrily scraping the archive for data. Continue reading...",
+      "link": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+      "image": "https://i.guim.co.uk/img/media/90bdde81ed7ac8c56c50e084e6cbc140428952a3/355_0_3014_2411/master/3014.jpg?width=140&quality=85&auto=format&fit=max&s=39264ffc3c406d9cf0426baf1247b304",
+      "pubDate": "2026-12-24T07:00:54Z",
+      "pubMs": 1798095654000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/governance/accreditation/2026/12/23/ed-restricts-apa-accreditation-arm",
+      "title": "ED Restricts APA Accreditation Arm",
+      "description": "ED Restricts APA Accreditation Arm Josh Moody Wed, 12/23/2026 - 05:00 PM Citing concerns about antisemitism, the Education Department barred the psychology accreditor from approving new programs and imposed new reporting requirements. Byline(s) Josh Moody ED Restricts APA Accreditation Arm Josh Moody Wed, 12/23/2026 - 05:00 PM Citing concerns about antisemitism, the Education Department barred the psychology accreditor from approving new programs and imposed new reporting requirements. Byline(s) Josh Moody",
+      "link": "https://www.insidehighered.com/news/governance/accreditation/2026/12/23/ed-restricts-apa-accreditation-arm",
+      "image": "",
+      "pubDate": "2026-12-23T22:00:00Z",
+      "pubMs": 1798063200000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/policy-politics/voters-approved-trans-athlete-bans-in-these-2-states-will-they-take-effect/2026/12",
+      "title": "Voters Approved Trans Athlete Bans in These 2 States. Will They Take Effect?",
+      "description": "Courts have blocked two of the first measures to go before voters barring trans girls from female sports.",
+      "link": "https://www.edweek.org/policy-politics/voters-approved-trans-athlete-bans-in-these-2-states-will-they-take-effect/2026/12",
+      "image": "",
+      "pubDate": "2026-12-23T19:34:26Z",
+      "pubMs": 1798054466000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/23/2026-university-of-cambridge-chris-smith-jason-arday-wyn-evans",
+      "title": "How 2026 turned into an ‘omni-crisis’ for the University of Cambridge",
+      "description": "Allegations of sexual misconduct, an inquest and tribunals have resulted in a tumultuous year for the university Last year, the University of Cambridge’s vice-chancellor, Deborah Prentice, shared a tip on how to flourish as a leader: “Ask yourself, why am I the best person to lead this organisation right now?” But Prentice’s reply to her own question may now be more pertinent than she realised: “If you cannot come up with an answer, freshen up your résumé.” Continue reading...",
+      "link": "https://www.theguardian.com/education/2026/dec/23/2026-university-of-cambridge-chris-smith-jason-arday-wyn-evans",
+      "image": "https://i.guim.co.uk/img/media/4c527b9f6509c92896ef0c0521aa4936aa568210/499_0_5002_4000/master/5002.jpg?width=140&quality=85&auto=format&fit=max&s=9a685bed20a5faf609effc6e2c02e8e4",
+      "pubDate": "2026-12-23T19:25:21Z",
+      "pubMs": 1798053921000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
       "verificationStatus": "discovered"
     },
     {
@@ -213,7 +455,7 @@
     {
       "id": "edweek:https://www.edweek.org/teaching-learning/the-education-stories-that-lit-up-social-media-in-2026/2026/12",
       "title": "The Education Stories That Lit Up Social Media in 2026",
-      "description": "Classroom pressures on teachers, and federal funding upheaval were among the topics that provoked the strongest reaction in social forums.",
+      "description": "Classroom pressures on teachers and funding upheaval provoked strong reaction in social forums.",
       "link": "https://www.edweek.org/teaching-learning/the-education-stories-that-lit-up-social-media-in-2026/2026/12",
       "image": "",
       "pubDate": "2026-12-23T01:07:36Z",
@@ -255,53 +497,9 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "edweek:https://www.edweek.org/technology/opinion-nyc-schools-chief-were-standing-up-to-big-tech-you-can-too/2026/12",
-      "title": "NYC Schools Chief: We’re Standing Up to Big Tech. You Can, Too (Opinion)",
-      "description": "Google backed down from its AI ultimatum to schools. Let’s keep up the fight to protect students.",
-      "link": "https://www.edweek.org/technology/opinion-nyc-schools-chief-were-standing-up-to-big-tech-you-can-too/2026/12",
-      "image": "",
-      "pubDate": "2026-12-22T20:39:29Z",
-      "pubMs": 1797971969000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/technology/this-ai-chatbot-acts-like-a-struggling-3rd-grader-to-help-teachers-improve/2026/12",
-      "title": "This AI Chatbot Acts Like a Struggling 3rd Grader to Help Teachers Improve",
-      "description": "Researchers try to make chatbot react and ask questions like an actual child would.",
-      "link": "https://www.edweek.org/technology/this-ai-chatbot-acts-like-a-struggling-3rd-grader-to-help-teachers-improve/2026/12",
-      "image": "",
-      "pubDate": "2026-12-22T19:03:19Z",
-      "pubMs": 1797966199000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "inside-higher-ed:https://www.insidehighered.com/news/quick-takes/2026/12/22/court-upholds-md-state-tuition-undocumented-students",
-      "title": "Court Upholds Maryland Tuition-Equity Polices for Undocumented Students",
-      "description": "Court Upholds Maryland Tuition-Equity Polices for Undocumented Students Johanna Alonso Tue, 12/22/2026 - 02:00 PM Byline(s) Johanna Alonso Court Upholds Maryland Tuition-Equity Polices for Undocumented Students Johanna Alonso Tue, 12/22/2026 - 02:00 PM Byline(s) Johanna Alonso",
+      "title": "Court Upholds Maryland Tuition-Equity Policies for Undocumented Students",
+      "description": "Court Upholds Maryland Tuition-Equity Policies for Undocumented Students Johanna Alonso Tue, 12/22/2026 - 02:00 PM Byline(s) Johanna Alonso Court Upholds Maryland Tuition-Equity Policies for Undocumented Students Johanna Alonso Tue, 12/22/2026 - 02:00 PM Byline(s) Johanna Alonso",
       "link": "https://www.insidehighered.com/news/quick-takes/2026/12/22/court-upholds-md-state-tuition-undocumented-students",
       "image": "",
       "pubDate": "2026-12-22T19:00:00Z",
@@ -343,28 +541,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "edweek:https://www.edweek.org/teaching-learning/opinion-how-to-support-english-learners-who-have-had-little-to-no-formal-schooling/2026/12",
-      "title": "How to Support English Learners Who Have Had Little to No Formal Schooling (Opinion)",
-      "description": "Just because these students missed the chance to go to school doesn't mean they can't learn quickly.",
-      "link": "https://www.edweek.org/teaching-learning/opinion-how-to-support-english-learners-who-have-had-little-to-no-formal-schooling/2026/12",
-      "image": "",
-      "pubDate": "2026-12-22T07:22:00Z",
-      "pubMs": 1797924120000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "guardian-education:https://www.theguardian.com/world/2026/dec/22/tuesday-briefing-how-author-katherine-rundell-is-getting-children-reading-again",
       "title": "Tuesday briefing: How author Katherine Rundell is getting children reading again",
       "description": "In today’s newsletter: With the distraction of screens, proliferation of AI and closure of libraries, the reading ambassador explains why we must urgently protect children from tech Good morning. Tell me about your festive reading habits. Go on, this is a safe space … Middlemarch? The Radio Times double issue? An MR James ghost story? The instructions for that War of the Ring board game (second edition, of course) you plan to run on Boxing Day? Wherever you choose to focus your gaze, I hope it brings you joy. But we are at the end of a year in which we’ve grown increasingly alarmed by how endless scrolling and online slopification corrupt our attention and diminish our enjoyment of reading. Secondary school teachers have warned that pupils overreliant on AI are losing their capacity for critical thinking. Continue reading...",
@@ -384,28 +560,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/teaching-learning/whats-ahead-for-early-learning-in-2027-3-predictions/2026/12",
-      "title": "What’s Ahead for Early Learning in 2027? 3 Predictions",
-      "description": "Universal childcare, educator licensure, and play-based learning may gain momentum in the new year.",
-      "link": "https://www.edweek.org/teaching-learning/whats-ahead-for-early-learning-in-2027-3-predictions/2026/12",
-      "image": "",
-      "pubDate": "2026-12-21T22:28:11Z",
-      "pubMs": 1797892091000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
       "verificationStatus": "discovered"
     },
     {
@@ -431,28 +585,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "edweek:https://www.edweek.org/policy-politics/big-tech-settlements-could-mean-new-funding-for-schools-heres-how/2026/12",
-      "title": "Big Tech Settlements Could Mean New Funding for Schools. Here's How",
-      "description": "States are just beginning to decide how to spend billions of dollars for children's online safety and mental health.",
-      "link": "https://www.edweek.org/policy-politics/big-tech-settlements-could-mean-new-funding-for-schools-heres-how/2026/12",
-      "image": "",
-      "pubDate": "2026-12-21T21:05:50Z",
-      "pubMs": 1797887150000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "guardian-education:https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties",
       "title": "Cambridge University asks chancellor Chris Smith to ‘step back from all official duties’",
       "description": "Escalation follows investigation into alleged sexual misconduct of kissing a student in 2018 The University of Cambridge has escalated its action against its chancellor, Chris Smith, asking him to “step back from all official duties”. The Labour peer and former cabinet minister had already withdrawn from some student-facing duties after an investigation into alleged sexual misconduct, specifically that he kissed a student in 2018 while master of Pembroke College. Continue reading...",
@@ -472,72 +604,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/leadership/opinion-need-some-school-leadership-inspiration-look-to-these-new-years-resolutions/2026/12",
-      "title": "Need Some School Leadership Inspiration? Look to These New Year’s Resolutions (Opinion)",
-      "description": "Here are 16 professional resolutions to get you started in 2027.",
-      "link": "https://www.edweek.org/leadership/opinion-need-some-school-leadership-inspiration-look-to-these-new-years-resolutions/2026/12",
-      "image": "",
-      "pubDate": "2026-12-21T18:24:35Z",
-      "pubMs": 1797877475000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/education/educations-biggest-stories-of-2026-in-charts/2026/12",
-      "title": "Education’s Biggest Stories of 2026, in Charts",
-      "description": "EdWeek's data visualizations covered topics such as the Trump administration's budget cuts and the scale of teacher coaching.",
-      "link": "https://www.edweek.org/education/educations-biggest-stories-of-2026-in-charts/2026/12",
-      "image": "",
-      "pubDate": "2026-12-21T18:07:49Z",
-      "pubMs": 1797876469000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/teaching-learning/what-proficient-means-varies-by-state-in-reading-the-bar-is-dropping/2026/12",
-      "title": "What 'Proficient' Means Varies by State. In Reading, the Bar Is Dropping",
-      "description": "Most state tests don't define \"proficiency\" the same way the nation's report card does.",
-      "link": "https://www.edweek.org/teaching-learning/what-proficient-means-varies-by-state-in-reading-the-bar-is-dropping/2026/12",
-      "image": "",
-      "pubDate": "2026-12-21T16:30:28Z",
-      "pubMs": 1797870628000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
       "verificationStatus": "discovered"
     },
     {
@@ -607,28 +673,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/19/cambridge-embroiled-in-new-row-over-allegations-against-chancellor",
-      "title": "Cambridge embroiled in new row as chancellor steps back over sexual allegations",
-      "description": "Chris Smith steps down ‘on interim basis’ and launches broadside against vice-chancellor after misconduct investigation The University of Cambridge’s chancellor has stepped back from his duties following an investigation into allegations of sexual misconduct, which he denies. Chris Smith, who led Pembroke College from 2015-25 before being elected as the university’s ceremonial leader, has stepped back “on an interim basis” after the university confirmed it had investigated allegations “involving inappropriate staff-student relationships”. Continue reading...",
-      "link": "https://www.theguardian.com/education/2026/dec/19/cambridge-embroiled-in-new-row-over-allegations-against-chancellor",
-      "image": "https://i.guim.co.uk/img/media/40aa70efa00a373bd5a8aad77547c3de79ead939/0_1137_4000_3197/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=8355900946a25233f9438bede51042b3",
-      "pubDate": "2026-12-19T10:41:49Z",
-      "pubMs": 1797676909000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "bbc-education:https://www.bbc.co.uk/news/articles/cq36g612n7d6o?at_medium=RSS&at_campaign=rss",
       "title": "Pupils in NI use AI for work much less than global average, study finds",
       "description": "But some teachers and experts have told BBC News NI that there is a need for an AI literacy strategy for schools in Northern Ireland.",
@@ -648,28 +692,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/teaching-learning/parents-say-theyre-not-math-people-schools-are-helping-them-teach-it-anyway/2026/12",
-      "title": "Parents Say They're 'Not Math People.' Schools Are Helping Them Teach It Anyway",
-      "description": "Schools partner with parents to turn routine home activities into opportunities for early math learning.",
-      "link": "https://www.edweek.org/teaching-learning/parents-say-theyre-not-math-people-schools-are-helping-them-teach-it-anyway/2026/12",
-      "image": "",
-      "pubDate": "2026-12-19T00:04:27Z",
-      "pubMs": 1797638667000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
       "verificationStatus": "discovered"
     },
     {
@@ -714,28 +736,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "guardian-education:https://www.theguardian.com/global-development/2026/dec/18/honduras-education-children-learning-difficulties-neurodivergent",
-      "title": "The lost children: how love, patience – and horses – are helping those excluded from education in Honduras",
-      "description": "A project in a unique setting has helped hundreds of neurodivergent children prepare to make their way in the world at a pace that works for them Words and photographs by Ana María Arevalo Gosen At six in the morning, well before any child arrives, Esperanza gets out of bed, puts on her rubber boots and goes outside in her pyjamas. She moves among her animals, talking to them as she goes, scattering food for the chickens and ducks, greeting the horses while she feeds them and checking the coops for eggs. She steps into the shallow pond of the geese in her rubber boots to empty and clean the water before filling it again, carrying on a conversation with one animal and then another as the morning slowly brightens. Every morning Esperanza feeds and waters her animals before the school day begins. She runs Ettapa, an organisation she founded to support children with developmental and educational needs, as well as their families Continue reading...",
-      "link": "https://www.theguardian.com/global-development/2026/dec/18/honduras-education-children-learning-difficulties-neurodivergent",
-      "image": "https://i.guim.co.uk/img/media/12bef8ca8780fb4c7fb0a66538288e8f00ae5b97/0_0_7516_6013/master/7516.jpg?width=140&quality=85&auto=format&fit=max&s=2998a3ae0e5cc921406e364e34f2739c",
-      "pubDate": "2026-12-18T11:00:08Z",
-      "pubMs": 1797591608000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
       "verificationStatus": "discovered"
     },
     {
@@ -868,50 +868,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "inside-higher-ed:https://www.insidehighered.com/news/quick-takes/2026/12/18/u-maine-presque-isle-presidents-death-ruled-suicide",
-      "title": "U of Maine Presque Isle President’s Death Ruled a Suicide",
-      "description": "U of Maine Presque Isle President’s Death Ruled a Suicide Josh Moody Fri, 12/18/2026 - 03:00 AM Byline(s) Josh Moody U of Maine Presque Isle President’s Death Ruled a Suicide Josh Moody Fri, 12/18/2026 - 03:00 AM Byline(s) Josh Moody",
-      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/18/u-maine-presque-isle-presidents-death-ruled-suicide",
-      "image": "",
-      "pubDate": "2026-12-18T08:00:00Z",
-      "pubMs": 1797580800000,
-      "sourceId": "inside-higher-ed",
-      "source": "Inside Higher Ed",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cqze776x89g7o?at_medium=RSS&at_campaign=rss",
-      "title": "'SEN provision should be based on children's needs, not budgets'",
-      "description": "The EA said there had been a massive rise in the amount of money spent on SEN support in recent years.",
-      "link": "https://www.bbc.co.uk/news/articles/cqze776x89g7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/987e/live/655902b0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-      "pubDate": "2026-12-18T00:00:08Z",
-      "pubMs": 1797552008000,
-      "sourceId": "bbc-education",
-      "source": "BBC Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/education",
       "verificationStatus": "discovered"
     },
     {
@@ -1781,8 +1737,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-23T19:03:28.332924Z",
-      "elapsedMs": 209
+      "checkedAt": "2026-12-24T18:50:08.192698Z",
+      "elapsedMs": 38
     },
     {
       "id": "bbc-education",
@@ -1791,18 +1747,18 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-23T19:03:29.702900Z",
-      "elapsedMs": 507
+      "checkedAt": "2026-12-24T18:50:08.951301Z",
+      "elapsedMs": 23
     },
     {
       "id": "edweek",
       "name": "Education Week",
       "feed": "https://www.edweek.org/index.rss",
       "ok": true,
-      "count": 15,
+      "count": 13,
       "error": "",
-      "checkedAt": "2026-12-23T19:03:30.210183Z",
-      "elapsedMs": 244
+      "checkedAt": "2026-12-24T18:50:08.974540Z",
+      "elapsedMs": 336
     },
     {
       "id": "inside-higher-ed",
@@ -1811,8 +1767,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-23T19:03:30.453994Z",
-      "elapsedMs": 70
+      "checkedAt": "2026-12-24T18:50:09.311052Z",
+      "elapsedMs": 64
     },
     {
       "id": "guardian-education",
@@ -1821,8 +1777,8 @@
       "ok": true,
       "count": 16,
       "error": "",
-      "checkedAt": "2026-12-23T19:03:30.523946Z",
-      "elapsedMs": 34
+      "checkedAt": "2026-12-24T18:50:09.374841Z",
+      "elapsedMs": 198
     }
   ]
 }
