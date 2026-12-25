@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T18:50:09.885501Z",
+  "generatedAt": "2026-12-25T18:45:42.411480Z",
   "method": "Dedicated specialist publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -9,8 +9,96 @@
     "nature-ai",
     "sciencedaily"
   ],
-  "storyCount": 37,
+  "storyCount": 33,
   "stories": [
+    {
+      "id": "bbc-science:https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
+      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+      "description": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
+      "link": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a63/live/3cd8e7c0-ffa9-11f1-b462-6bbda1ac84cb.jpg",
+      "pubDate": "2026-12-25T09:14:22Z",
+      "pubMs": 1798190062000,
+      "sourceId": "bbc-science",
+      "source": "BBC Science & Environment",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-science:https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
+      "title": "How the West's new animal arrivals are settling in",
+      "description": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals.",
+      "link": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/329d/live/13806c70-fac9-11f1-ae35-e9a3296410f4.png",
+      "pubDate": "2026-12-25T08:32:25Z",
+      "pubMs": 1798187545000,
+      "sourceId": "bbc-science",
+      "source": "BBC Science & Environment",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-science:https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "description": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
+      "pubDate": "2026-12-25T01:21:15Z",
+      "pubMs": 1798161675000,
+      "sourceId": "bbc-science",
+      "source": "BBC Science & Environment",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-science:https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
+      "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
+      "description": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says.",
+      "link": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9576/live/677bff20-ffe1-11f1-857b-116d6e26972c.jpg",
+      "pubDate": "2026-12-24T21:34:42Z",
+      "pubMs": 1798148082000,
+      "sourceId": "bbc-science",
+      "source": "BBC Science & Environment",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
+      "verificationStatus": "discovered"
+    },
     {
       "id": "bbc-science:https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
       "title": "Couple told to move caravan parked outside their flood-wrecked home",
@@ -254,160 +342,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "bbc-science:https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-      "title": "Dozens killed in second deadly mudslide in Peru in a week",
-      "description": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-      "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg",
-      "pubDate": "2026-12-23T10:18:51Z",
-      "pubMs": 1798021131000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-science:https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
-      "title": "Final supermoon of 2026 to brighten UK skies tonight",
-      "description": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
-      "link": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1b8/live/e1234b20-ee35-11f1-9d3a-1beaa81e5006.jpg",
-      "pubDate": "2026-12-23T09:18:38Z",
-      "pubMs": 1798017518000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-science:https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
-      "title": "Mistletoe claims world record for its super-sized genome",
-      "description": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order.",
-      "link": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7131/live/021d8bf0-f940-11f1-8195-9b194497d3ab.jpg",
-      "pubDate": "2026-12-23T06:00:05Z",
-      "pubMs": 1798005605000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-science:https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
-      "title": "SpaceX completes first full recovery of Starship rocket",
-      "description": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-      "link": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8246/live/1e373bf0-fe6e-11f1-b462-6bbda1ac84cb.jpg",
-      "pubDate": "2026-12-23T01:19:18Z",
-      "pubMs": 1797988758000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-science:https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
-      "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
-      "description": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
-      "link": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c4a/live/db051d00-f87a-11f1-8602-43a0ec90194e.jpg",
-      "pubDate": "2026-12-23T00:10:34Z",
-      "pubMs": 1797984634000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-science:https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "description": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-      "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
-      "pubDate": "2026-12-22T20:13:34Z",
-      "pubMs": 1797970414000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-science:https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo?at_medium=RSS&at_campaign=rss",
-      "title": "Severe storm to cause major holiday disruption in the US",
-      "description": "Heavy rain, snowfall and flash flooding are all likely as the storm pushes east across the United States states during the Christmas travel period.",
-      "link": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfe4/live/db051390-fe39-11f1-b462-6bbda1ac84cb.jpg",
-      "pubDate": "2026-12-22T19:30:55Z",
-      "pubMs": 1797967855000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
       "title": "A bizarre contagious cancer is spreading from fish to fish",
       "description": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought.",
@@ -559,28 +493,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.sciencedaily.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-science:https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
-      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
-      "description": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
-      "link": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg",
-      "pubDate": "2026-12-22T01:03:42Z",
-      "pubMs": 1797901422000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
       "verificationStatus": "discovered"
     },
     {
@@ -834,8 +746,8 @@
       "ok": false,
       "count": 0,
       "error": "HTTP Error 429: Too Many Requests",
-      "checkedAt": "2026-12-24T18:50:08.330133Z",
-      "elapsedMs": 75
+      "checkedAt": "2026-12-25T18:45:40.648161Z",
+      "elapsedMs": 74
     },
     {
       "id": "nature-ai",
@@ -844,8 +756,8 @@
       "ok": false,
       "count": 0,
       "error": "HTTP Error 503: Backend is unhealthy",
-      "checkedAt": "2026-12-24T18:50:08.405645Z",
-      "elapsedMs": 22
+      "checkedAt": "2026-12-25T18:45:40.722640Z",
+      "elapsedMs": 17
     },
     {
       "id": "bbc-science",
@@ -854,8 +766,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-24T18:50:08.428214Z",
-      "elapsedMs": 21
+      "checkedAt": "2026-12-25T18:45:40.739726Z",
+      "elapsedMs": 27
     },
     {
       "id": "sciencedaily",
@@ -864,8 +776,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-24T18:50:09.572832Z",
-      "elapsedMs": 311
+      "checkedAt": "2026-12-25T18:45:42.138521Z",
+      "elapsedMs": 271
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T18:50:09.885501Z",
+  "generatedAt": "2026-12-25T18:45:42.411480Z",
   "method": "Dedicated education publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -10,7 +10,7 @@
     "guardian-education",
     "inside-higher-ed"
   ],
-  "storyCount": 78,
+  "storyCount": 77,
   "stories": [
     {
       "id": "edweek:https://www.edweek.org/events/k-12-essentials-forum/pre-k-and-beyond-how-schools-can-best-support-early-learning",
@@ -79,13 +79,13 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "edweek:https://www.edweek.org/issue/2027/01/01",
-      "title": "January 1, 2027",
-      "description": "Education Week in print provides a curated collection of news, analysis, and opinions on timely education issues, all in one place.",
-      "link": "https://www.edweek.org/issue/2027/01/01",
+      "id": "edweek:https://www.edweek.org/policy-politics/how-can-k-12-students-spend-federal-school-choice-funds-new-details-emerge/2026/12",
+      "title": "How Can K-12 Students Spend Federal School Choice Funds? New Details Emerge",
+      "description": "Students can spend scholarship funds on a slew of education-related programs and services.",
+      "link": "https://www.edweek.org/policy-politics/how-can-k-12-students-spend-federal-school-choice-funds-new-details-emerge/2026/12",
       "image": "",
-      "pubDate": "2026-12-24T17:01:00Z",
-      "pubMs": 1798131660000,
+      "pubDate": "2026-12-24T20:27:52Z",
+      "pubMs": 1798144072000,
       "sourceId": "edweek",
       "source": "Education Week",
       "region": "Global / Specialized",
@@ -101,13 +101,13 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "edweek:https://www.edweek.org/teaching-learning/opinion-careful-integration-family-engagement-needed-in-mathematics/2026/12",
-      "title": "Careful Integration, Family Engagement Needed in Mathematics (Opinion)",
-      "description": "The current framing around instructional time is too narrow of a focus.",
-      "link": "https://www.edweek.org/teaching-learning/opinion-careful-integration-family-engagement-needed-in-mathematics/2026/12",
+      "id": "edweek:https://www.edweek.org/issue/2027/01/01",
+      "title": "January 1, 2027",
+      "description": "Education Week in print provides a curated collection of news, analysis, and opinions on timely education issues, all in one place.",
+      "link": "https://www.edweek.org/issue/2027/01/01",
       "image": "",
-      "pubDate": "2026-12-24T17:00:00Z",
-      "pubMs": 1798131600000,
+      "pubDate": "2026-12-24T17:01:00Z",
+      "pubMs": 1798131660000,
       "sourceId": "edweek",
       "source": "Education Week",
       "region": "Global / Specialized",
@@ -149,6 +149,28 @@
       "title": "Teacher Coaching Is Only as Strong as the System Behind It (Opinion)",
       "description": "Coaching can be a powerful lever for improvement but only when it is part of a coherent system.",
       "link": "https://www.edweek.org/leadership/opinion-teacher-coaching-is-only-as-strong-as-the-system-behind-it/2026/12",
+      "image": "",
+      "pubDate": "2026-12-24T17:00:00Z",
+      "pubMs": 1798131600000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/teaching-learning/opinion-careful-integration-family-engagement-needed-in-mathematics/2026/12",
+      "title": "Careful Integration, Family Engagement Needed in Mathematics (Opinion)",
+      "description": "The current framing around instructional time is too narrow of a focus.",
+      "link": "https://www.edweek.org/teaching-learning/opinion-careful-integration-family-engagement-needed-in-mathematics/2026/12",
       "image": "",
       "pubDate": "2026-12-24T17:00:00Z",
       "pubMs": 1798131600000,
@@ -450,50 +472,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/teaching-learning/the-education-stories-that-lit-up-social-media-in-2026/2026/12",
-      "title": "The Education Stories That Lit Up Social Media in 2026",
-      "description": "Classroom pressures on teachers and funding upheaval provoked strong reaction in social forums.",
-      "link": "https://www.edweek.org/teaching-learning/the-education-stories-that-lit-up-social-media-in-2026/2026/12",
-      "image": "",
-      "pubDate": "2026-12-23T01:07:36Z",
-      "pubMs": 1797988056000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/teaching-learning/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children/2026/12",
-      "title": "Trump Administration Wants to Pay Some Parents to Stay at Home With Their Children",
-      "description": "The proposal would use some money devoted to childcare for low-income families to pay stay-at-home parents instead.",
-      "link": "https://www.edweek.org/teaching-learning/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children/2026/12",
-      "image": "",
-      "pubDate": "2026-12-22T21:09:30Z",
-      "pubMs": 1797973770000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
       "verificationStatus": "discovered"
     },
     {
@@ -1737,8 +1715,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-24T18:50:08.192698Z",
-      "elapsedMs": 38
+      "checkedAt": "2026-12-25T18:45:40.044103Z",
+      "elapsedMs": 154
     },
     {
       "id": "bbc-education",
@@ -1747,18 +1725,18 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-24T18:50:08.951301Z",
-      "elapsedMs": 23
+      "checkedAt": "2026-12-25T18:45:41.242003Z",
+      "elapsedMs": 185
     },
     {
       "id": "edweek",
       "name": "Education Week",
       "feed": "https://www.edweek.org/index.rss",
       "ok": true,
-      "count": 13,
+      "count": 12,
       "error": "",
-      "checkedAt": "2026-12-24T18:50:08.974540Z",
-      "elapsedMs": 336
+      "checkedAt": "2026-12-25T18:45:41.426737Z",
+      "elapsedMs": 374
     },
     {
       "id": "inside-higher-ed",
@@ -1767,8 +1745,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-24T18:50:09.311052Z",
-      "elapsedMs": 64
+      "checkedAt": "2026-12-25T18:45:41.801111Z",
+      "elapsedMs": 177
     },
     {
       "id": "guardian-education",
@@ -1777,8 +1755,8 @@
       "ok": true,
       "count": 16,
       "error": "",
-      "checkedAt": "2026-12-24T18:50:09.374841Z",
-      "elapsedMs": 198
+      "checkedAt": "2026-12-25T18:45:41.977822Z",
+      "elapsedMs": 161
     }
   ]
 }
