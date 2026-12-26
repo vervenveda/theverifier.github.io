@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T18:45:42.411480Z",
+  "generatedAt": "2026-12-26T17:42:25.734257Z",
   "method": "Dedicated education publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -10,7 +10,7 @@
     "guardian-education",
     "inside-higher-ed"
   ],
-  "storyCount": 77,
+  "storyCount": 78,
   "stories": [
     {
       "id": "edweek:https://www.edweek.org/events/k-12-essentials-forum/pre-k-and-beyond-how-schools-can-best-support-early-learning",
@@ -79,6 +79,116 @@
       "verificationStatus": "discovered"
     },
     {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/c3wy02zej9ero?at_medium=RSS&at_campaign=rss",
+      "title": "More than 12,000 assaults on school staff in five years",
+      "description": "More than 170 assaults resulted in injuries that required the member of staff to take at least three days off work.",
+      "link": "https://www.bbc.co.uk/news/articles/c3wy02zej9ero?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b921/live/3a828840-00f4-11f2-bc34-a7679c1d976f.jpg",
+      "pubDate": "2026-12-26T10:34:13Z",
+      "pubMs": 1798281253000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/videos/cr3ee95k0950o?at_medium=RSS&at_campaign=rss",
+      "title": "Drink driving 'tore a hole in our family'",
+      "description": "Aled Bowen, 18, died in a crash when the car being driven by his friend crashed into a road sign.",
+      "link": "https://www.bbc.co.uk/news/videos/cr3ee95k0950o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ce4b/live/a46a6ed0-fe0b-11f1-83aa-1be806eb3ef7.jpg",
+      "pubDate": "2026-12-26T08:35:08Z",
+      "pubMs": 1798274108000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cqvg2l4wj2lzo?at_medium=RSS&at_campaign=rss",
+      "title": "Drink driving killed my little brother and tore a hole in our family",
+      "description": "Aled Bowen's sister says her family cannot 'escape' the death of her 18-year-old brother.",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg2l4wj2lzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32f8/live/e2c2b870-00fb-11f2-9fda-af631b32ebf6.jpg",
+      "pubDate": "2026-12-26T07:38:28Z",
+      "pubMs": 1798270708000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+      "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+      "description": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
+      "link": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4238/live/54a85750-feaa-11f1-83aa-1be806eb3ef7.jpg",
+      "pubDate": "2026-12-26T02:46:24Z",
+      "pubMs": 1798253184000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+      "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+      "description": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
+      "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2189/live/3ba4a3d0-feb4-11f1-9254-ef00a0bb8b1e.png",
+      "pubDate": "2026-12-25T08:19:46Z",
+      "pubMs": 1798186786000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
       "id": "edweek:https://www.edweek.org/policy-politics/how-can-k-12-students-spend-federal-school-choice-funds-new-details-emerge/2026/12",
       "title": "How Can K-12 Students Spend Federal School Choice Funds? New Details Emerge",
       "description": "Students can spend scholarship funds on a slew of education-related programs and services.",
@@ -123,10 +233,10 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "edweek:https://www.edweek.org/leadership/opinion-we-have-much-to-learn-about-what-makes-coaching-effective/2026/12",
-      "title": "We Have Much to Learn About What Makes Coaching Effective (Opinion)",
-      "description": "Coaching remains one of the most cost-effective strategies, writes a research scientist.",
-      "link": "https://www.edweek.org/leadership/opinion-we-have-much-to-learn-about-what-makes-coaching-effective/2026/12",
+      "id": "edweek:https://www.edweek.org/leadership/opinion-teacher-coaching-is-only-as-strong-as-the-system-behind-it/2026/12",
+      "title": "Teacher Coaching Is Only as Strong as the System Behind It (Opinion)",
+      "description": "Coaching can be a powerful lever for improvement but only when it is part of a coherent system.",
+      "link": "https://www.edweek.org/leadership/opinion-teacher-coaching-is-only-as-strong-as-the-system-behind-it/2026/12",
       "image": "",
       "pubDate": "2026-12-24T17:00:00Z",
       "pubMs": 1798131600000,
@@ -145,10 +255,10 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "edweek:https://www.edweek.org/leadership/opinion-teacher-coaching-is-only-as-strong-as-the-system-behind-it/2026/12",
-      "title": "Teacher Coaching Is Only as Strong as the System Behind It (Opinion)",
-      "description": "Coaching can be a powerful lever for improvement but only when it is part of a coherent system.",
-      "link": "https://www.edweek.org/leadership/opinion-teacher-coaching-is-only-as-strong-as-the-system-behind-it/2026/12",
+      "id": "edweek:https://www.edweek.org/leadership/opinion-we-have-much-to-learn-about-what-makes-coaching-effective/2026/12",
+      "title": "We Have Much to Learn About What Makes Coaching Effective (Opinion)",
+      "description": "Coaching remains one of the most cost-effective strategies, writes a research scientist.",
+      "link": "https://www.edweek.org/leadership/opinion-we-have-much-to-learn-about-what-makes-coaching-effective/2026/12",
       "image": "",
       "pubDate": "2026-12-24T17:00:00Z",
       "pubMs": 1798131600000,
@@ -387,28 +497,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "bbc-education:https://www.bbc.co.uk/news/articles/c8044pg2lnrwo?at_medium=RSS&at_campaign=rss",
-      "title": "Primary school placed in special measures over safeguarding concerns",
-      "description": "Estyn found inconsistency in teaching and pupil support at Ysgol Gymraeg Mornant in Holywell.",
-      "link": "https://www.bbc.co.uk/news/articles/c8044pg2lnrwo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/710d/live/f82a3ec0-fe46-11f1-a1c3-f32b9e31c188.png",
-      "pubDate": "2026-12-23T17:06:07Z",
-      "pubMs": 1798045567000,
-      "sourceId": "bbc-education",
-      "source": "BBC Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "guardian-education:https://www.theguardian.com/commentisfree/2026/dec/23/single-working-mum-northern-ireland-costs-pip-payments-caring",
       "title": "As a single working parent, my dilemma is heat, eat or drive to work – it’s impossible to afford all three | Caroline",
       "description": "My autistic daughter and I are struggling in Northern Ireland. Losing her Pip payments will soon trap me between caring and earning, too Caroline is part of Changing Realities , a collaboration of more than 200 parents and carers on a low income, researchers at the University of Glasgow and Child Poverty Action Group Every school morning starts with the same question: will she go in today? My daughter is 15, autistic and lives with emotionally-based school avoidance. Some mornings she makes it in. Others, she can’t get through the door. Either way, by 8am I’ve already started doing the sums: is there enough diesel in the car to get us there, enough oil in the tank to heat the house tonight, enough money for food? In order to purchase oil, I put the diesel on credit card – it’s kicking one bill down the road to pay another. We used to talk about families having to choose between heating and eating. In rural Northern Ireland (NI), that simply doesn’t cut it any more: it’s now heat, eat or get to work. Doing all three feels impossible. Getting to work has become one of the biggest bills I face. Caroline is a single parent living in rural Northern Ireland, where she works as a teaching",
@@ -450,28 +538,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cwq6en2jpnvzo?at_medium=RSS&at_campaign=rss",
-      "title": "Pupils discover the joy of a screen-free Christmas past",
-      "description": "The children attend St Joseph's Primary School in the city, one of many local schools taking part in the annual event.",
-      "link": "https://www.bbc.co.uk/news/articles/cwq6en2jpnvzo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bee7/live/c7d41f00-f86c-11f1-9530-a1ac7bb3bb16.jpg",
-      "pubDate": "2026-12-23T06:10:10Z",
-      "pubMs": 1798006210000,
-      "sourceId": "bbc-education",
-      "source": "BBC Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/education",
       "verificationStatus": "discovered"
     },
     {
@@ -636,50 +702,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6df/live/1cc02a90-fb74-11f1-83aa-1be806eb3ef7.jpg",
       "pubDate": "2026-12-19T14:49:15Z",
       "pubMs": 1797691755000,
-      "sourceId": "bbc-education",
-      "source": "BBC Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cq36g612n7d6o?at_medium=RSS&at_campaign=rss",
-      "title": "Pupils in NI use AI for work much less than global average, study finds",
-      "description": "But some teachers and experts have told BBC News NI that there is a need for an AI literacy strategy for schools in Northern Ireland.",
-      "link": "https://www.bbc.co.uk/news/articles/cq36g612n7d6o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcba/live/9050eb30-fb00-11f1-ab45-c5c33df3b5a5.jpg",
-      "pubDate": "2026-12-19T06:37:31Z",
-      "pubMs": 1797662251000,
-      "sourceId": "bbc-education",
-      "source": "BBC Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cme3d3ww81v9o?at_medium=RSS&at_campaign=rss",
-      "title": "U-turn over decision to scrap GCSE German in NI",
-      "description": "Education Minister Paul Givan reverses a decision to scrap German GCSE, although not A-level.",
-      "link": "https://www.bbc.co.uk/news/articles/cme3d3ww81v9o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f45/live/7e26eb00-faf4-11f1-80c4-a99833a66197.jpg",
-      "pubDate": "2026-12-18T15:42:29Z",
-      "pubMs": 1797608549000,
       "sourceId": "bbc-education",
       "source": "BBC Education",
       "region": "Global / Specialized",
@@ -1715,8 +1737,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-25T18:45:40.044103Z",
-      "elapsedMs": 154
+      "checkedAt": "2026-12-26T17:42:23.247011Z",
+      "elapsedMs": 212
     },
     {
       "id": "bbc-education",
@@ -1725,8 +1747,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-25T18:45:41.242003Z",
-      "elapsedMs": 185
+      "checkedAt": "2026-12-26T17:42:24.808258Z",
+      "elapsedMs": 73
     },
     {
       "id": "edweek",
@@ -1735,8 +1757,8 @@
       "ok": true,
       "count": 12,
       "error": "",
-      "checkedAt": "2026-12-25T18:45:41.426737Z",
-      "elapsedMs": 374
+      "checkedAt": "2026-12-26T17:42:24.881740Z",
+      "elapsedMs": 275
     },
     {
       "id": "inside-higher-ed",
@@ -1745,8 +1767,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-25T18:45:41.801111Z",
-      "elapsedMs": 177
+      "checkedAt": "2026-12-26T17:42:25.156728Z",
+      "elapsedMs": 108
     },
     {
       "id": "guardian-education",
@@ -1755,8 +1777,8 @@
       "ok": true,
       "count": 16,
       "error": "",
-      "checkedAt": "2026-12-25T18:45:41.977822Z",
-      "elapsedMs": 161
+      "checkedAt": "2026-12-26T17:42:25.264782Z",
+      "elapsedMs": 199
     }
   ]
 }
