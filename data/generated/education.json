@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T17:42:25.734257Z",
+  "generatedAt": "2026-12-27T18:06:41.401576Z",
   "method": "Dedicated education publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -1737,8 +1737,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-26T17:42:23.247011Z",
-      "elapsedMs": 212
+      "checkedAt": "2026-12-27T18:06:39.168580Z",
+      "elapsedMs": 144
     },
     {
       "id": "bbc-education",
@@ -1747,8 +1747,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-26T17:42:24.808258Z",
-      "elapsedMs": 73
+      "checkedAt": "2026-12-27T18:06:40.390135Z",
+      "elapsedMs": 259
     },
     {
       "id": "edweek",
@@ -1757,8 +1757,8 @@
       "ok": true,
       "count": 12,
       "error": "",
-      "checkedAt": "2026-12-26T17:42:24.881740Z",
-      "elapsedMs": 275
+      "checkedAt": "2026-12-27T18:06:40.648793Z",
+      "elapsedMs": 373
     },
     {
       "id": "inside-higher-ed",
@@ -1767,8 +1767,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-26T17:42:25.156728Z",
-      "elapsedMs": 108
+      "checkedAt": "2026-12-27T18:06:41.022184Z",
+      "elapsedMs": 46
     },
     {
       "id": "guardian-education",
@@ -1777,8 +1777,8 @@
       "ok": true,
       "count": 16,
       "error": "",
-      "checkedAt": "2026-12-26T17:42:25.264782Z",
-      "elapsedMs": 199
+      "checkedAt": "2026-12-27T18:06:41.067940Z",
+      "elapsedMs": 170
     }
   ]
 }
