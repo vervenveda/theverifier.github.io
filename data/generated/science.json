@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T18:06:41.401576Z",
+  "generatedAt": "2026-12-28T22:34:06.108898Z",
   "method": "Dedicated specialist publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -12,13 +12,233 @@
   "storyCount": 47,
   "stories": [
     {
+      "id": "nasa:https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+      "description": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords. A record 20 nations […]",
+      "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+      "image": "",
+      "pubDate": "2026-12-28T20:58:44Z",
+      "pubMs": 1798491524000,
+      "sourceId": "nasa",
+      "source": "NASA",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.nasa.gov/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+      "title": "Strange distortions in cosmic light could unmask dark matter",
+      "description": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+      "image": "",
+      "pubDate": "2026-12-28T16:53:48Z",
+      "pubMs": 1798476828000,
+      "sourceId": "sciencedaily",
+      "source": "ScienceDaily",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.sciencedaily.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nasa:https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+      "description": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+      "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+      "image": "",
+      "pubDate": "2026-12-28T15:25:51Z",
+      "pubMs": 1798471551000,
+      "sourceId": "nasa",
+      "source": "NASA",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.nasa.gov/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nasa:https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "description": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million […]",
+      "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "image": "",
+      "pubDate": "2026-12-28T15:13:01Z",
+      "pubMs": 1798470781000,
+      "sourceId": "nasa",
+      "source": "NASA",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.nasa.gov/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-science:https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
+      "title": "'Fireball' meteor shower to end the year and start 2027",
+      "description": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
+      "link": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44c3/live/94fb85f0-ee67-11f1-99a1-253766e7ad8b.jpg",
+      "pubDate": "2026-12-28T14:16:14Z",
+      "pubMs": 1798467374000,
+      "sourceId": "bbc-science",
+      "source": "BBC Science & Environment",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
+      "title": "A common eye health supplement could supercharge cancer treatments",
+      "description": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its benefits in patients remain unproven.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
+      "image": "",
+      "pubDate": "2026-12-28T10:42:26Z",
+      "pubMs": 1798454546000,
+      "sourceId": "sciencedaily",
+      "source": "ScienceDaily",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.sciencedaily.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+      "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+      "description": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancient humans lived and adapted.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+      "image": "",
+      "pubDate": "2026-12-28T09:53:23Z",
+      "pubMs": 1798451603000,
+      "sourceId": "sciencedaily",
+      "source": "ScienceDaily",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.sciencedaily.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nasa:https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+      "description": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+      "image": "",
+      "pubDate": "2026-12-28T05:05:00Z",
+      "pubMs": 1798434300000,
+      "sourceId": "nasa",
+      "source": "NASA",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.nasa.gov/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nasa:https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+      "title": "Counting Down to 2027: Four",
+      "description": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+      "image": "",
+      "pubDate": "2026-12-28T05:01:00Z",
+      "pubMs": 1798434060000,
+      "sourceId": "nasa",
+      "source": "NASA",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.nasa.gov/",
+      "verificationStatus": "discovered"
+    },
+    {
       "id": "bbc-science:https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
       "title": "US northeast braces for another powerful winter storm",
       "description": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
       "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78dc/live/c4598b20-0218-11f2-bd56-651598cca0c5.jpg",
-      "pubDate": "2026-12-27T17:48:06Z",
-      "pubMs": 1798393686000,
+      "pubDate": "2026-12-27T22:04:40Z",
+      "pubMs": 1798409080000,
+      "sourceId": "bbc-science",
+      "source": "BBC Science & Environment",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-science:https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss",
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "description": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+      "link": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e0b/live/eb1c0790-023d-11f2-857b-116d6e26972c.jpg",
+      "pubDate": "2026-12-27T21:44:10Z",
+      "pubMs": 1798407850000,
       "sourceId": "bbc-science",
       "source": "BBC Science & Environment",
       "region": "Global / Specialized",
@@ -75,28 +295,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.sciencedaily.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-science:https://www.bbc.co.uk/news/articles/cqy7rremp6lmo?at_medium=RSS&at_campaign=rss",
-      "title": "The sky's the limit - what can you do with a school that cost £1?",
-      "description": "The community bought a primary in Kirkcudbright - now it hosts a planetarium, pottery and distillery.",
-      "link": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8feb/live/af41c770-feb7-11f1-9254-ef00a0bb8b1e.jpg",
-      "pubDate": "2026-12-27T09:22:35Z",
-      "pubMs": 1798363355000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
       "verificationStatus": "discovered"
     },
     {
@@ -518,28 +716,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "bbc-science:https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-      "description": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-      "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg",
-      "pubDate": "2026-12-24T14:22:48Z",
-      "pubMs": 1798122168000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
       "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
       "description": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
@@ -672,28 +848,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "nasa:https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-      "description": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
-      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-      "image": "",
-      "pubDate": "2026-12-23T22:42:08Z",
-      "pubMs": 1798065728000,
-      "sourceId": "nasa",
-      "source": "NASA",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "research institution",
-      "sourceHomepage": "https://www.nasa.gov/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
       "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
       "description": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventional plastics.",
@@ -713,94 +867,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.sciencedaily.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nasa:https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-      "description": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s […]",
-      "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-      "image": "",
-      "pubDate": "2026-12-23T17:00:09Z",
-      "pubMs": 1798045209000,
-      "sourceId": "nasa",
-      "source": "NASA",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "research institution",
-      "sourceHomepage": "https://www.nasa.gov/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nasa:https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-      "description": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]",
-      "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-      "image": "",
-      "pubDate": "2026-12-23T16:02:41Z",
-      "pubMs": 1798041761000,
-      "sourceId": "nasa",
-      "source": "NASA",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "research institution",
-      "sourceHomepage": "https://www.nasa.gov/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nasa:https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
-      "title": "Christmas in Low Earth Orbit",
-      "description": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up […]",
-      "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
-      "image": "",
-      "pubDate": "2026-12-23T15:53:02Z",
-      "pubMs": 1798041182000,
-      "sourceId": "nasa",
-      "source": "NASA",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "research institution",
-      "sourceHomepage": "https://www.nasa.gov/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nasa:https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
-      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-      "description": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing Corpse in SNR G156.2+5.7 Explanation: What is at the center of this supernova […]",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
-      "image": "",
-      "pubDate": "2026-12-23T05:05:00Z",
-      "pubMs": 1798002300000,
-      "sourceId": "nasa",
-      "source": "NASA",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "research institution",
-      "sourceHomepage": "https://www.nasa.gov/",
       "verificationStatus": "discovered"
     },
     {
@@ -855,50 +921,6 @@
       "image": "",
       "pubDate": "2026-12-22T13:59:40Z",
       "pubMs": 1797947980000,
-      "sourceId": "sciencedaily",
-      "source": "ScienceDaily",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.sciencedaily.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
-      "title": "This bacteria-powered computer gets more powerful as it grows",
-      "description": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional computers. The breakthrough could help tackle extraordinarily complex problems in artificial intelligence, encryption, and molecular biology.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
-      "image": "",
-      "pubDate": "2026-12-22T03:47:23Z",
-      "pubMs": 1797911243000,
-      "sourceId": "sciencedaily",
-      "source": "ScienceDaily",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.sciencedaily.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
-      "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
-      "description": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterious biological process could pave the way for powerful new genome-editing technologies.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
-      "image": "",
-      "pubDate": "2026-12-21T13:00:53Z",
-      "pubMs": 1797858053000,
       "sourceId": "sciencedaily",
       "source": "ScienceDaily",
       "region": "Global / Specialized",
@@ -1002,28 +1024,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
-      "title": "Scientists discover a better way to make materials glow in the dark",
-      "description": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
-      "image": "",
-      "pubDate": "2026-12-21T04:01:18Z",
-      "pubMs": 1797825678000,
-      "sourceId": "sciencedaily",
-      "source": "ScienceDaily",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.sciencedaily.com/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
       "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
       "description": "Ancient sediment buried beneath a former secret U.S. military base reveals that Greenland’s ice sheet experienced a dramatic retreat when summers were just 4.7°C (8.5°F) warmer than today. The discovery suggests that sustained warming could have profound consequences for the future of Greenland’s ice sheet.",
@@ -1054,8 +1054,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-27T18:06:39.520712Z",
-      "elapsedMs": 118
+      "checkedAt": "2026-12-28T22:34:03.956472Z",
+      "elapsedMs": 307
     },
     {
       "id": "nature-ai",
@@ -1064,8 +1064,8 @@
       "ok": false,
       "count": 0,
       "error": "HTTP Error 503: Backend is unhealthy",
-      "checkedAt": "2026-12-27T18:06:39.638727Z",
-      "elapsedMs": 74
+      "checkedAt": "2026-12-28T22:34:04.263303Z",
+      "elapsedMs": 94
     },
     {
       "id": "bbc-science",
@@ -1074,8 +1074,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-27T18:06:39.712400Z",
-      "elapsedMs": 202
+      "checkedAt": "2026-12-28T22:34:04.357456Z",
+      "elapsedMs": 62
     },
     {
       "id": "sciencedaily",
@@ -1084,8 +1084,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-27T18:06:41.238296Z",
-      "elapsedMs": 162
+      "checkedAt": "2026-12-28T22:34:05.856346Z",
+      "elapsedMs": 250
     }
   ]
 }

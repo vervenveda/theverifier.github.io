@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T18:06:41.401576Z",
+  "generatedAt": "2026-12-28T22:34:06.108898Z",
   "method": "Dedicated education publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -10,7 +10,7 @@
     "guardian-education",
     "inside-higher-ed"
   ],
-  "storyCount": 78,
+  "storyCount": 73,
   "stories": [
     {
       "id": "edweek:https://www.edweek.org/events/k-12-essentials-forum/pre-k-and-beyond-how-schools-can-best-support-early-learning",
@@ -76,6 +76,182 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/teaching-learning/trump-admin-proposes-scrapping-equity-in-idea-regulation/2026/12",
+      "title": "Trump Admin. Proposes Scrapping 'Equity in IDEA' Regulation",
+      "description": "The rule is meant to ensure states consistently address racial disparities in special education.",
+      "link": "https://www.edweek.org/teaching-learning/trump-admin-proposes-scrapping-equity-in-idea-regulation/2026/12",
+      "image": "",
+      "pubDate": "2026-12-28T21:06:51Z",
+      "pubMs": 1798492011000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/technology/how-an-ai-tool-could-help-new-math-teachers-plan-lessons-for-english-learners/2026/12",
+      "title": "How an AI Tool Could Help New Math Teachers Plan Lessons for English Learners",
+      "description": "A charter school network is piloting a tool designed with English learners in mind.",
+      "link": "https://www.edweek.org/technology/how-an-ai-tool-could-help-new-math-teachers-plan-lessons-for-english-learners/2026/12",
+      "image": "",
+      "pubDate": "2026-12-28T20:26:43Z",
+      "pubMs": 1798489603000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/teaching-learning/dual-enrollment-grew-for-every-student-group-but-gaps-remain/2026/12",
+      "title": "Dual Enrollment Grew for Every Student Group. But Gaps Remain",
+      "description": "English learners and students with disabilities still trail far behind.",
+      "link": "https://www.edweek.org/teaching-learning/dual-enrollment-grew-for-every-student-group-but-gaps-remain/2026/12",
+      "image": "",
+      "pubDate": "2026-12-28T20:22:01Z",
+      "pubMs": 1798489321000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/leadership/opinion-i-will-hunt-you-down-what-should-happen-when-a-student-threatens-a-teacher/2026/12",
+      "title": "'I Will Hunt You Down': What Should Happen When a Student Threatens a Teacher? (Opinion)",
+      "description": "A student's violent words opened a middle school teacher's eyes to a larger crisis.",
+      "link": "https://www.edweek.org/leadership/opinion-i-will-hunt-you-down-what-should-happen-when-a-student-threatens-a-teacher/2026/12",
+      "image": "",
+      "pubDate": "2026-12-28T20:01:37Z",
+      "pubMs": 1798488097000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/quick-takes/2026/12/28/ed-restores-law-school-accreditors-recognition-now",
+      "title": "ED Restores Law School Accreditor’s Recognition—for Now",
+      "description": "ED Restores Law School Accreditor’s Recognition—for Now kathryn.palmer… Mon, 12/28/2026 - 02:50 PM Byline(s) Kathryn Palmer ED Restores Law School Accreditor’s Recognition—for Now kathryn.palmer… Mon, 12/28/2026 - 02:50 PM Byline(s) Kathryn Palmer",
+      "link": "https://www.insidehighered.com/news/quick-takes/2026/12/28/ed-restores-law-school-accreditors-recognition-now",
+      "image": "",
+      "pubDate": "2026-12-28T19:50:00Z",
+      "pubMs": 1798487400000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "inside-higher-ed:https://www.insidehighered.com/news/institutions/2026/12/28/and-out-list-2027-edition",
+      "title": "The 2027 In-and-Out List",
+      "description": "The 2027 In-and-Out List Katherine Knott Mon, 12/28/2026 - 02:30 PM Predictions can be tricky, but we are making them anyway. Byline(s) Katherine Knott IHE Staff The 2027 In-and-Out List Katherine Knott Mon, 12/28/2026 - 02:30 PM Predictions can be tricky, but we are making them anyway. Byline(s) Katherine Knott IHE Staff",
+      "link": "https://www.insidehighered.com/news/institutions/2026/12/28/and-out-list-2027-edition",
+      "image": "",
+      "pubDate": "2026-12-28T19:30:00Z",
+      "pubMs": 1798486200000,
+      "sourceId": "inside-higher-ed",
+      "source": "Inside Higher Ed",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.insidehighered.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/28/project-to-shape-teaching-of-black-history-in-uk-to-open-in-liverpools-former-albert-dock-traffic-office",
+      "title": "Project to shape teaching of Black history in UK to open in Liverpool’s former Albert Dock traffic office",
+      "description": "National Centre for Teaching Black History will take ‘cross-curricular’ approach, taking in Ancient Egypt, Anansi and Black British histories A historic project to shape how Black history is taught in the UK is taking shape in a building that was a bastion of the British empire. The National Centre for Teaching Black History will open in Liverpool in 2029, with ambitions to influence the national curriculum – coinciding with phases of the government’s national curriculum overhaul . Continue reading...",
+      "link": "https://www.theguardian.com/education/2026/dec/28/project-to-shape-teaching-of-black-history-in-uk-to-open-in-liverpools-former-albert-dock-traffic-office",
+      "image": "https://i.guim.co.uk/img/media/06982bf6f25d1ba21f4ecd313880ac8c9edc83ee/720_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=265c952ad822f59eec916f1eeab34bff",
+      "pubDate": "2026-12-28T15:00:23Z",
+      "pubMs": 1798470023000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/lifeandstyle/2026/dec/28/the-relationship-that-made-me-mr-seddon-my-english-teacher-who-refused-to-give-up-on-me",
+      "title": "The relationship that made me: Mr Seddon, my English teacher, who refused to give up on me",
+      "description": "He encouraged me to dream big and cried when I got the A-level grades I needed to go to Oxford. I hope he knew how many pupils’ lives he changed for the better Mr Seddon always asked what I was reading. He was amusingly scathing about my teenage choices: Helen Fielding wasn’t feminist enough; John Irving wasn’t literary enough; Stephen King was too childish. Why read anything but brilliant books? This energetic new English teacher swept into my life in 1997, halfway through my GCSEs at my school in Chellaston, Derby. He encouraged me to try writers such as Angela Carter and Sylvia Plath, and asked if I had understood the meaning of The Bell Jar. Later, I would think about that a lot. Continue reading...",
+      "link": "https://www.theguardian.com/lifeandstyle/2026/dec/28/the-relationship-that-made-me-mr-seddon-my-english-teacher-who-refused-to-give-up-on-me",
+      "image": "https://i.guim.co.uk/img/media/ccd7fef5b0928f6ba3f1b3e63707213f17f2d515/0_0_2500_2000/master/2500.png?width=140&quality=85&auto=format&fit=max&s=b55a9e251add0d357bdc001877a29ae1",
+      "pubDate": "2026-12-28T07:00:15Z",
+      "pubMs": 1798441215000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
       "verificationStatus": "discovered"
     },
     {
@@ -189,160 +365,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "edweek:https://www.edweek.org/policy-politics/how-can-k-12-students-spend-federal-school-choice-funds-new-details-emerge/2026/12",
-      "title": "How Can K-12 Students Spend Federal School Choice Funds? New Details Emerge",
-      "description": "Students can spend scholarship funds on a slew of education-related programs and services.",
-      "link": "https://www.edweek.org/policy-politics/how-can-k-12-students-spend-federal-school-choice-funds-new-details-emerge/2026/12",
-      "image": "",
-      "pubDate": "2026-12-24T20:27:52Z",
-      "pubMs": 1798144072000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/issue/2027/01/01",
-      "title": "January 1, 2027",
-      "description": "Education Week in print provides a curated collection of news, analysis, and opinions on timely education issues, all in one place.",
-      "link": "https://www.edweek.org/issue/2027/01/01",
-      "image": "",
-      "pubDate": "2026-12-24T17:01:00Z",
-      "pubMs": 1798131660000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/leadership/opinion-teacher-coaching-is-only-as-strong-as-the-system-behind-it/2026/12",
-      "title": "Teacher Coaching Is Only as Strong as the System Behind It (Opinion)",
-      "description": "Coaching can be a powerful lever for improvement but only when it is part of a coherent system.",
-      "link": "https://www.edweek.org/leadership/opinion-teacher-coaching-is-only-as-strong-as-the-system-behind-it/2026/12",
-      "image": "",
-      "pubDate": "2026-12-24T17:00:00Z",
-      "pubMs": 1798131600000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/leadership/opinion-we-have-much-to-learn-about-what-makes-coaching-effective/2026/12",
-      "title": "We Have Much to Learn About What Makes Coaching Effective (Opinion)",
-      "description": "Coaching remains one of the most cost-effective strategies, writes a research scientist.",
-      "link": "https://www.edweek.org/leadership/opinion-we-have-much-to-learn-about-what-makes-coaching-effective/2026/12",
-      "image": "",
-      "pubDate": "2026-12-24T17:00:00Z",
-      "pubMs": 1798131600000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/teaching-learning/opinion-careful-integration-family-engagement-needed-in-mathematics/2026/12",
-      "title": "Careful Integration, Family Engagement Needed in Mathematics (Opinion)",
-      "description": "The current framing around instructional time is too narrow of a focus.",
-      "link": "https://www.edweek.org/teaching-learning/opinion-careful-integration-family-engagement-needed-in-mathematics/2026/12",
-      "image": "",
-      "pubDate": "2026-12-24T17:00:00Z",
-      "pubMs": 1798131600000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/teaching-learning/what-tops-teachers-wish-lists-for-holiday-breaks/2026/12",
-      "title": "What Tops Teachers' Wish Lists for Holiday Breaks?",
-      "description": "Many teachers want to catch up on something that can be elusive when school is in session.",
-      "link": "https://www.edweek.org/teaching-learning/what-tops-teachers-wish-lists-for-holiday-breaks/2026/12",
-      "image": "",
-      "pubDate": "2026-12-24T16:06:46Z",
-      "pubMs": 1798128406000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/teaching-learning/head-start-providers-launch-legal-challenge-to-halt-trumps-new-program-rules/2026/12",
-      "title": "Head Start Providers Launch Legal Challenge to Halt Trump's New Program Rules",
-      "description": "The lawsuit says new standards will undermine Head Start’s ability to provide key services.",
-      "link": "https://www.edweek.org/teaching-learning/head-start-providers-launch-legal-challenge-to-halt-trumps-new-program-rules/2026/12",
-      "image": "",
-      "pubDate": "2026-12-24T14:21:49Z",
-      "pubMs": 1798122109000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "bbc-education:https://www.bbc.co.uk/news/articles/cm700wez28kpo?at_medium=RSS&at_campaign=rss",
       "title": "Students fear for final grades after months of university strikes",
       "description": "The teaching of most subjects has been disrupted by the industrial action but some have been hit harder than others.",
@@ -409,28 +431,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "edweek:https://www.edweek.org/policy-politics/voters-approved-trans-athlete-bans-in-these-2-states-will-they-take-effect/2026/12",
-      "title": "Voters Approved Trans Athlete Bans in These 2 States. Will They Take Effect?",
-      "description": "Courts have blocked two of the first measures to go before voters barring trans girls from female sports.",
-      "link": "https://www.edweek.org/policy-politics/voters-approved-trans-athlete-bans-in-these-2-states-will-they-take-effect/2026/12",
-      "image": "",
-      "pubDate": "2026-12-23T19:34:26Z",
-      "pubMs": 1798054466000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "guardian-education:https://www.theguardian.com/education/2026/dec/23/2026-university-of-cambridge-chris-smith-jason-arday-wyn-evans",
       "title": "How 2026 turned into an ‘omni-crisis’ for the University of Cambridge",
       "description": "Allegations of sexual misconduct, an inquest and tribunals have resulted in a tumultuous year for the university Last year, the University of Cambridge’s vice-chancellor, Deborah Prentice, shared a tip on how to flourish as a leader: “Ask yourself, why am I the best person to lead this organisation right now?” But Prentice’s reply to her own question may now be more pertinent than she realised: “If you cannot come up with an answer, freshen up your résumé.” Continue reading...",
@@ -450,28 +450,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "edweek:https://www.edweek.org/leadership/how-districts-adapt-when-theyre-squeezed-financially/2026/12",
-      "title": "How Districts Adapt When They're Squeezed Financially",
-      "description": "A school district CFO discusses how budget strain can spark changes in contracts and spending.",
-      "link": "https://www.edweek.org/leadership/how-districts-adapt-when-theyre-squeezed-financially/2026/12",
-      "image": "",
-      "pubDate": "2026-12-23T18:52:48Z",
-      "pubMs": 1798051968000,
-      "sourceId": "edweek",
-      "source": "Education Week",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
       "verificationStatus": "discovered"
     },
     {
@@ -565,7 +543,7 @@
     {
       "id": "guardian-education:https://www.theguardian.com/education/commentisfree/2026/dec/22/the-guardian-view-on-universities-ministers-must-stop-ignoring-them",
       "title": "The Guardian view on universities: ministers must stop ignoring them | Editorial",
-      "description": "There is no easy fix to the sector’s funding problems. But recent decisions threaten to make them worse rather than better In challenging circumstances, the UK’s universities continue to offer outstanding education and enriching opportunities to millions of young people, as well as conducting important research. A student survey this year found that 66% of respondents were content with their choices . In his 10-year plan, published last week , Andy Burnham referred repeatedly to the country’s “world-class universities”. He is right to be proud of them. But the market in higher education is now at odds with its public purpose. The sector has become adept at putting on a brave face – and is obliged to do so in order to keep attracting students. Yet in many cases a confident facade conceals a grim reality of mass redundancies, course closures, low morale and strikes . Continue reading...",
+      "description": "There is no easy fix to the sector’s funding problems. But recent decisions threaten to make them worse rather than better In challenging circumstances, the UK’s universities continue to offer outstanding education and enriching opportunities to millions of young people, as well as conducting important research. A student survey this year found that 66% of respondents were content with their choices . In his 10-year plan, published last week , Andy Burnham referred repeatedly to the country’s “world-class universities”. He is right to be proud of them. https://composer.gutools.co.uk/content/6b2570738f08f9c1db7209ec Continue reading...",
       "link": "https://www.theguardian.com/education/commentisfree/2026/dec/22/the-guardian-view-on-universities-ministers-must-stop-ignoring-them",
       "image": "https://i.guim.co.uk/img/media/fb3b83ba1395e00117c26832549144cd15f41087/0_0_5583_4467/master/5583.jpg?width=140&quality=85&auto=format&fit=max&s=9800a45e2211064def7b7cc933861647",
       "pubDate": "2026-12-22T18:30:10Z",
@@ -626,50 +604,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "guardian-education:https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties",
-      "title": "Cambridge University asks chancellor Chris Smith to ‘step back from all official duties’",
-      "description": "Escalation follows investigation into alleged sexual misconduct of kissing a student in 2018 The University of Cambridge has escalated its action against its chancellor, Chris Smith, asking him to “step back from all official duties”. The Labour peer and former cabinet minister had already withdrawn from some student-facing duties after an investigation into alleged sexual misconduct, specifically that he kissed a student in 2018 while master of Pembroke College. Continue reading...",
-      "link": "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties",
-      "image": "https://i.guim.co.uk/img/media/40aa70efa00a373bd5a8aad77547c3de79ead939/0_1137_4000_3197/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=8355900946a25233f9438bede51042b3",
-      "pubDate": "2026-12-21T20:00:57Z",
-      "pubMs": 1797883257000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "guardian-education:https://www.theguardian.com/science/2026/dec/21/darwin-tree-of-life-sketch-evolves-garden-cambridge-college",
-      "title": "Darwin’s ‘tree of life’ sketch evolves into a garden at Cambridge college",
-      "description": "Exclusive: Paths replicate lines of scientist’s drawing, with some ending abruptly to highlight extinction of species In 1837, shortly after he returned from his voyage onboard HMS Beagle, Charles Darwin sat down with a notebook to contemplate the answer to what one of his contemporaries, John Herschel, called “that mystery of mysteries”: the origin of new species. Darwin wrote “I think” at the top of the page and drew a now famous diagram – often referred to as the “tree of life” – which illustrates the relations between extinct and existing species through a branching system of descent. Continue reading...",
-      "link": "https://www.theguardian.com/science/2026/dec/21/darwin-tree-of-life-sketch-evolves-garden-cambridge-college",
-      "image": "https://i.guim.co.uk/img/media/e50827b7c6035488aadce8154ebe9526c9d86d5c/131_0_1666_1333/master/1666.jpg?width=140&quality=85&auto=format&fit=max&s=93d4c89de84cce061ad2e7f2333cec77",
-      "pubDate": "2026-12-21T11:00:34Z",
-      "pubMs": 1797850834000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
       "verificationStatus": "discovered"
     },
     {
@@ -809,50 +743,6 @@
       "title": "Graduate Student Borrowing Drops After Loan Caps Take Effect",
       "description": "Graduate Student Borrowing Drops After Loan Caps Take Effect Katherine Knott Fri, 12/18/2026 - 03:00 AM Byline(s) Katherine Knott Graduate Student Borrowing Drops After Loan Caps Take Effect Katherine Knott Fri, 12/18/2026 - 03:00 AM Byline(s) Katherine Knott",
       "link": "https://www.insidehighered.com/news/quick-takes/2026/12/18/how-loan-limits-are-affecting-graduate-student-borrowing",
-      "image": "",
-      "pubDate": "2026-12-18T08:00:00Z",
-      "pubMs": 1797580800000,
-      "sourceId": "inside-higher-ed",
-      "source": "Inside Higher Ed",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "inside-higher-ed:https://www.insidehighered.com/news/institutions/2026/12/18/ihe-reporters-and-editors-share-favorite-stories-2026",
-      "title": "The IHE Newsroom’s Favorite Stories of the Year",
-      "description": "The IHE Newsroom’s Favorite Stories of the Year Johanna Alonso Fri, 12/18/2026 - 03:00 AM Of all the articles we produced this year, these are the ones that stuck with us the most—for the questions they raised, the people they profiled and the higher ed trends they illuminated. Byline(s) Sara Weissman The IHE Newsroom’s Favorite Stories of the Year Johanna Alonso Fri, 12/18/2026 - 03:00 AM Of all the articles we produced this year, these are the ones that stuck with us the most—for the questions they raised, the people they profiled and the higher ed trends they illuminated. Byline(s) Sara Weissman",
-      "link": "https://www.insidehighered.com/news/institutions/2026/12/18/ihe-reporters-and-editors-share-favorite-stories-2026",
-      "image": "",
-      "pubDate": "2026-12-18T08:00:00Z",
-      "pubMs": 1797580800000,
-      "sourceId": "inside-higher-ed",
-      "source": "Inside Higher Ed",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "inside-higher-ed:https://www.insidehighered.com/news/students/2026/12/18/year-end-higher-ed-videos-bring-holiday-cheer",
-      "title": "2026 College Holiday Greetings Are Creative, Funny and Heartfelt",
-      "description": "2026 College Holiday Greetings Are Creative, Funny and Heartfelt Johanna Alonso Fri, 12/18/2026 - 03:00 AM From a faux documentary on Penn State’s Nittany Lion mascot to a retrospective on Carleton College’s arboretum, 2026’s holiday videos bring laughs and reflection on the past year. Byline(s) Johanna Alonso 2026 College Holiday Greetings Are Creative, Funny and Heartfelt Johanna Alonso Fri, 12/18/2026 - 03:00 AM From a faux documentary on Penn State’s Nittany Lion mascot to a retrospective on Carleton College’s arboretum, 2026’s holiday videos bring laughs and reflection on the past year. Byline(s) Johanna Alonso",
-      "link": "https://www.insidehighered.com/news/students/2026/12/18/year-end-higher-ed-videos-bring-holiday-cheer",
       "image": "",
       "pubDate": "2026-12-18T08:00:00Z",
       "pubMs": 1797580800000,
@@ -1737,8 +1627,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-27T18:06:39.168580Z",
-      "elapsedMs": 144
+      "checkedAt": "2026-12-28T22:34:03.540601Z",
+      "elapsedMs": 126
     },
     {
       "id": "bbc-education",
@@ -1747,18 +1637,18 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-27T18:06:40.390135Z",
-      "elapsedMs": 259
+      "checkedAt": "2026-12-28T22:34:04.999118Z",
+      "elapsedMs": 269
     },
     {
       "id": "edweek",
       "name": "Education Week",
       "feed": "https://www.edweek.org/index.rss",
       "ok": true,
-      "count": 12,
+      "count": 7,
       "error": "",
-      "checkedAt": "2026-12-27T18:06:40.648793Z",
-      "elapsedMs": 373
+      "checkedAt": "2026-12-28T22:34:05.268657Z",
+      "elapsedMs": 258
     },
     {
       "id": "inside-higher-ed",
@@ -1767,8 +1657,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-27T18:06:41.022184Z",
-      "elapsedMs": 46
+      "checkedAt": "2026-12-28T22:34:05.526427Z",
+      "elapsedMs": 107
     },
     {
       "id": "guardian-education",
@@ -1777,8 +1667,8 @@
       "ok": true,
       "count": 16,
       "error": "",
-      "checkedAt": "2026-12-27T18:06:41.067940Z",
-      "elapsedMs": 170
+      "checkedAt": "2026-12-28T22:34:05.633221Z",
+      "elapsedMs": 223
     }
   ]
 }
