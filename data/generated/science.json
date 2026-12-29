@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T22:34:06.108898Z",
+  "generatedAt": "2026-12-29T20:02:06.589087Z",
   "method": "Dedicated specialist publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -9,8 +9,228 @@
     "nature-ai",
     "sciencedaily"
   ],
-  "storyCount": 47,
+  "storyCount": 65,
   "stories": [
+    {
+      "id": "bbc-science:https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
+      "title": "Flooding and power outages as storms hit US coasts",
+      "description": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel.",
+      "link": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5a8/live/428d2ac0-03ad-11f2-83aa-1be806eb3ef7.jpg",
+      "pubDate": "2026-12-29T18:15:14Z",
+      "pubMs": 1798568114000,
+      "sourceId": "bbc-science",
+      "source": "BBC Science & Environment",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
+      "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
+      "description": "New laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural ability to break down blood clots. Surprisingly, researchers observed these potentially harmful changes in human cells after exposure to an amount equivalent to just one sugar-free beverage.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
+      "image": "",
+      "pubDate": "2026-12-29T16:28:00Z",
+      "pubMs": 1798561680000,
+      "sourceId": "sciencedaily",
+      "source": "ScienceDaily",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.sciencedaily.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nasa:https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+      "title": "Dramatic, Colorful Scene in Orion A",
+      "description": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out […]",
+      "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+      "image": "",
+      "pubDate": "2026-12-29T15:23:02Z",
+      "pubMs": 1798557782000,
+      "sourceId": "nasa",
+      "source": "NASA",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.nasa.gov/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+      "title": "Velociraptor was hiding three new dinosaur species in plain sight",
+      "description": "A groundbreaking new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests that dinosaur diversity may have been seriously underestimated, with other species potentially hiding in plain sight.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+      "image": "",
+      "pubDate": "2026-12-29T15:02:37Z",
+      "pubMs": 1798556557000,
+      "sourceId": "sciencedaily",
+      "source": "ScienceDaily",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.sciencedaily.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+      "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
+      "description": "Scientists analyzing astonishing footage of Myanmar’s 2025 earthquake have captured the first visual evidence that earthquake faults can slip along curved paths. The discovery confirms a long-standing geological theory and could improve models of earthquake behavior and future seismic risks.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+      "image": "",
+      "pubDate": "2026-12-29T12:31:37Z",
+      "pubMs": 1798547497000,
+      "sourceId": "sciencedaily",
+      "source": "ScienceDaily",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.sciencedaily.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-science:https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
+      "title": "Wildlife shelter to honour farmer",
+      "description": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin.",
+      "link": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab20/live/27982390-f58a-11f1-9a25-eb54c6bfc352.jpg",
+      "pubDate": "2026-12-29T08:11:52Z",
+      "pubMs": 1798531912000,
+      "sourceId": "bbc-science",
+      "source": "BBC Science & Environment",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-science:https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
+      "title": "Cushendun teenager joins project to save hometown coastline",
+      "description": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
+      "link": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7181/live/4e627940-fdf4-11f1-857b-116d6e26972c.jpg",
+      "pubDate": "2026-12-29T06:58:34Z",
+      "pubMs": 1798527514000,
+      "sourceId": "bbc-science",
+      "source": "BBC Science & Environment",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261219225159.htm",
+      "title": "After decades of unity, the world’s largest chimpanzee community descends into violence",
+      "description": "The world’s largest known wild chimpanzee community has split into two rival groups, leading to years of lethal attacks against former companions. The extraordinarily rare event offers new clues about the origins of social polarization, collective violence, and human warfare.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261219225159.htm",
+      "image": "",
+      "pubDate": "2026-12-29T06:46:46Z",
+      "pubMs": 1798526806000,
+      "sourceId": "sciencedaily",
+      "source": "ScienceDaily",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.sciencedaily.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nasa:https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+      "description": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated The […]",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+      "image": "",
+      "pubDate": "2026-12-29T05:05:00Z",
+      "pubMs": 1798520700000,
+      "sourceId": "nasa",
+      "source": "NASA",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.nasa.gov/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nasa:https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+      "title": "Counting Down to 2027: Three",
+      "description": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+      "image": "",
+      "pubDate": "2026-12-29T05:00:00Z",
+      "pubMs": 1798520400000,
+      "sourceId": "nasa",
+      "source": "NASA",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "research institution",
+      "sourceHomepage": "https://www.nasa.gov/",
+      "verificationStatus": "discovered"
+    },
     {
       "id": "nasa:https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
       "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
@@ -518,50 +738,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "bbc-science:https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
-      "title": "How the West's new animal arrivals are settling in",
-      "description": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals.",
-      "link": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/329d/live/13806c70-fac9-11f1-ae35-e9a3296410f4.png",
-      "pubDate": "2026-12-25T08:32:25Z",
-      "pubMs": 1798187545000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "nasa:https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-      "description": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-      "image": "",
-      "pubDate": "2026-12-25T05:05:00Z",
-      "pubMs": 1798175100000,
-      "sourceId": "nasa",
-      "source": "NASA",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "research institution",
-      "sourceHomepage": "https://www.nasa.gov/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "bbc-science:https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
       "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
       "description": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
@@ -628,50 +804,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "bbc-science:https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "description": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-      "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
-      "pubDate": "2026-12-24T20:54:43Z",
-      "pubMs": 1798145683000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-science:https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
-      "title": "Couple told to move caravan parked outside their flood-wrecked home",
-      "description": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
-      "link": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fbb3/live/5de33e30-ff7b-11f1-8061-f1fe7bbd3e63.jpg",
-      "pubDate": "2026-12-24T18:33:42Z",
-      "pubMs": 1798137222000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
       "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
       "description": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking major steps to prepare for a potentially devastating disaster.",
@@ -691,28 +823,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.sciencedaily.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-science:https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "description": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
-      "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3401/live/a9730cb0-ff97-11f1-9dfe-497ae87e6995.jpg",
-      "pubDate": "2026-12-24T14:53:43Z",
-      "pubMs": 1798124023000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
       "verificationStatus": "discovered"
     },
     {
@@ -760,37 +870,15 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "nasa:https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-      "description": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-      "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-03924-0",
+      "title": "Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026",
+      "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03924-0 The team select some of their standout stories from the past 12 months.",
+      "link": "https://www.nature.com/articles/d41586-026-03924-0",
       "image": "",
-      "pubDate": "2026-12-24T10:00:00Z",
-      "pubMs": 1798106400000,
-      "sourceId": "nasa",
-      "source": "NASA",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "research institution",
-      "sourceHomepage": "https://www.nasa.gov/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-science:https://www.bbc.co.uk/news/articles/cr1553welkl7o?at_medium=RSS&at_campaign=rss",
-      "title": "Beavers return to valley after 500-year absence",
-      "description": "The family of beavers is making their home on a 2,500-acre estate in West Yorkshire",
-      "link": "https://www.bbc.co.uk/news/articles/cr1553welkl7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/deb7/live/700e97e0-fe1c-11f1-8a12-ff4890b186c7.jpg",
-      "pubDate": "2026-12-24T06:17:34Z",
-      "pubMs": 1798093054000,
-      "sourceId": "bbc-science",
-      "source": "BBC Science & Environment",
+      "pubDate": "2026-12-23T00:00:00Z",
+      "pubMs": 1797984000000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
       "region": "Global / Specialized",
       "country": "Global",
       "languages": [
@@ -800,19 +888,19 @@
         "Science"
       ],
       "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/science_and_environment",
+      "sourceHomepage": "https://www.nature.com/",
       "verificationStatus": "discovered"
     },
     {
-      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
-      "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
-      "description": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+      "id": "nature-ai:https://www.nature.com/articles/s41586-026-11569-2",
+      "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+      "description": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11569-2 Stabilizing low work function by basic phenoxides for organic photovoltaics",
+      "link": "https://www.nature.com/articles/s41586-026-11569-2",
       "image": "",
-      "pubDate": "2026-12-24T05:33:48Z",
-      "pubMs": 1798090428000,
-      "sourceId": "sciencedaily",
-      "source": "ScienceDaily",
+      "pubDate": "2026-12-23T00:00:00Z",
+      "pubMs": 1797984000000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
       "region": "Global / Specialized",
       "country": "Global",
       "languages": [
@@ -822,41 +910,19 @@
         "Science"
       ],
       "sourceType": "publisher",
-      "sourceHomepage": "https://www.sciencedaily.com/",
+      "sourceHomepage": "https://www.nature.com/",
       "verificationStatus": "discovered"
     },
     {
-      "id": "nasa:https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-      "description": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+      "id": "nature-ai:https://www.nature.com/articles/s41586-026-11564-7",
+      "title": "Defective human somitogenesis in the absence of HOX genes",
+      "description": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11564-7 Defective human somitogenesis in the absence of HOX genes",
+      "link": "https://www.nature.com/articles/s41586-026-11564-7",
       "image": "",
-      "pubDate": "2026-12-24T05:05:00Z",
-      "pubMs": 1798088700000,
-      "sourceId": "nasa",
-      "source": "NASA",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "research institution",
-      "sourceHomepage": "https://www.nasa.gov/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
-      "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
-      "description": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventional plastics.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
-      "image": "",
-      "pubDate": "2026-12-23T17:27:40Z",
-      "pubMs": 1798046860000,
-      "sourceId": "sciencedaily",
-      "source": "ScienceDaily",
+      "pubDate": "2026-12-23T00:00:00Z",
+      "pubMs": 1797984000000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
       "region": "Global / Specialized",
       "country": "Global",
       "languages": [
@@ -866,7 +932,381 @@
         "Science"
       ],
       "sourceType": "publisher",
-      "sourceHomepage": "https://www.sciencedaily.com/",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-03609-8",
+      "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
+      "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03609-8 Denisovan fossil teeth dating to at least 104,500–42,600 years ago have been found, and two more teeth from subtropical southern China could be from a previously unresolved archaic hominin lineage dating to more than 100,800 years ago. The findings indicate that different hominin populations lived in East Asia during the Middle and Late Pleistocene.",
+      "link": "https://www.nature.com/articles/d41586-026-03609-8",
+      "image": "",
+      "pubDate": "2026-12-23T00:00:00Z",
+      "pubMs": 1797984000000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-03946-8",
+      "title": "Robotic telesurgery brings surgical expertise across continents",
+      "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03946-8 In a prospective clinical trial overseen by the US Food and Drug Administration, ten prostate surgeries were done in Angola by robots controlled remotely from the United States, with no reported complications during or after the procedure. These operations demonstrate the feasibility of transcontinental telesurgery and its potential to expand access to specialized surgical care.",
+      "link": "https://www.nature.com/articles/d41586-026-03946-8",
+      "image": "",
+      "pubDate": "2026-12-23T00:00:00Z",
+      "pubMs": 1797984000000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-04093-w",
+      "title": "Improving our historical record",
+      "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04093-w Causal relationships.",
+      "link": "https://www.nature.com/articles/d41586-026-04093-w",
+      "image": "",
+      "pubDate": "2026-12-23T00:00:00Z",
+      "pubMs": 1797984000000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-04180-y",
+      "title": "Climate change is causing more clouds to form at night — amplifying global warming",
+      "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04180-y A trend of more high-altitude clouds at night in the tropics could represent a new climate warming feedback mechanism.",
+      "link": "https://www.nature.com/articles/d41586-026-04180-y",
+      "image": "",
+      "pubDate": "2026-12-23T00:00:00Z",
+      "pubMs": 1797984000000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-04157-x",
+      "title": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
+      "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04157-x Yossi Matias says that academic systems will need to adapt to the ways in which artificial intelligence is accelerating discovery.",
+      "link": "https://www.nature.com/articles/d41586-026-04157-x",
+      "image": "",
+      "pubDate": "2026-12-23T00:00:00Z",
+      "pubMs": 1797984000000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-03871-w",
+      "title": "AI can use smartwatch signals to detect high blood pressure",
+      "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03871-w An artificial-intelligence system has been developed that can detect high blood pressure using light and accelerometer sensors in a consumer smartwatch during everyday use. The system was as accurate at detecting hypertension as were cuff-based blood-pressure measurements in the doctor’s office.",
+      "link": "https://www.nature.com/articles/d41586-026-03871-w",
+      "image": "",
+      "pubDate": "2026-12-23T00:00:00Z",
+      "pubMs": 1797984000000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-04105-9",
+      "title": "PubPeer to pay moderators as numbers of comments climb",
+      "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04105-9 The peer-review site has undergone a revamp, including the addition of profiles for frequent users and a new notification system.",
+      "link": "https://www.nature.com/articles/d41586-026-04105-9",
+      "image": "",
+      "pubDate": "2026-12-23T00:00:00Z",
+      "pubMs": 1797984000000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-04096-7",
+      "title": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
+      "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04096-7 Highly challenging experiments have revealed the structure of an active methane-producing enzyme — and provide a blueprint for studying oxygen-sensitive proteins.",
+      "link": "https://www.nature.com/articles/d41586-026-04096-7",
+      "image": "",
+      "pubDate": "2026-12-23T00:00:00Z",
+      "pubMs": 1797984000000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-03957-5",
+      "title": "An increasing number of papers are citing articles that don’t exist — and AI is to blame",
+      "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03957-5 A rise in the number of hallucinated citations reveals the widespread use of AI in scientific papers, and shows that journals and moderators can’t keep up.",
+      "link": "https://www.nature.com/articles/d41586-026-03957-5",
+      "image": "",
+      "pubDate": "2026-12-23T00:00:00Z",
+      "pubMs": 1797984000000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-03858-7",
+      "title": "Toxic TDP-43 protein rewrites the Alzheimer’s script",
+      "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03858-7 A long-overshadowed player in Alzheimer’s disease, TDP-43 takes centre stage as a disruptor of RNA splicing through the toxic disturbance of other RNA-binding proteins.",
+      "link": "https://www.nature.com/articles/d41586-026-03858-7",
+      "image": "",
+      "pubDate": "2026-12-23T00:00:00Z",
+      "pubMs": 1797984000000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/s41586-026-11573-6",
+      "title": "Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
+      "description": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11573-6 Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
+      "link": "https://www.nature.com/articles/s41586-026-11573-6",
+      "image": "",
+      "pubDate": "2026-12-23T00:00:00Z",
+      "pubMs": 1797984000000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-04021-y",
+      "title": "Lost in the machine: what AI still can’t translate",
+      "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04021-y Artificial-intelligence systems were supposed to make translator jobs obsolete. Instead, they have revealed what humans bring to the editorial table, says Jianzhong Xu.",
+      "link": "https://www.nature.com/articles/d41586-026-04021-y",
+      "image": "",
+      "pubDate": "2026-12-23T00:00:00Z",
+      "pubMs": 1797984000000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-03943-x",
+      "title": "Brain cells that insulate nerves can switch into a damaging state — and back again",
+      "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03943-x Loss of myelin — the electrical insulator of the nervous system — causes disability in neurological diseases, but it has not been clear how oligodendrocytes, which produce myelin, are involved. Signalling by proteins called fibroblast growth factors shifts oligodendrocytes into a disease-associated state in which they damage myelin. But the shift is reversible, suggesting future therapies for repairing myelin.",
+      "link": "https://www.nature.com/articles/d41586-026-03943-x",
+      "image": "",
+      "pubDate": "2026-12-23T00:00:00Z",
+      "pubMs": 1797984000000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-03863-w",
+      "title": "Poor outcomes in colon cancer when tissue and cell state change together",
+      "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03863-w Features of the cell nucleus and tissue architecture have long predicted the outcome of colorectal cancer. It emerges that they co-evolve with cancer-cell state, with tissue fragmentation being associated with poor prognosis and the emergence of regenerative stem-cell states. Mechanically induced signalling controls cell-state diversification to drive cancer aggression.",
+      "link": "https://www.nature.com/articles/d41586-026-03863-w",
+      "image": "",
+      "pubDate": "2026-12-23T00:00:00Z",
+      "pubMs": 1797984000000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/d41586-026-03321-7",
+      "title": "Scientists keep using the wrong antibodies: three ways to fix the problem",
+      "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03321-7 Using reagents incorrectly wastes time and resources and can misdirect research.",
+      "link": "https://www.nature.com/articles/d41586-026-03321-7",
+      "image": "",
+      "pubDate": "2026-12-23T00:00:00Z",
+      "pubMs": 1797984000000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/s41586-026-11435-1",
+      "title": "Rapid neocortical network changes via dendritic plateau-induced plasticity",
+      "description": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11435-1 Dendritic plateau potentials rapidly reshape neuronal responses in the higher visual cortex of mice, suggesting a synaptic plasticity mechanism that supports rapid learning during behaviour.",
+      "link": "https://www.nature.com/articles/s41586-026-11435-1",
+      "image": "",
+      "pubDate": "2026-12-23T00:00:00Z",
+      "pubMs": 1797984000000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "nature-ai:https://www.nature.com/articles/s41586-026-11487-3",
+      "title": "Versatile photonic integration of modulation-free stabilized lasers",
+      "description": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11487-3 A tunable ultra-stable laser and its reference cavity have been integrated with a modulation-free stabilization architecture onto a single chip, thus making possible the practical application of compact, portable precision lasers.",
+      "link": "https://www.nature.com/articles/s41586-026-11487-3",
+      "image": "",
+      "pubDate": "2026-12-23T00:00:00Z",
+      "pubMs": 1797984000000,
+      "sourceId": "nature-ai",
+      "source": "Nature Research",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Science"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.nature.com/",
       "verificationStatus": "discovered"
     },
     {
@@ -958,28 +1398,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
-      "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
-      "description": "Astronomers propose that the mysterious Little Red Dots detected by James Webb may be ancient globular clusters in the making, powered by extraordinarily massive stars. This surprising connection could explain both the apparent disappearance of these enigmatic cosmic objects and the strange chemical composition of some of the universe’s oldest stars.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
-      "image": "",
-      "pubDate": "2026-12-21T11:10:21Z",
-      "pubMs": 1797851421000,
-      "sourceId": "sciencedaily",
-      "source": "ScienceDaily",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.sciencedaily.com/",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
       "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
       "description": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone layer’s long-term recovery remains on track.",
@@ -1022,28 +1440,6 @@
       "sourceType": "publisher",
       "sourceHomepage": "https://www.sciencedaily.com/",
       "verificationStatus": "discovered"
-    },
-    {
-      "id": "sciencedaily:https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
-      "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
-      "description": "Ancient sediment buried beneath a former secret U.S. military base reveals that Greenland’s ice sheet experienced a dramatic retreat when summers were just 4.7°C (8.5°F) warmer than today. The discovery suggests that sustained warming could have profound consequences for the future of Greenland’s ice sheet.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
-      "image": "",
-      "pubDate": "2026-12-20T14:22:17Z",
-      "pubMs": 1797776537000,
-      "sourceId": "sciencedaily",
-      "source": "ScienceDaily",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Science"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.sciencedaily.com/",
-      "verificationStatus": "discovered"
     }
   ],
   "sourceHealth": [
@@ -1054,18 +1450,18 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-28T22:34:03.956472Z",
-      "elapsedMs": 307
+      "checkedAt": "2026-12-29T20:02:04.333872Z",
+      "elapsedMs": 107
     },
     {
       "id": "nature-ai",
       "name": "Nature Research",
       "feed": "https://www.nature.com/nature.rss",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 503: Backend is unhealthy",
-      "checkedAt": "2026-12-28T22:34:04.263303Z",
-      "elapsedMs": 94
+      "ok": true,
+      "count": 20,
+      "error": "",
+      "checkedAt": "2026-12-29T20:02:04.441299Z",
+      "elapsedMs": 48
     },
     {
       "id": "bbc-science",
@@ -1074,8 +1470,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-28T22:34:04.357456Z",
-      "elapsedMs": 62
+      "checkedAt": "2026-12-29T20:02:04.489806Z",
+      "elapsedMs": 502
     },
     {
       "id": "sciencedaily",
@@ -1084,8 +1480,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-28T22:34:05.856346Z",
-      "elapsedMs": 250
+      "checkedAt": "2026-12-29T20:02:06.443576Z",
+      "elapsedMs": 144
     }
   ]
 }

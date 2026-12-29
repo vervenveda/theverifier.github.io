@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T22:34:06.108898Z",
+  "generatedAt": "2026-12-29T20:02:06.589087Z",
   "method": "Dedicated education publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -10,7 +10,7 @@
     "guardian-education",
     "inside-higher-ed"
   ],
-  "storyCount": 73,
+  "storyCount": 71,
   "stories": [
     {
       "id": "edweek:https://www.edweek.org/events/k-12-essentials-forum/pre-k-and-beyond-how-schools-can-best-support-early-learning",
@@ -79,13 +79,13 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "edweek:https://www.edweek.org/teaching-learning/trump-admin-proposes-scrapping-equity-in-idea-regulation/2026/12",
-      "title": "Trump Admin. Proposes Scrapping 'Equity in IDEA' Regulation",
-      "description": "The rule is meant to ensure states consistently address racial disparities in special education.",
-      "link": "https://www.edweek.org/teaching-learning/trump-admin-proposes-scrapping-equity-in-idea-regulation/2026/12",
+      "id": "edweek:https://www.edweek.org/teaching-learning/new-masters-program-aims-to-bolster-alaska-native-language-teachers/2026/12",
+      "title": "New Master’s Program Aims to Bolster Alaska Native Language Teachers",
+      "description": "The program is boosting efforts to bring Alaska Native languages \"back from the brink\" in schools.",
+      "link": "https://www.edweek.org/teaching-learning/new-masters-program-aims-to-bolster-alaska-native-language-teachers/2026/12",
       "image": "",
-      "pubDate": "2026-12-28T21:06:51Z",
-      "pubMs": 1798492011000,
+      "pubDate": "2026-12-29T19:10:08Z",
+      "pubMs": 1798571408000,
       "sourceId": "edweek",
       "source": "Education Week",
       "region": "Global / Specialized",
@@ -101,13 +101,13 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "edweek:https://www.edweek.org/technology/how-an-ai-tool-could-help-new-math-teachers-plan-lessons-for-english-learners/2026/12",
-      "title": "How an AI Tool Could Help New Math Teachers Plan Lessons for English Learners",
-      "description": "A charter school network is piloting a tool designed with English learners in mind.",
-      "link": "https://www.edweek.org/technology/how-an-ai-tool-could-help-new-math-teachers-plan-lessons-for-english-learners/2026/12",
+      "id": "edweek:https://www.edweek.org/technology/can-ai-help-teachers-analyze-english-learners-small-group-discussions/2026/12",
+      "title": "Can AI Help Teachers Analyze English Learners' Small-Group Discussions?",
+      "description": "A new tool provides teachers with transcriptions, translations, and analysis from group activities.",
+      "link": "https://www.edweek.org/technology/can-ai-help-teachers-analyze-english-learners-small-group-discussions/2026/12",
       "image": "",
-      "pubDate": "2026-12-28T20:26:43Z",
-      "pubMs": 1798489603000,
+      "pubDate": "2026-12-29T15:53:42Z",
+      "pubMs": 1798559622000,
       "sourceId": "edweek",
       "source": "Education Week",
       "region": "Global / Specialized",
@@ -123,15 +123,15 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "edweek:https://www.edweek.org/teaching-learning/dual-enrollment-grew-for-every-student-group-but-gaps-remain/2026/12",
-      "title": "Dual Enrollment Grew for Every Student Group. But Gaps Remain",
-      "description": "English learners and students with disabilities still trail far behind.",
-      "link": "https://www.edweek.org/teaching-learning/dual-enrollment-grew-for-every-student-group-but-gaps-remain/2026/12",
-      "image": "",
-      "pubDate": "2026-12-28T20:22:01Z",
-      "pubMs": 1798489321000,
-      "sourceId": "edweek",
-      "source": "Education Week",
+      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/29/special-educational-needs-send-postcode-lottery-england-minister",
+      "title": "Special educational needs overhaul in England is postcode lottery, minister says",
+      "description": "Georgia Gould says there is ‘a lot of work to do’ as councils warn of shortages of key professionals The government’s overhaul of special needs education in England is patchy and a “postcode lottery”, the schools minister has said, as local authorities warn of a chronically short supply of the necessary professionals. Speaking about the new “ experts at hand ” service provided by local authorities since September, which funds additional Send teachers and speech and language therapists, Georgia Gould said there was still “a lot of work to do”. Continue reading...",
+      "link": "https://www.theguardian.com/education/2026/dec/29/special-educational-needs-send-postcode-lottery-england-minister",
+      "image": "https://i.guim.co.uk/img/media/a31771797040e21a3a2464dff3a3d9798a9d825a/191_0_2536_2029/master/2536.jpg?width=140&quality=85&auto=format&fit=max&s=c09a2387326a0e968c1907841af8a1a3",
+      "pubDate": "2026-12-29T09:57:43Z",
+      "pubMs": 1798538263000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
       "region": "Global / Specialized",
       "country": "Global",
       "languages": [
@@ -141,19 +141,19 @@
         "Education"
       ],
       "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
+      "sourceHomepage": "https://www.theguardian.com/education",
       "verificationStatus": "discovered"
     },
     {
-      "id": "edweek:https://www.edweek.org/leadership/opinion-i-will-hunt-you-down-what-should-happen-when-a-student-threatens-a-teacher/2026/12",
-      "title": "'I Will Hunt You Down': What Should Happen When a Student Threatens a Teacher? (Opinion)",
-      "description": "A student's violent words opened a middle school teacher's eyes to a larger crisis.",
-      "link": "https://www.edweek.org/leadership/opinion-i-will-hunt-you-down-what-should-happen-when-a-student-threatens-a-teacher/2026/12",
-      "image": "",
-      "pubDate": "2026-12-28T20:01:37Z",
-      "pubMs": 1798488097000,
-      "sourceId": "edweek",
-      "source": "Education Week",
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss",
+      "title": "Special educational needs reform rollout 'patchy', minister says",
+      "description": "Councils say a \"chronic short supply\" of speech and language therapists could undermine the plans.",
+      "link": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/173c/live/5ebe2340-fe1a-11f1-8a12-ff4890b186c7.jpg",
+      "pubDate": "2026-12-29T03:11:34Z",
+      "pubMs": 1798513894000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
       "region": "Global / Specialized",
       "country": "Global",
       "languages": [
@@ -163,7 +163,7 @@
         "Education"
       ],
       "sourceType": "publisher",
-      "sourceHomepage": "https://www.edweek.org/",
+      "sourceHomepage": "https://www.bbc.com/news/education",
       "verificationStatus": "discovered"
     },
     {
@@ -548,28 +548,6 @@
       "image": "https://i.guim.co.uk/img/media/fb3b83ba1395e00117c26832549144cd15f41087/0_0_5583_4467/master/5583.jpg?width=140&quality=85&auto=format&fit=max&s=9800a45e2211064def7b7cc933861647",
       "pubDate": "2026-12-22T18:30:10Z",
       "pubMs": 1797964210000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "guardian-education:https://www.theguardian.com/world/2026/dec/22/tuesday-briefing-how-author-katherine-rundell-is-getting-children-reading-again",
-      "title": "Tuesday briefing: How author Katherine Rundell is getting children reading again",
-      "description": "In today’s newsletter: With the distraction of screens, proliferation of AI and closure of libraries, the reading ambassador explains why we must urgently protect children from tech Good morning. Tell me about your festive reading habits. Go on, this is a safe space … Middlemarch? The Radio Times double issue? An MR James ghost story? The instructions for that War of the Ring board game (second edition, of course) you plan to run on Boxing Day? Wherever you choose to focus your gaze, I hope it brings you joy. But we are at the end of a year in which we’ve grown increasingly alarmed by how endless scrolling and online slopification corrupt our attention and diminish our enjoyment of reading. Secondary school teachers have warned that pupils overreliant on AI are losing their capacity for critical thinking. Continue reading...",
-      "link": "https://www.theguardian.com/world/2026/dec/22/tuesday-briefing-how-author-katherine-rundell-is-getting-children-reading-again",
-      "image": "https://i.guim.co.uk/img/media/f873e1414851faeb5cafe0604a40b9d35d0d9547/703_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=9c5e1f9faf0550f9cc19f1f07fdf9906",
-      "pubDate": "2026-12-22T06:45:56Z",
-      "pubMs": 1797921956000,
       "sourceId": "guardian-education",
       "source": "The Guardian Education",
       "region": "Global / Specialized",
@@ -1032,28 +1010,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fb7/live/e472c8e0-e8d2-11f1-bc7e-81f081e11daa.jpg",
       "pubDate": "2026-12-04T17:30:31Z",
       "pubMs": 1796405431000,
-      "sourceId": "bbc-education",
-      "source": "BBC Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-education:https://www.bbc.co.uk/news/articles/c6vg2jem2x7vo?at_medium=RSS&at_campaign=rss",
-      "title": "Children still being left behind because of where they live, Ofsted warns",
-      "description": "The watchdog has published its first annual report since changing its inspections system last year.",
-      "link": "https://www.bbc.co.uk/news/articles/c6vg2jem2x7vo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c6d/live/ad61fae0-ef14-11f1-ac3d-8f9cc99cd63e.jpg",
-      "pubDate": "2026-12-03T13:37:50Z",
-      "pubMs": 1796305070000,
       "sourceId": "bbc-education",
       "source": "BBC Education",
       "region": "Global / Specialized",
@@ -1627,8 +1583,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-28T22:34:03.540601Z",
-      "elapsedMs": 126
+      "checkedAt": "2026-12-29T20:02:04.077013Z",
+      "elapsedMs": 140
     },
     {
       "id": "bbc-education",
@@ -1637,18 +1593,18 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-28T22:34:04.999118Z",
-      "elapsedMs": 269
+      "checkedAt": "2026-12-29T20:02:05.549173Z",
+      "elapsedMs": 486
     },
     {
       "id": "edweek",
       "name": "Education Week",
       "feed": "https://www.edweek.org/index.rss",
       "ok": true,
-      "count": 7,
+      "count": 5,
       "error": "",
-      "checkedAt": "2026-12-28T22:34:05.268657Z",
-      "elapsedMs": 258
+      "checkedAt": "2026-12-29T20:02:06.034753Z",
+      "elapsedMs": 311
     },
     {
       "id": "inside-higher-ed",
@@ -1657,8 +1613,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-28T22:34:05.526427Z",
-      "elapsedMs": 107
+      "checkedAt": "2026-12-29T20:02:06.345830Z",
+      "elapsedMs": 56
     },
     {
       "id": "guardian-education",
@@ -1667,8 +1623,8 @@
       "ok": true,
       "count": 16,
       "error": "",
-      "checkedAt": "2026-12-28T22:34:05.633221Z",
-      "elapsedMs": 223
+      "checkedAt": "2026-12-29T20:02:06.402286Z",
+      "elapsedMs": 41
     }
   ]
 }
