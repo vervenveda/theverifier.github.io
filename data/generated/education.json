@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T20:02:06.589087Z",
+  "generatedAt": "2026-12-30T21:31:18.290893Z",
   "method": "Dedicated education publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -79,13 +79,13 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "edweek:https://www.edweek.org/teaching-learning/new-masters-program-aims-to-bolster-alaska-native-language-teachers/2026/12",
-      "title": "New Master’s Program Aims to Bolster Alaska Native Language Teachers",
-      "description": "The program is boosting efforts to bring Alaska Native languages \"back from the brink\" in schools.",
-      "link": "https://www.edweek.org/teaching-learning/new-masters-program-aims-to-bolster-alaska-native-language-teachers/2026/12",
+      "id": "edweek:https://www.edweek.org/leadership/the-outlook-for-student-behavior-isnt-improving-educators-are-worried/2026/12",
+      "title": "The Outlook for Student Behavior Isn't Improving. Educators Are Worried",
+      "description": "Educators point to soft parenting and a lack of support for student discipline from school leadership.",
+      "link": "https://www.edweek.org/leadership/the-outlook-for-student-behavior-isnt-improving-educators-are-worried/2026/12",
       "image": "",
-      "pubDate": "2026-12-29T19:10:08Z",
-      "pubMs": 1798571408000,
+      "pubDate": "2026-12-30T19:48:21Z",
+      "pubMs": 1798660101000,
       "sourceId": "edweek",
       "source": "Education Week",
       "region": "Global / Specialized",
@@ -101,13 +101,13 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "edweek:https://www.edweek.org/technology/can-ai-help-teachers-analyze-english-learners-small-group-discussions/2026/12",
-      "title": "Can AI Help Teachers Analyze English Learners' Small-Group Discussions?",
-      "description": "A new tool provides teachers with transcriptions, translations, and analysis from group activities.",
-      "link": "https://www.edweek.org/technology/can-ai-help-teachers-analyze-english-learners-small-group-discussions/2026/12",
+      "id": "edweek:https://www.edweek.org/leadership/superintendents-say-ai-will-dominate-k-12-in-2027-what-else-is-on-their-radar/2026/12",
+      "title": "Superintendents Say AI Will Dominate K-12 in 2027. What Else Is on Their Radar?",
+      "description": "Superintendents anticipate growing emphasis on how to use AI responsibly in schools.",
+      "link": "https://www.edweek.org/leadership/superintendents-say-ai-will-dominate-k-12-in-2027-what-else-is-on-their-radar/2026/12",
       "image": "",
-      "pubDate": "2026-12-29T15:53:42Z",
-      "pubMs": 1798559622000,
+      "pubDate": "2026-12-30T19:25:40Z",
+      "pubMs": 1798658740000,
       "sourceId": "edweek",
       "source": "Education Week",
       "region": "Global / Specialized",
@@ -120,6 +120,94 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/leadership/should-recess-count-as-instructional-time-heres-what-the-experts-say/2026/12",
+      "title": "Should Recess Count as Instructional Time? Here's What the Experts Say",
+      "description": "It's a question that has complicated the implementation of longer recesses.",
+      "link": "https://www.edweek.org/leadership/should-recess-count-as-instructional-time-heres-what-the-experts-say/2026/12",
+      "image": "",
+      "pubDate": "2026-12-30T19:23:38Z",
+      "pubMs": 1798658618000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/leadership/higher-scores-fewer-suspensions-meet-the-superintendent-of-the-year-finalists/2026/12",
+      "title": "Higher Scores, Fewer Suspensions: Meet the Superintendent of the Year Finalists",
+      "description": "The four finalists are being recognized for their efforts to improve student learning.",
+      "link": "https://www.edweek.org/leadership/higher-scores-fewer-suspensions-meet-the-superintendent-of-the-year-finalists/2026/12",
+      "image": "",
+      "pubDate": "2026-12-30T16:13:20Z",
+      "pubMs": 1798647200000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/30/oxford-pitt-rivers-museum-exhibits-colonialism-cultures",
+      "title": "Oxford museum to revamp exhibits to end racist portrayal of cultures",
+      "description": "Pitt Rivers Museum will revise displays to reject colonial framing of specific groups as either ‘savage’ or ‘civilised’ The University of Oxford’s Pitt Rivers Museum is to overhaul its displays next year to end the racist presentation of world cultures as “savage” or “civilised”. In 2027, the museum will start to revamp its display cases to reject the colonial framing of ancient civilisations such as Greece, Rome and China as superior to Indigenous societies, according to its director, Laura Van Broekhoven. Continue reading...",
+      "link": "https://www.theguardian.com/education/2026/dec/30/oxford-pitt-rivers-museum-exhibits-colonialism-cultures",
+      "image": "https://i.guim.co.uk/img/media/3e22fc0e0f86c9d11880f7554098060d2b0cf0cd/852_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=9c57f5a73e5a56920439f8928538f9d6",
+      "pubDate": "2026-12-30T07:00:15Z",
+      "pubMs": 1798614015000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss",
+      "title": "Newly released government files show concerns over George Best's funeral funding",
+      "description": "BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.",
+      "link": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8364/live/e9d30680-ff00-11f1-9fa6-cf13276c3d88.jpg",
+      "pubDate": "2026-12-30T01:20:21Z",
+      "pubMs": 1798593621000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
       "verificationStatus": "discovered"
     },
     {
@@ -343,50 +431,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
-      "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
-      "description": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
-      "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2189/live/3ba4a3d0-feb4-11f1-9254-ef00a0bb8b1e.png",
-      "pubDate": "2026-12-25T08:19:46Z",
-      "pubMs": 1798186786000,
-      "sourceId": "bbc-education",
-      "source": "BBC Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cm700wez28kpo?at_medium=RSS&at_campaign=rss",
-      "title": "Students fear for final grades after months of university strikes",
-      "description": "The teaching of most subjects has been disrupted by the industrial action but some have been hit harder than others.",
-      "link": "https://www.bbc.co.uk/news/articles/cm700wez28kpo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b2e/live/76e7a540-ff82-11f1-857b-116d6e26972c.jpg",
-      "pubDate": "2026-12-24T10:12:21Z",
-      "pubMs": 1798107141000,
-      "sourceId": "bbc-education",
-      "source": "BBC Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "guardian-education:https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
       "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
       "description": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections When the Oxford University Research Archive website went down in 2022, all signs seemed to point to a cyber-attack. But when it was looked into more closely, the university team knew something about it was different. The huge amount of traffic appeared not to be the work of a bad actor deliberately attempting to crash the site. Instead, it seemed more like an accident: a side-effect of an AI bot hungrily scraping the archive for data. Continue reading...",
@@ -482,28 +526,6 @@
       "image": "https://i.guim.co.uk/img/media/71d77cabaeca19692fff1e1147b917ba5a5d158a/1179_189_6643_5315/master/6643.jpg?width=140&quality=85&auto=format&fit=max&s=f6547c9a6e0985a027e8fa06797c7a3c",
       "pubDate": "2026-12-23T17:00:37Z",
       "pubMs": 1798045237000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/23/cambridge-university-chancellor-vice-calls-to-resign",
-      "title": "Cambridge University chancellor and vice-chancellor face calls to resign",
-      "description": "Chris Smith faces investigation into alleged sexual misconduct while Prof Deborah Prentice has been accused of mis-steps over death of Jason Arday The University of Cambridge’s chancellor and vice-chancellor are facing calls from students and academics to resign, amid allegations of personal misconduct against the former and discontent about the handling of other controversies against the latter. The pressure comes after action against the chancellor, Chris Smith, escalated this week when the university’s council asked him to “step back from all official duties” . Continue reading...",
-      "link": "https://www.theguardian.com/education/2026/dec/23/cambridge-university-chancellor-vice-calls-to-resign",
-      "image": "https://i.guim.co.uk/img/media/37c7a1e494dba4a1119a413214ce92d540b558f5/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=96c0618c9798511594148768640ba1d1",
-      "pubDate": "2026-12-23T11:17:58Z",
-      "pubMs": 1798024678000,
       "sourceId": "guardian-education",
       "source": "The Guardian Education",
       "region": "Global / Specialized",
@@ -988,28 +1010,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7ad/live/a86bf040-f28e-11f1-99b6-a35a62fa4264.jpg",
       "pubDate": "2026-12-07T22:30:03Z",
       "pubMs": 1796682603000,
-      "sourceId": "bbc-education",
-      "source": "BBC Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cmy86y3leljgo?at_medium=RSS&at_campaign=rss",
-      "title": "Government backs proposed law extending compulsory sex education to 18",
-      "description": "The bill would legally require all further education providers in England to teach RSE to under-18s.",
-      "link": "https://www.bbc.co.uk/news/articles/cmy86y3leljgo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fb7/live/e472c8e0-e8d2-11f1-bc7e-81f081e11daa.jpg",
-      "pubDate": "2026-12-04T17:30:31Z",
-      "pubMs": 1796405431000,
       "sourceId": "bbc-education",
       "source": "BBC Education",
       "region": "Global / Specialized",
@@ -1583,8 +1583,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-29T20:02:04.077013Z",
-      "elapsedMs": 140
+      "checkedAt": "2026-12-30T21:31:15.505074Z",
+      "elapsedMs": 80
     },
     {
       "id": "bbc-education",
@@ -1593,18 +1593,18 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-29T20:02:05.549173Z",
-      "elapsedMs": 486
+      "checkedAt": "2026-12-30T21:31:17.105542Z",
+      "elapsedMs": 383
     },
     {
       "id": "edweek",
       "name": "Education Week",
       "feed": "https://www.edweek.org/index.rss",
       "ok": true,
-      "count": 5,
+      "count": 7,
       "error": "",
-      "checkedAt": "2026-12-29T20:02:06.034753Z",
-      "elapsedMs": 311
+      "checkedAt": "2026-12-30T21:31:17.488718Z",
+      "elapsedMs": 348
     },
     {
       "id": "inside-higher-ed",
@@ -1613,8 +1613,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-29T20:02:06.345830Z",
-      "elapsedMs": 56
+      "checkedAt": "2026-12-30T21:31:17.836285Z",
+      "elapsedMs": 104
     },
     {
       "id": "guardian-education",
@@ -1623,8 +1623,8 @@
       "ok": true,
       "count": 16,
       "error": "",
-      "checkedAt": "2026-12-29T20:02:06.402286Z",
-      "elapsedMs": 41
+      "checkedAt": "2026-12-30T21:31:17.940788Z",
+      "elapsedMs": 188
     }
   ]
 }
