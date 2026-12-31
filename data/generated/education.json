@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T21:31:18.290893Z",
+  "generatedAt": "2026-12-31T19:55:19.142727Z",
   "method": "Dedicated education publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -10,8 +10,30 @@
     "guardian-education",
     "inside-higher-ed"
   ],
-  "storyCount": 71,
+  "storyCount": 75,
   "stories": [
+    {
+      "id": "edweek:https://www.edweek.org/events/webinar/the-state-of-k-12-hiring-national-trends-local-realities",
+      "title": "The State of K-12 Hiring: National Trends, Local Realities",
+      "description": "Rural or urban, every district hires differently. Learn how to build a recruitment strategy around your community's needs.",
+      "link": "https://www.edweek.org/events/webinar/the-state-of-k-12-hiring-national-trends-local-realities",
+      "image": "",
+      "pubDate": "2027-01-26T19:00:00Z",
+      "pubMs": 1800990000000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
     {
       "id": "edweek:https://www.edweek.org/events/k-12-essentials-forum/pre-k-and-beyond-how-schools-can-best-support-early-learning",
       "title": "Pre-K and Beyond: How Schools Can Best Support Early Learning",
@@ -76,6 +98,138 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/leadership/school-shootings-this-year-how-many-and-where/2026/01",
+      "title": "School Shootings This Year: How Many and Where",
+      "description": "Education Week is tracking K-12 school shootings in 2026 with injuries or deaths. See the number of incidents and where they occurred.",
+      "link": "https://www.edweek.org/leadership/school-shootings-this-year-how-many-and-where/2026/01",
+      "image": "",
+      "pubDate": "2027-01-01T05:01:00Z",
+      "pubMs": 1798779660000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/leadership/how-much-conflict-do-school-boards-experience-take-our-quiz/2026/12",
+      "title": "How Much Conflict Do School Boards Experience? Take Our Quiz",
+      "description": "An EdWeek Research Center survey asked school board members about conflict within their boards and in their school communities.",
+      "link": "https://www.edweek.org/leadership/how-much-conflict-do-school-boards-experience-take-our-quiz/2026/12",
+      "image": "",
+      "pubDate": "2026-12-31T17:26:45Z",
+      "pubMs": 1798738005000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/leadership/school-shootings-in-2026-more-than-last-year-fewer-than-previous-years/2026/12",
+      "title": "School Shootings in 2026: More Than Last Year, Fewer Than Previous Years",
+      "description": "Twenty-nine school shootings in 2026—11 more than last year—met the criteria for Education Week’s tracker.",
+      "link": "https://www.edweek.org/leadership/school-shootings-in-2026-more-than-last-year-fewer-than-previous-years/2026/12",
+      "image": "",
+      "pubDate": "2026-12-31T17:17:41Z",
+      "pubMs": 1798737461000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/commentisfree/2026/dec/31/gaza-children-education-britain-sure-start-gordon-brown",
+      "title": "Gaza’s children have lost more than any child should – but what can we do? I say we give them an education | Gordon Brown",
+      "description": "Britain’s Sure Start model of early-years centres might allow children to recapture their childhoods. But it’s a big task and will need funding Five-year-old Kawthar has spent almost all of her first years moving from one unsafe refuge in Gaza to another in an attempt by her family to dodge the bullets, bombs and missiles. Displaced again and again, and with food available only intermittently, she has also been suffering from malnutrition. For months, she became too frightened to sleep. She was terrified of the bombing and attacks, her mother said. “She was afraid we would die or be harmed and something terrible would happen to us.” But within a few weeks of joining one of the charity Theirworld ’s early learning centres, now established near her temporary home in Gaza’s Khan Younis, Kawthar has begun to play, draw and, as her mother reports, do things for herself. Gordon Brown was UK prime minister from 2007 to 2010. Theirworld was founded by Sarah Brown and is supported by the Office of Gordon and Sarah Brown Do you have an opinion on the issues raised in this article? If you would like to submit a response of up to 300 words by email to be considered for publication in our lette",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/31/gaza-children-education-britain-sure-start-gordon-brown",
+      "image": "https://i.guim.co.uk/img/media/5f015255bbf0a6ec8ceeca22e89c66c32eafe40a/149_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=68f3b1a8e930d7c783173e992da89f1f",
+      "pubDate": "2026-12-31T16:00:01Z",
+      "pubMs": 1798732801000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/31/wiped-off-the-face-of-the-earth-meet-the-uk-man-on-a-mission-to-bring-back-polytechnics",
+      "title": "‘Wiped off the face of the earth’: meet the UK man on a mission to bring back polytechnics",
+      "description": "They disappeared three decades ago but Richard Robinson wants them revived – and he may get a boost from the PM Polytechnics disappeared from British education more than 30 years ago, when they were transformed into fully fledged universities. But one man thinks their image deserves to be revived – and he’s sold a thousand hoodies, T-shirts and baseball caps to prove it. Richard Robinson enrolled at Oxford Polytechnic in 1990. But as he graduated in 1993 it ceased to exist under a law change that meant Oxford Brookes University issued his degree certificate. Continue reading...",
+      "link": "https://www.theguardian.com/education/2026/dec/31/wiped-off-the-face-of-the-earth-meet-the-uk-man-on-a-mission-to-bring-back-polytechnics",
+      "image": "https://i.guim.co.uk/img/media/c3100c153b4ac6121ab07109153b0d7e8da07806/14_0_10338_8266/master/10338.jpg?width=140&quality=85&auto=format&fit=max&s=18bad4e52c10fe37148447a5790d6b52",
+      "pubDate": "2026-12-31T12:00:51Z",
+      "pubMs": 1798718451000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
+      "title": "Mums who pushed for online safety changes get New Year Honours",
+      "description": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.",
+      "link": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9ba/live/b96cfc90-047c-11f2-922a-7dfd0ce134df.jpg",
+      "pubDate": "2026-12-30T22:32:39Z",
+      "pubMs": 1798669959000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
       "verificationStatus": "discovered"
     },
     {
@@ -497,28 +651,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/23/cambridge-academics-to-file-formal-complaints-over-alleged-governance-and-oversight-failures",
-      "title": "Cambridge academics to file formal complaints over alleged governance and oversight failures",
-      "description": "Complainants allege university’s institutional failings in handling staff grievances may ‘result in psychological or physical harm’ A group of Cambridge academics are preparing to make formal complaints against the university’s management to national regulators, over allegations of repeated governance and oversight failures. The academics, known as the 21 Group, aim to file complaints with the Office for Students (OfS), the higher education regulator for England, and the Health and Safety Executive over what they say are the University of Cambridge’s repeated institutional failings in handling staff grievances that may “result in psychological or physical harm to staff”. Continue reading...",
-      "link": "https://www.theguardian.com/education/2026/dec/23/cambridge-academics-to-file-formal-complaints-over-alleged-governance-and-oversight-failures",
-      "image": "https://i.guim.co.uk/img/media/40a5cde0ae738ad57a7fbd356ed657672039b221/352_0_2795_2236/master/2795.jpg?width=140&quality=85&auto=format&fit=max&s=65f58a3c3fe8b69abb9914deaa3f6fc4",
-      "pubDate": "2026-12-23T17:56:45Z",
-      "pubMs": 1798048605000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "guardian-education:https://www.theguardian.com/commentisfree/2026/dec/23/single-working-mum-northern-ireland-costs-pip-payments-caring",
       "title": "As a single working parent, my dilemma is heat, eat or drive to work – it’s impossible to afford all three | Caroline",
       "description": "My autistic daughter and I are struggling in Northern Ireland. Losing her Pip payments will soon trap me between caring and earning, too Caroline is part of Changing Realities , a collaboration of more than 200 parents and carers on a low income, researchers at the University of Glasgow and Child Poverty Action Group Every school morning starts with the same question: will she go in today? My daughter is 15, autistic and lives with emotionally-based school avoidance. Some mornings she makes it in. Others, she can’t get through the door. Either way, by 8am I’ve already started doing the sums: is there enough diesel in the car to get us there, enough oil in the tank to heat the house tonight, enough money for food? In order to purchase oil, I put the diesel on credit card – it’s kicking one bill down the road to pay another. We used to talk about families having to choose between heating and eating. In rural Northern Ireland (NI), that simply doesn’t cut it any more: it’s now heat, eat or get to work. Doing all three feels impossible. Getting to work has become one of the biggest bills I face. Caroline is a single parent living in rural Northern Ireland, where she works as a teaching",
@@ -849,28 +981,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "guardian-education:https://www.theguardian.com/commentisfree/2026/dec/15/the-end-of-primary-school-brings-home-the-hardest-lesson-of-parenting-you-dont-get-to-do-it-all-again",
-      "title": "The end of primary school brings home the hardest lesson of parenting: you don’t get to do it all again | Myke Bartlett",
-      "description": "As our 11-year-old dons her uniform for the last time, I won’t miss the WhatsApp groups and school lunches but I will miss the possibilities they brought This week, our 11-year-old will don her school uniform for the last time and run into the waves at Cottesloe Beach. It’s a rite of passage for Perth primary school kids who, mid-December, arrive in buses to get soaked and salty en masse, having already covered their leavers’ shirts with scrawled Texta messages. It’s a rite of passage for parents too. In our household, this surf run marks the last of the primary school lunches. The last of the sports carnival cake stalls. The last dad’s camp. The end of at least eight different WhatsApp groups. I don’t think I’ll miss any of those things, but I will miss the possibilities they brought. Sign up for the Breaking News Australia email Myke Bartlett is a writer and critic Continue reading...",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/15/the-end-of-primary-school-brings-home-the-hardest-lesson-of-parenting-you-dont-get-to-do-it-all-again",
-      "image": "https://i.guim.co.uk/img/media/f8abee00c502c9cb4441cc1ad396b881e8f27132/710_0_3787_3030/master/3787.jpg?width=140&quality=85&auto=format&fit=max&s=49438dd59c82d885d8a1b0934274f95d",
-      "pubDate": "2026-12-15T01:50:31Z",
-      "pubMs": 1797299431000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "bbc-education:https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
       "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
       "description": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
@@ -988,28 +1098,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ce94/live/76a1b7b0-f302-11f1-b77b-4144a083dc41.jpg",
       "pubDate": "2026-12-08T13:20:37Z",
       "pubMs": 1796736037000,
-      "sourceId": "bbc-education",
-      "source": "BBC Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "bbc-education:https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-      "title": "Social media to be banned for under-16s from May",
-      "description": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
-      "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7ad/live/a86bf040-f28e-11f1-99b6-a35a62fa4264.jpg",
-      "pubDate": "2026-12-07T22:30:03Z",
-      "pubMs": 1796682603000,
       "sourceId": "bbc-education",
       "source": "BBC Education",
       "region": "Global / Specialized",
@@ -1583,8 +1671,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-30T21:31:15.505074Z",
-      "elapsedMs": 80
+      "checkedAt": "2026-12-31T19:55:17.228639Z",
+      "elapsedMs": 173
     },
     {
       "id": "bbc-education",
@@ -1593,18 +1681,18 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-30T21:31:17.105542Z",
-      "elapsedMs": 383
+      "checkedAt": "2026-12-31T19:55:18.486924Z",
+      "elapsedMs": 226
     },
     {
       "id": "edweek",
       "name": "Education Week",
       "feed": "https://www.edweek.org/index.rss",
       "ok": true,
-      "count": 7,
+      "count": 11,
       "error": "",
-      "checkedAt": "2026-12-30T21:31:17.488718Z",
-      "elapsedMs": 348
+      "checkedAt": "2026-12-31T19:55:18.712846Z",
+      "elapsedMs": 248
     },
     {
       "id": "inside-higher-ed",
@@ -1613,8 +1701,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-30T21:31:17.836285Z",
-      "elapsedMs": 104
+      "checkedAt": "2026-12-31T19:55:18.960891Z",
+      "elapsedMs": 34
     },
     {
       "id": "guardian-education",
@@ -1623,8 +1711,8 @@
       "ok": true,
       "count": 16,
       "error": "",
-      "checkedAt": "2026-12-30T21:31:17.940788Z",
-      "elapsedMs": 188
+      "checkedAt": "2026-12-31T19:55:18.995322Z",
+      "elapsedMs": 16
     }
   ]
 }
