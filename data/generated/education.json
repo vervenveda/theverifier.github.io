@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T19:55:19.142727Z",
+  "generatedAt": "2027-01-01T19:56:16.143792Z",
   "method": "Dedicated education publisher edition",
   "disclosure": "Publisher discovery, not independent verification. Access varies by publisher.",
   "sourceIds": [
@@ -10,7 +10,7 @@
     "guardian-education",
     "inside-higher-ed"
   ],
-  "storyCount": 75,
+  "storyCount": 79,
   "stories": [
     {
       "id": "edweek:https://www.edweek.org/events/webinar/the-state-of-k-12-hiring-national-trends-local-realities",
@@ -101,10 +101,76 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "edweek:https://www.edweek.org/leadership/school-shootings-this-year-how-many-and-where/2026/01",
-      "title": "School Shootings This Year: How Many and Where",
-      "description": "Education Week is tracking K-12 school shootings in 2026 with injuries or deaths. See the number of incidents and where they occurred.",
-      "link": "https://www.edweek.org/leadership/school-shootings-this-year-how-many-and-where/2026/01",
+      "id": "guardian-education:https://www.theguardian.com/commentisfree/2027/jan/01/mog-offs-teenagers-silly-in-public-social-media-real-world",
+      "title": "I may not understand ‘mog-offs’ – but don’t teens have a right to be silly in public? | Gaby Hinsliff",
+      "description": "Kids prancing and preening outside a small-town branch of Next, in front of a giggling crowd? At least they’ve found something to do in the ‘real world’ It’s the TikTok trend terrorising Britain, coming to you straight from the heart of the toxic manosphere. Or according to some of the more excitable headlines it is, anyway. But watch the videos of so-called mog battles – deeply silly public contests between teenage boys vying to be judged the best looking – that have sprung up in town centres over the holidays, and what you mostly see is kids doing dance moves at each other outside a provincial branch of Next, in front of a giggling crowd visibly thrilled to be escaping twixmas with the grandparents. As with any large teen gathering, there is always potential for things to get out of hand: there were two arrests and a police dispersal order in the Suffolk market town of Bury St Edmunds, plus reports of people throwing things in Colchester . But for the most part, I’ve seen worse behaviour at the Boxing Day sales. And while mogging (AKA outdoing people at things) is related to looksmaxxing , the toxic trend of lonely young men doing extreme things to conform to a square-jawed ideal",
+      "link": "https://www.theguardian.com/commentisfree/2027/jan/01/mog-offs-teenagers-silly-in-public-social-media-real-world",
+      "image": "https://i.guim.co.uk/img/media/7d2678d24083637bc09bab91a9b72bb1b78f06bf/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=5b206db0bf7cd52731ab8eab07900e51",
+      "pubDate": "2027-01-01T13:40:04Z",
+      "pubMs": 1798810804000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+      "title": "US school group that educates children using AI prepares to open London branch",
+      "description": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’ A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is preparing to open a London branch in 2027. Alpha School, which relies on screen-based learning while charging US students up to £55,000 a year, has been wining and dining groups of prospective parents at upmarket London restaurants, while embarking on a hiring spree to staff its operation. Continue reading...",
+      "link": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+      "image": "https://i.guim.co.uk/img/media/457439fd3342fac20dc0b800cae82ff0a0733388/1397_0_5397_4320/master/5397.jpg?width=140&quality=85&auto=format&fit=max&s=d6f71364ce65e46efa9e7ae7bf86d0a3",
+      "pubDate": "2027-01-01T12:00:19Z",
+      "pubMs": 1798804819000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/policy-politics/the-nations-largest-state-will-participate-in-trumps-school-choice-program/2027/01",
+      "title": "The Nation's Largest State Will Participate in Trump's School Choice Program",
+      "description": "The state with more K-12 students than any other will participate in the new federal scholarship tax credit program.",
+      "link": "https://www.edweek.org/policy-politics/the-nations-largest-state-will-participate-in-trumps-school-choice-program/2027/01",
+      "image": "",
+      "pubDate": "2027-01-01T05:02:17Z",
+      "pubMs": 1798779737000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/issue/2027/01/01",
+      "title": "January 1, 2027",
+      "description": "Education Week in print provides a curated collection of news, analysis, and opinions on timely education issues, all in one place.",
+      "link": "https://www.edweek.org/issue/2027/01/01",
       "image": "",
       "pubDate": "2027-01-01T05:01:00Z",
       "pubMs": 1798779660000,
@@ -120,6 +186,72 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "edweek:https://www.edweek.org/leadership/school-shootings-this-year-how-many-and-where/2027/01",
+      "title": "School Shootings This Year: How Many and Where",
+      "description": "Education Week is tracking K-12 school shootings in 2027 with injuries or deaths. See the number of incidents and where they occurred.",
+      "link": "https://www.edweek.org/leadership/school-shootings-this-year-how-many-and-where/2027/01",
+      "image": "",
+      "pubDate": "2027-01-01T05:01:00Z",
+      "pubMs": 1798779660000,
+      "sourceId": "edweek",
+      "source": "Education Week",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/global-development/2027/jan/01/india-phangane-aajibaichi-shala-grandmothers-school-women-education-literacy",
+      "title": "Ten years ago a ‘grandmothers school’ opened in India. Its teachers hope it becomes redundant",
+      "description": "The school near Mumbai has been a revelation for its ageing pupils and has shone a light on India’s endemic education gap between men and women Through a gate half-obscured by overhanging trees, a rusted signboard points the way to Aajibaichi Shala – the grandmothers’ school. The pupils, in their bright pink uniforms, come from far and wide to attend this literacy school in Phangane village in Maharashtra’s Thane district. All are women, and all are well into their later years. Now celebrating 10 years since it was founded, the school for the over 60s has a thriving roll of 36 students. Continue reading...",
+      "link": "https://www.theguardian.com/global-development/2027/jan/01/india-phangane-aajibaichi-shala-grandmothers-school-women-education-literacy",
+      "image": "https://i.guim.co.uk/img/media/74fd34c272141573c924152c304e42e5902b450d/197_0_2815_2252/master/2815.jpg?width=140&quality=85&auto=format&fit=max&s=e25a4e2ef63a0efa01fc3da71ce66260",
+      "pubDate": "2027-01-01T05:00:12Z",
+      "pubMs": 1798779612000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "guardian-education:https://www.theguardian.com/commentisfree/2027/jan/01/man-made-viruses-wight-loss-jabs-ai-diagnostics-health-predictions-2027",
+      "title": "Man-made viruses, weight-loss jabs and AI diagnostics – my health predictions for 2027 | Devi Sridhar",
+      "description": "My projections are about more than physical and mental wellbeing – they raise serious questions about the direction the world is heading in It’s that time of year again when, rather than looking back, I get out my crystal ball to try to predict the biggest health issues for 2027 (with the knowledge that I might be wrong – and that trying to project months ahead is sometimes a futile exercise.) As the saying goes, life is what happens when you’re busy making other plans. But reading the tea leaves, here are five issues on my mind: Prof Devi Sridhar is chair of global public health at the University of Edinburgh Continue reading...",
+      "link": "https://www.theguardian.com/commentisfree/2027/jan/01/man-made-viruses-wight-loss-jabs-ai-diagnostics-health-predictions-2027",
+      "image": "https://i.guim.co.uk/img/media/6b3ca1740577485e0ba1f1a1c5ee94603a8df4da/139_0_1668_1334/master/1668.jpg?width=140&quality=85&auto=format&fit=max&s=6ba5be8749fe22edb74fc8ecd78a3b4e",
+      "pubDate": "2027-01-01T05:00:09Z",
+      "pubMs": 1798779609000,
+      "sourceId": "guardian-education",
+      "source": "The Guardian Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.theguardian.com/education",
       "verificationStatus": "discovered"
     },
     {
@@ -299,6 +431,28 @@
       "verificationStatus": "discovered"
     },
     {
+      "id": "bbc-education:https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "description": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
+      "pubDate": "2026-12-30T18:02:06Z",
+      "pubMs": 1798653726000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
+      "verificationStatus": "discovered"
+    },
+    {
       "id": "edweek:https://www.edweek.org/leadership/higher-scores-fewer-suspensions-meet-the-superintendent-of-the-year-finalists/2026/12",
       "title": "Higher Scores, Fewer Suspensions: Meet the Superintendent of the Year Finalists",
       "description": "The four finalists are being recognized for their efforts to improve student learning.",
@@ -318,6 +472,28 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.edweek.org/",
+      "verificationStatus": "discovered"
+    },
+    {
+      "id": "bbc-education:https://www.bbc.co.uk/news/videos/cm0ee191835lo?at_medium=RSS&at_campaign=rss",
+      "title": "How raising cows taught city school kids about their food",
+      "description": "How four city school teenagers raised calves and took them to the abattoir",
+      "link": "https://www.bbc.co.uk/news/videos/cm0ee191835lo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ef5/live/7f45c970-fe1e-11f1-8a12-ff4890b186c7.png",
+      "pubDate": "2026-12-30T07:25:07Z",
+      "pubMs": 1798615507000,
+      "sourceId": "bbc-education",
+      "source": "BBC Education",
+      "region": "Global / Specialized",
+      "country": "Global",
+      "languages": [
+        "English"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "sourceType": "publisher",
+      "sourceHomepage": "https://www.bbc.com/news/education",
       "verificationStatus": "discovered"
     },
     {
@@ -585,28 +761,6 @@
       "verificationStatus": "discovered"
     },
     {
-      "id": "guardian-education:https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
-      "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
-      "description": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections When the Oxford University Research Archive website went down in 2022, all signs seemed to point to a cyber-attack. But when it was looked into more closely, the university team knew something about it was different. The huge amount of traffic appeared not to be the work of a bad actor deliberately attempting to crash the site. Instead, it seemed more like an accident: a side-effect of an AI bot hungrily scraping the archive for data. Continue reading...",
-      "link": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
-      "image": "https://i.guim.co.uk/img/media/90bdde81ed7ac8c56c50e084e6cbc140428952a3/355_0_3014_2411/master/3014.jpg?width=140&quality=85&auto=format&fit=max&s=39264ffc3c406d9cf0426baf1247b304",
-      "pubDate": "2026-12-24T07:00:54Z",
-      "pubMs": 1798095654000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
-      "verificationStatus": "discovered"
-    },
-    {
       "id": "inside-higher-ed:https://www.insidehighered.com/news/governance/accreditation/2026/12/23/ed-restricts-apa-accreditation-arm",
       "title": "ED Restricts APA Accreditation Arm",
       "description": "ED Restricts APA Accreditation Arm Josh Moody Wed, 12/23/2026 - 05:00 PM Citing concerns about antisemitism, the Education Department barred the psychology accreditor from approving new programs and imposed new reporting requirements. Byline(s) Josh Moody ED Restricts APA Accreditation Arm Josh Moody Wed, 12/23/2026 - 05:00 PM Citing concerns about antisemitism, the Education Department barred the psychology accreditor from approving new programs and imposed new reporting requirements. Byline(s) Josh Moody",
@@ -626,28 +780,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "guardian-education:https://www.theguardian.com/education/2026/dec/23/2026-university-of-cambridge-chris-smith-jason-arday-wyn-evans",
-      "title": "How 2026 turned into an ‘omni-crisis’ for the University of Cambridge",
-      "description": "Allegations of sexual misconduct, an inquest and tribunals have resulted in a tumultuous year for the university Last year, the University of Cambridge’s vice-chancellor, Deborah Prentice, shared a tip on how to flourish as a leader: “Ask yourself, why am I the best person to lead this organisation right now?” But Prentice’s reply to her own question may now be more pertinent than she realised: “If you cannot come up with an answer, freshen up your résumé.” Continue reading...",
-      "link": "https://www.theguardian.com/education/2026/dec/23/2026-university-of-cambridge-chris-smith-jason-arday-wyn-evans",
-      "image": "https://i.guim.co.uk/img/media/4c527b9f6509c92896ef0c0521aa4936aa568210/499_0_5002_4000/master/5002.jpg?width=140&quality=85&auto=format&fit=max&s=9a685bed20a5faf609effc6e2c02e8e4",
-      "pubDate": "2026-12-23T19:25:21Z",
-      "pubMs": 1798053921000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
       "verificationStatus": "discovered"
     },
     {
@@ -692,28 +824,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.insidehighered.com/",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "guardian-education:https://www.theguardian.com/education/commentisfree/2026/dec/22/the-guardian-view-on-universities-ministers-must-stop-ignoring-them",
-      "title": "The Guardian view on universities: ministers must stop ignoring them | Editorial",
-      "description": "There is no easy fix to the sector’s funding problems. But recent decisions threaten to make them worse rather than better In challenging circumstances, the UK’s universities continue to offer outstanding education and enriching opportunities to millions of young people, as well as conducting important research. A student survey this year found that 66% of respondents were content with their choices . In his 10-year plan, published last week , Andy Burnham referred repeatedly to the country’s “world-class universities”. He is right to be proud of them. https://composer.gutools.co.uk/content/6b2570738f08f9c1db7209ec Continue reading...",
-      "link": "https://www.theguardian.com/education/commentisfree/2026/dec/22/the-guardian-view-on-universities-ministers-must-stop-ignoring-them",
-      "image": "https://i.guim.co.uk/img/media/fb3b83ba1395e00117c26832549144cd15f41087/0_0_5583_4467/master/5583.jpg?width=140&quality=85&auto=format&fit=max&s=9800a45e2211064def7b7cc933861647",
-      "pubDate": "2026-12-22T18:30:10Z",
-      "pubMs": 1797964210000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
       "verificationStatus": "discovered"
     },
     {
@@ -956,28 +1066,6 @@
       ],
       "sourceType": "publisher",
       "sourceHomepage": "https://www.bbc.com/news/education",
-      "verificationStatus": "discovered"
-    },
-    {
-      "id": "guardian-education:https://www.theguardian.com/commentisfree/2026/dec/15/gen-z-maligned-generation-employers-britain",
-      "title": "Ignore the brickbats: gen Z is the most maligned generation – yet it offers the most hope for all our futures | Polly Toynbee",
-      "description": "Mocked by their elders, shunned by employers – the young are blamed for all the ills of a Britain they didn’t create. They deserve better Since the dawn of time, old (but not necessarily wise) people have believed that the next generation is taking civilisation to hell in a handcart. Young people are idle, frivolous and ignorant – but any other epithet will do. At the same time there is often an abiding belief in a lost golden age, usually located just over the horizon of living memory, somewhere in our grandparents’ mistily imagined youth and childhood. The depressing conviction that things are always getting worse is deeply ingrained in human nature. Maybe we should just laugh it off as miserabilism creeping up on old people. But research by Prof Bobby Duffy , of King’s College London, delivers a new, alarming finding: gen Z, aged 14-29, are exceptionally despised and denigrated. They are more emphatically and damagingly stereotyped than were their predecessors, millennials (now aged 30-45) or gen Xers (46-61). Polly Toynbee is a Guardian columnist Continue reading...",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/15/gen-z-maligned-generation-employers-britain",
-      "image": "https://i.guim.co.uk/img/media/f2d18ddefa5a51775fe5f8f0f5a9fd2c4bddbbdd/993_133_3443_2755/master/3443.jpg?width=140&quality=85&auto=format&fit=max&s=8c4e5aa1e5e7bcb7362494800a9b5002",
-      "pubDate": "2026-12-15T07:00:15Z",
-      "pubMs": 1797318015000,
-      "sourceId": "guardian-education",
-      "source": "The Guardian Education",
-      "region": "Global / Specialized",
-      "country": "Global",
-      "languages": [
-        "English"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "sourceType": "publisher",
-      "sourceHomepage": "https://www.theguardian.com/education",
       "verificationStatus": "discovered"
     },
     {
@@ -1671,8 +1759,8 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-31T19:55:17.228639Z",
-      "elapsedMs": 173
+      "checkedAt": "2027-01-01T19:56:13.919748Z",
+      "elapsedMs": 47
     },
     {
       "id": "bbc-education",
@@ -1681,18 +1769,18 @@
       "ok": true,
       "count": 20,
       "error": "",
-      "checkedAt": "2026-12-31T19:55:18.486924Z",
-      "elapsedMs": 226
+      "checkedAt": "2027-01-01T19:56:15.059153Z",
+      "elapsedMs": 286
     },
     {
       "id": "edweek",
       "name": "Education Week",
       "feed": "https://www.edweek.org/index.rss",
       "ok": true,
-      "count": 11,
+      "count": 13,
       "error": "",
-      "checkedAt": "2026-12-31T19:55:18.712846Z",
-      "elapsedMs": 248
+      "checkedAt": "2027-01-01T19:56:15.345536Z",
+      "elapsedMs": 298
     },
     {
       "id": "inside-higher-ed",
@@ -1701,8 +1789,8 @@
       "ok": true,
       "count": 10,
       "error": "",
-      "checkedAt": "2026-12-31T19:55:18.960891Z",
-      "elapsedMs": 34
+      "checkedAt": "2027-01-01T19:56:15.643656Z",
+      "elapsedMs": 49
     },
     {
       "id": "guardian-education",
@@ -1711,8 +1799,8 @@
       "ok": true,
       "count": 16,
       "error": "",
-      "checkedAt": "2026-12-31T19:55:18.995322Z",
-      "elapsedMs": 16
+      "checkedAt": "2027-01-01T19:56:15.692798Z",
+      "elapsedMs": 191
     }
   ]
 }
